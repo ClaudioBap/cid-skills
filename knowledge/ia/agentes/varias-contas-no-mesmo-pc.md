@@ -6,7 +6,8 @@ paginas: []
 fonte: "Documentação oficial do Claude Code (code.claude.com), do Codex (learn.chatgpt.com) e do Mistral Vibe (docs.mistral.ai); Consumer Terms da Anthropic (em vigor desde 2025-10-08) e Terms of Use da OpenAI para a Europa (atualizados a 2026-01-16); consultados a 2026-11-27. Não vem do PDF."
 data_lancamento: null
 confianca: media
-verificado_em: 2026-11-27
+verificado_em: 2026-12-15
+editado_em: 2026-12-15
 ---
 
 # Várias contas de agentes de código no mesmo PC
@@ -17,7 +18,7 @@ verificado_em: 2026-11-27
 
 ### Uma pasta por conta
 
-- Claude Code: `CLAUDE_CONFIG_DIR` muda a pasta de configuração (por omissão `~/.claude`); «All settings, session history, and plugins are stored under this path», e serve «for running multiple accounts side by side», por exemplo `alias claude-work='CLAUDE_CONFIG_DIR=~/.claude-work claude'`. Escreve-se como caminho absoluto, e as definições do projeto não a podem mudar. Fonte: [Environment variables](https://code.claude.com/docs/en/env-vars)
+- Claude Code: `CLAUDE_CONFIG_DIR` muda a pasta de configuração (por omissão `~/.claude`); «All settings, session history, and plugins are stored under this path», e serve «for running multiple accounts side by side», por exemplo `alias claude-work='CLAUDE_CONFIG_DIR=~/.claude-work claude'`. Escreve-se como caminho absoluto, e as definições do projeto não a podem mudar. Desde a versão 2.1.347 (alteração incompatível), com `CLAUDE_CONFIG_DIR` definido as instruções de `~/.claude` deixam de ser carregadas; para as manter, acrescenta-se `@~/.claude/CLAUDE.md` ao `CLAUDE.md` da pasta de configuração e ligam-se as regras a `~/.claude/rules`. Fonte: [Claude Code: versões](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) Fonte: [Environment variables](https://code.claude.com/docs/en/env-vars)
 - Claude Code, o que ganha ao login: `ANTHROPIC_API_KEY` «is used instead of your Claude Pro, Max, Ultra, Team, or Enterprise subscription even if you are logged in», e numa corrida `-p` é sempre usada quando existe; `CLAUDE_CODE_OAUTH_TOKEN` «Takes precedence over keychain-stored credentials». Numa corrida por conta, estas variáveis saem do ambiente, ou a corrida não gasta a subscrição da pasta. Fonte: a mesma página.
 - Codex: `CODEX_HOME` (por omissão `~/.codex`) é a raiz do estado (configuração, autenticação, registos, sessões e skills), e «If set, the directory must already exist». `CODEX_API_KEY` e `CODEX_ACCESS_TOKEN` dão credenciais a um processo sem interface. Fonte: [Environment variables](https://learn.chatgpt.com/codex/config-file/environment-variables)
 - Codex, onde fica o login: em `CODEX_HOME` ficam o `config.toml` e o `auth.json`, ou as credenciais no cofre do sistema. Fonte: [Advanced configuration](https://learn.chatgpt.com/docs/config-file/config-advanced). Neste PC (Windows, Codex 0.172.0), o login do ChatGPT ficou num `auth.json` dentro de `~/.codex` (visto a 2026-11-27); com outra `CODEX_HOME`, o login fica no `auth.json` dessa pasta *(interpretação)*. Quando as credenciais vão para o cofre do sistema, se duas pastas guardam logins separados não está confirmado.
@@ -39,3 +40,7 @@ verificado_em: 2026-11-27
 - [Licença, emparelhamento e cofre do agente local](../../portais-de-agentes/agente-local-licenca-e-emparelhamento.md) (Portais e mundos de agentes)
 
 Fonte: documentação oficial do Claude Code, do Codex e do Mistral Vibe, e os termos da Anthropic e da OpenAI, ligados em cada ponto; consultados a 2026-11-27. Não vem do PDF.
+
+## Histórico
+
+- **2026-12-14**: antes, «Escreve-se como caminho absoluto, e as definições do projeto não a podem mudar.» (sem nada sobre as instruções de ~/.claude; Claude Code, Environment variables, consultada a 2026-11-27). Mudou porque, na versão 2.1.347 do Claude Code, com CLAUDE_CONFIG_DIR definido as instruções de ~/.claude deixam de ser carregadas, e para as manter é preciso importá-las no CLAUDE.md da pasta de configuração e ligar as regras a ~/.claude/rules. Fonte: [Claude Code: versões](https://github.com/anthropics/claude-code/releases/tag/v2.1.347). Editado a 2026-12-15.
