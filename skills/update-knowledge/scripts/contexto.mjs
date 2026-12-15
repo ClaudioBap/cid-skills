@@ -4,11 +4,13 @@
 //    título = início do texto escrito) e usa o contexto que o analisar.mjs já gerou, sem IA nova. As que ainda não apareceram
 //    ficam em <estado>/contexto-pendente.json para a corrida seguinte.
 //  - Notícias dos feeds: lê a página de cada uma sem IA, recupera as entradas candidatas e pede a um modelo barato (Haiku)
-//    o contexto, em grupos de 20.
+//    o contexto, em grupos de 20. As que já têm contexto num ficheiro da pasta de saída não se repetem, e olha-se também para
+//    os 7 dias antes de --desde, para apanhar as que ficaram sem contexto numa corrida anterior. Um grupo que falha não deita
+//    fora os outros; só sai com erro (3) quando nenhuma notícia dos feeds ficou com contexto.
 // Uso: node contexto.mjs <raiz do repositório> --estado <pasta> --jornal <url base> --desde <ISO> [--aplicadas <aplicadas.json>]
 //        [--esperar-min 20] [--limite N] [--pasta-saida <pasta>] [--intervalo-s 120]
 // Escreve <raiz>/contexto-noticias/AAAA-MM-DD.json (ou --pasta-saida) e apaga os de mais de 90 dias.
-// No máximo ~15 pedidos à API do jornal por corrida. Imprime { ficheiro, contextos, pendentes, pedidos_api, chamadas }.
+// No máximo ~15 pedidos à API do jornal por corrida. Imprime { ficheiro, contextos, sem_contexto, pendentes, pedidos_api, chamadas }.
 
 import { existsSync, readdirSync, unlinkSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -16,7 +18,7 @@ import { pathToFileURL } from 'node:url';
 import { AGENTE, chamarClaude, registoChamada, hoje, lerJson, escreverJson, opcoes, pedir, textoPrincipal } from './comum-recolha.mjs';
 import { criarRecuperador } from './recuperar.mjs';
 
-const MAX_PEDIDOS_API = 15, GRUPO_HAIKU = 20, DIAS_ARQUIVO = 90, PALAVRAS_PAGINA = 500;
+const MAX_PEDIDOS_API = 15, GRUPO_HAIKU = 20, DIAS_ARQUIVO = 90, PALAVRAS_PAGINA = 500, RECUO_DIAS = 7, FALHAS_SEGUIDAS = 2;
 
 // ---------- ligação por título ----------
 
@@ -72,6 +74,31 @@ export function limparEntradas(entradas, porId) {
   return (entradas || []).map((e) => String(e.id).replace(/\.md$/, '')).filter((id, i, a) => porId.has(id) && a.indexOf(id) === i).map((id) => ({ id, titulo: porId.get(id).titulo }));
 }
 
+// Dentro de um grupo, cada notícia vai ao modelo com uma etiqueta curta (n1, n2, …) em vez do id do jornal. Os ids são
+// longos e quase iguais entre si, e bastava o modelo trocar um carácter num deles para se recusar o grupo inteiro.
+export const etiqueta = (i) => `n${i + 1}`;
+// Liga as respostas às notícias do grupo pela etiqueta: Map(id da notícia → resposta). Uma etiqueta que não é do grupo, ou
+// repetida, fica de fora.
+export function respostasDoGrupo(saida, noticias) {
+  const respostas = new Map();
+  for (const x of Array.isArray(saida?.itens) ? saida.itens : []) {
+    const m = /^n(\d+)$/.exec(String(x?.id ?? '').trim());
+    const n = m ? noticias[Number(m[1]) - 1] : null;
+    if (n && !respostas.has(n.id)) respostas.set(n.id, x);
+  }
+  return respostas;
+}
+// Os ids das notícias que já têm contexto nos ficheiros AAAA-MM-DD.json da pasta: não se voltam a pedir ao modelo.
+export function idsComContexto(pasta) {
+  const ids = new Set();
+  if (!existsSync(pasta)) return ids;
+  for (const f of readdirSync(pasta)) {
+    if (!/^\d{4}-\d{2}-\d{2}\.json$/.test(f)) continue;
+    for (const x of lerJson(join(pasta, f), { itens: [] }).itens || []) ids.add(x.id);
+  }
+  return ids;
+}
+
 // ---------- principal ----------
 
 async function principal() {
@@ -94,30 +121,48 @@ async function principal() {
   const porId = new Map(rec.entradas.map((e) => [e.id, e]));
 
   // Notícias dos feeds (corre primeiro: não espera por nada).
+  const janela = new Date(desde.getTime() - RECUO_DIAS * 86400000).toISOString().slice(0, 10);
   const noticias = [];
   const porPagina = Math.min(100, limite);
   for (let pagina = 1; pagina <= 5 && noticias.length < limite; pagina++) {
     const r = await api(o.jornal, `/noticias?origem=fonte&ordem=chegada&por_pagina=${porPagina}&pagina=${pagina}`);
     if (!r?.itens) break;
-    const novas = r.itens.filter((n) => String(n.data_recolha).slice(0, 10) >= desde.toISOString().slice(0, 10));
+    const novas = r.itens.filter((n) => String(n.data_recolha).slice(0, 10) >= janela);
     noticias.push(...novas);
     if (novas.length < r.itens.length || r.itens.length < porPagina) break;
   }
-  noticias.length = Math.min(noticias.length, limite);
+  const comContexto = idsComContexto(pastaSaida);
+  const porFazer = noticias.filter((n) => !comContexto.has(n.id)).slice(0, limite);
 
-  const lidas = await Promise.all(noticias.map(async (n) => {
+  const lidas = await Promise.all(porFazer.map(async (n) => {
     const p = await pedir(n.fonte_url);
     const ok = !p.erro && p.status >= 200 && p.status < 300 && p.texto;
     return { n, texto: ok ? textoPrincipal(p.texto, PALAVRAS_PAGINA) : '' };
   }));
+  let semContexto = 0, seguidas = 0;
   for (let i = 0; i < lidas.length; i += GRUPO_HAIKU) {
     const grupo = lidas.slice(i, i + GRUPO_HAIKU);
-    const entrada = JSON.stringify({ noticias: grupo.map(({ n, texto }) => ({ id: n.id, titulo: n.titulo, resumo: n.resumo, tema: n.tema, fonte_nome: n.fonte_nome, texto_da_pagina: texto, candidatas: rec.candidatas(`${n.titulo} ${n.resumo} ${texto.slice(0, 2000)}`, n.tema, 5).map(({ id, titulo, descricao }) => ({ id, titulo, descricao })) })) });
-    const ids = new Set(grupo.map(({ n }) => n.id));
-    const r = await chamarClaude({ modelo: 'haiku', effort: 'low', sistema: REGRAS, esquema: ESQUEMA, entrada, cwd: raiz, validar: (s) => { if (!Array.isArray(s.itens) || s.itens.some((x) => !ids.has(x.id))) throw new Error('ids que não pertencem ao grupo'); } });
+    // Duas falhas seguidas são o modelo sem resposta (limite da subscrição, rede): não se insiste nos grupos que faltam.
+    if (seguidas >= FALHAS_SEGUIDAS) { semContexto += grupo.length; continue; }
+    const doGrupo = grupo.map(({ n }) => n);
+    const entrada = JSON.stringify({ noticias: grupo.map(({ n, texto }, k) => ({ id: etiqueta(k), titulo: n.titulo, resumo: n.resumo, tema: n.tema, fonte_nome: n.fonte_nome, texto_da_pagina: texto, candidatas: rec.candidatas(`${n.titulo} ${n.resumo} ${texto.slice(0, 2000)}`, n.tema, 5).map(({ id, titulo, descricao }) => ({ id, titulo, descricao })) })) });
+    let r;
+    try {
+      r = await chamarClaude({ modelo: 'haiku', effort: 'low', sistema: REGRAS, esquema: ESQUEMA, entrada, cwd: raiz, validar: (s) => { if (!respostasDoGrupo(s, doGrupo).size) throw new Error('nenhuma resposta com a etiqueta de uma notícia do grupo'); } });
+    } catch (e) {
+      // Fica sem contexto e a corrida seguinte volta a tentar: o que os outros grupos deram não se perde.
+      console.error(`Grupo de ${grupo.length} notícias sem contexto: ${e.message}`);
+      semContexto += grupo.length;
+      seguidas++;
+      continue;
+    }
+    seguidas = 0;
     chamadas.push(registoChamada('contexto-feeds', r));
-    for (const x of r.saida.itens) itens.set(x.id, { id: x.id, o_que_muda: x.o_que_muda.slice(0, 400), porque_importa: x.porque_importa.slice(0, 400), entradas: limparEntradas(x.entradas, porId), modelo: r.modelo, gerado_em: agora });
+    const respostas = respostasDoGrupo(r.saida, doGrupo);
+    semContexto += grupo.length - respostas.size;
+    for (const [id, x] of respostas) itens.set(id, { id, o_que_muda: String(x.o_que_muda ?? '').slice(0, 400), porque_importa: String(x.porque_importa ?? '').slice(0, 400), entradas: limparEntradas(x.entradas, porId), modelo: r.modelo, gerado_em: agora });
   }
+  const feedsComContexto = itens.size;
 
   // Notícias do conhecimento.
   const ficheiroPend = join(resolve(o.estado), 'contexto-pendente.json');
@@ -149,7 +194,9 @@ async function principal() {
       if (m && Date.now() - new Date(m[1]) > DIAS_ARQUIVO * 86400000) unlinkSync(join(pastaSaida, f));
     }
   }
-  console.log(JSON.stringify({ ficheiro, contextos: itens.size, pendentes: porLigar.length, pedidos_api: pedidosApi, noticias_lidas: noticias.length, chamadas }));
+  console.log(JSON.stringify({ ficheiro, contextos: itens.size, sem_contexto: semContexto, pendentes: porLigar.length, pedidos_api: pedidosApi, noticias_lidas: porFazer.length, chamadas }));
+  // Havia notícias dos feeds por fazer e nenhuma ficou com contexto: é uma falha, e quem chamou volta a tentar.
+  if (lidas.length && !feedsComContexto) process.exitCode = 3;
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await principal();
