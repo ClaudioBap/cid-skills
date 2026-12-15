@@ -6,7 +6,7 @@
 //  - Notícias dos feeds: lê a página de cada uma sem IA, recupera as entradas candidatas e pede a um modelo barato (Haiku)
 //    o contexto, em grupos de 20. As que já têm contexto num ficheiro da pasta de saída não se repetem, e olha-se também para
 //    os 7 dias antes de --desde, para apanhar as que ficaram sem contexto numa corrida anterior. Um grupo que falha não deita
-//    fora os outros; só sai com erro (3) quando nenhuma notícia dos feeds ficou com contexto.
+//    fora os outros; só sai com erro (3) quando nenhuma notícia dos feeds ficou com contexto ou quando o jornal não respondeu.
 // Uso: node contexto.mjs <raiz do repositório> --estado <pasta> --jornal <url base> --desde <ISO> [--aplicadas <aplicadas.json>]
 //        [--esperar-min 20] [--limite N] [--pasta-saida <pasta>] [--intervalo-s 120]
 // Escreve <raiz>/contexto-noticias/AAAA-MM-DD.json (ou --pasta-saida) e apaga os de mais de 90 dias.
@@ -123,10 +123,12 @@ async function principal() {
   // Notícias dos feeds (corre primeiro: não espera por nada).
   const janela = new Date(desde.getTime() - RECUO_DIAS * 86400000).toISOString().slice(0, 10);
   const noticias = [];
+  let jornalCalado = false;
   const porPagina = Math.min(100, limite);
   for (let pagina = 1; pagina <= 5 && noticias.length < limite; pagina++) {
     const r = await api(o.jornal, `/noticias?origem=fonte&ordem=chegada&por_pagina=${porPagina}&pagina=${pagina}`);
-    if (!r?.itens) break;
+    // Sem a primeira página não se sabe que notícias há: não é o mesmo que não haver nenhuma.
+    if (!r?.itens) { jornalCalado = pagina === 1; break; }
     const novas = r.itens.filter((n) => String(n.data_recolha).slice(0, 10) >= janela);
     noticias.push(...novas);
     if (novas.length < r.itens.length || r.itens.length < porPagina) break;
@@ -197,6 +199,7 @@ async function principal() {
   console.log(JSON.stringify({ ficheiro, contextos: itens.size, sem_contexto: semContexto, pendentes: porLigar.length, pedidos_api: pedidosApi, noticias_lidas: porFazer.length, chamadas }));
   // Havia notícias dos feeds por fazer e nenhuma ficou com contexto: é uma falha, e quem chamou volta a tentar.
   if (lidas.length && !feedsComContexto) process.exitCode = 3;
+  if (jornalCalado) { console.error('O jornal não respondeu: as notícias dos feeds ficam para a corrida seguinte.'); process.exitCode = 3; }
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await principal();
