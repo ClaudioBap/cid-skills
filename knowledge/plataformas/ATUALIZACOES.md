@@ -19,3 +19,7 @@ Novidades com confiança alta ou média (as de média levam «Confiança: media�
 ## WordPress
 
 - **2026-12-08** em [CMS e headless (WordPress, Directus, Strapi)](cms-e-headless.md): Saiu o WordPress 7.2 «Vince», com o novo tema por defeito Ipsum, suporte para PHP 8.6, APIs Entity Fields, Entity Actions e Abilities alargadas, e carregamento individual de scripts e folhas de estilo no administrador. Fonte: [WordPress News](https://wordpress.org/news/2026/12/vince/). Confiança: alta. Adicionado a 2026-12-09.
+
+## Novu
+
+- **2026-12-15** em [Feature flags e notificações (Unleash, Flagsmith, Novu)](feature-flags-e-notificacoes.md): A versão 3.22.0 do @novu/js passa a exigir tokens de subscritor assinados nos ambientes de Produção novos, e recusa sessões de browser sem token enquanto isso for exigido. O Inbox ganha signIn(), signOut() e changeContext() para sessões com token. Fonte: [Novu: versões](https://github.com/novuhq/novu/releases/tag/%40novu%2Fjs%40v3.22.0). Confiança: alta. Adicionado a 2026-12-15.
