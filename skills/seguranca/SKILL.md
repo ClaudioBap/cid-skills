@@ -57,6 +57,10 @@ Chamada por uma mãe, o briefing traz o objeto, o objetivo e o nível: passa ao 
 - Com emails (convites, aceitação de contas, avisos, recuperação): `seguranca/links-por-email-sem-sessao.md`. Nenhum link enviado por email abre sessão.
 - Com exposição pública: `seguranca/rate-limit-e-waf.md`, `seguranca/defesa-contra-xss.md`, `seguranca/csrf-verificar-a-origem.md`, `seguranca/validacao-de-entradas.md`, `seguranca/queries-parametrizadas.md`, `seguranca/seguranca-de-api.md`, `seguranca/sessoes-robustas.md`, `seguranca/sessoes-tempos-rotacao-e-cookies.md`, `seguranca/endpoints-de-saude-discretos.md`.
 - Com login por OIDC: `seguranca/oidc-codigo-com-pkce-state-e-nonce.md` e, com o Microsoft Entra, `seguranca/mfa-imposto-pelo-fornecedor-de-identidade.md`.
+- Atrás de um proxy ou de uma borda (o endereço do cliente em limites de taxa, bloqueios e registos): `seguranca/cabecalhos-do-proxy-de-confianca.md`.
+- Com fluxos que verificam um estado e depois agem (tokens de uso único, limites, troca ou reposição de um fator, entrar e sair): `seguranca/corridas-entre-verificar-e-usar.md`.
+- Com dados de várias organizações ou clientes na mesma base: `base-de-dados/isolamento-por-organizacao-com-rls.md`, `produto/multi-inquilino.md`.
+- Com uma operação que escreve em dois sistemas (a base e o fornecedor de identidade, uma fila ou um serviço de email): `fiabilidade/escritas-em-dois-sistemas.md`.
 - Com exportações para CSV ou folha de cálculo: `seguranca/exportacao-csv-sem-formulas.md`.
 - Com uma funcionalidade sensível: `seguranca/testes-de-seguranca-ativos.md` (threat model; o teste dinâmico só com autorização do dono).
 - Com servidores ou máquinas: `acesso-remoto/` inteira, `seguranca/contentores-endurecidos.md`, `seguranca/menor-privilegio-na-base-de-dados.md`.
@@ -90,6 +94,16 @@ Quando nenhuma entrada cobre o que o utilizador precisa, ou a entrada está desa
 3. Só dás a prática por feita com prova: um teste que passa, um cabeçalho que a resposta devolve, uma configuração que o verificador aceita.
 4. No fim, se o projeto está exposto, corre o verificador de publicação e regista a saída em `entrega.md` («Publicação»).
 5. **Check-up depois de definir a interface.** Quando a interface fica definida (maquetes aprovadas, páginas ou fluxos novos: entrar, convites, aceitação de contas, emails, partilhas, links públicos), corre a auditoria do passo 4 sobre esses fluxos antes de os publicar, com as entradas de autenticação, sessões e emails. Cada link que sai do sistema (email, atalho público, convite) responde a «quem o tiver na mão entra sem se autenticar?»; se a resposta for sim, é uma falha de risco alto.
+6. **Antes de pedir revisão.** Nas notas às skills de 2026-11-18 a 2026-12-15, o que o revisor apanhou a esta skill foi quase sempre do mesmo género. Antes de dares a tarefa por feita ou de a mandares ao par, responde a cada pergunta com a prova, ou com «não se aplica» e a razão:
+   - dois pedidos iguais ao mesmo tempo dão um só efeito? (`seguranca/corridas-entre-verificar-e-usar.md`);
+   - ao entrar e ao sair, o que acontece à sessão anterior, e o cookie que se apaga é o que a aplicação usa? (`seguranca/sessoes-robustas.md`);
+   - uma organização consegue ler, alterar ou adivinhar dados de outra, pela API ou pela recusa de uma chave única? (`base-de-dados/isolamento-por-organizacao-com-rls.md`);
+   - de onde vem o endereço do cliente, e quem pode escrever esse cabeçalho? (`seguranca/cabecalhos-do-proxy-de-confianca.md`);
+   - um nome ou identificador que vem de fora entra num caminho, numa chave do cofre ou num comando? (`seguranca/validacao-de-entradas.md`);
+   - se a operação escreve em dois sistemas, o que fica se falhar entre um e outro? (`fiabilidade/escritas-em-dois-sistemas.md`);
+   - a API de um serviço interno (o daemon do Docker, uma base, uma consola) está alcançável de fora da rede que precisa dela? (`seguranca/contentores-endurecidos.md`);
+   - o verificador ou o teste que escreveste falha quando a defesa sai? Prova-o uma vez: tira a defesa, vê o teste falhar e repõe-na.
+7. **Trabalho só de desenho.** Um desenho sem nada que se execute não tem prova. Quando a tarefa acaba no desenho (um modelo de ameaças, políticas de acesso, o plano de um ensaio), entrega com ele os testes que o vão provar, escritos e ainda a falhar, ou os comandos com a saída esperada, e diz no relatório que a prova fica por correr.
 
 **Humanizar.** O código, a configuração e a documentação que entregas não podem deixar perceber que foram feitos por uma IA. Corre a mini skill `humanizar` (ou `node ../humanizar/scripts/humanizar.mjs <ficheiros tocados> --commits <n>`) e relê o que o verificador não apanha com as secções «Código» e «Commits, documentação e dados» de `../humanizar/marcas.md`. Corriges só com autorização, categoria a categoria, e a saída final entra no relatório.
 
@@ -98,6 +112,7 @@ Quando nenhuma entrada cobre o que o utilizador precisa, ou a entrada está desa
 - O objetivo (auditoria, construção ou acessos), o nível ASVS alvo e o que está em jogo (dados pessoais, exposição, LLM).
 - A saída do verificador de publicação, se correu.
 - As falhas por ordem de risco, cada uma com a correção e a entrada; as corrigidas, com a prova.
+- Em construção, as respostas da passagem «Antes de pedir revisão», cada uma com a prova ou a razão de não se aplicar.
 - O que parou por precisar de autorização do dono.
 - O que ficou fora do âmbito e para onde foi: a skill, pelo nome, ou «fora da base».
 - O que ficou por preencher.

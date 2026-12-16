@@ -68,6 +68,8 @@ Se parte do pedido é de outra skill (ver «Âmbito»), diz qual e porquê: cham
 - API: `api/contrato-e-documentacao-de-api.md`, `api/design-de-api-rest.md`, `api/paginacao-filtros-e-limites.md`, `api/versionamento-e-compatibilidade-de-api.md`, `api/testes-de-contrato.md`; só se o pedido falar em GraphQL, `api/graphql-quando-e-cuidados.md`.
 - Esquema: `base-de-dados/normalizacao-e-desenho.md`, `base-de-dados/nomenclatura.md`, `base-de-dados/chaves-primarias.md`, `base-de-dados/chaves-estrangeiras-e-integridade-referencial.md`, `base-de-dados/constraints-e-integridade.md`, `base-de-dados/tipos-de-dados.md`, `base-de-dados/indices.md`.
 - Operações e concorrência: `base-de-dados/transacoes-e-acid.md`, `base-de-dados/isolamento-e-concorrencia.md`, `base-de-dados/desempenho-de-queries.md`, `fiabilidade/idempotencia-e-processamento-fiavel.md`, `fiabilidade/degradacao-graciosa.md`.
+- Com dados de várias organizações ou clientes no mesmo esquema: `base-de-dados/isolamento-por-organizacao-com-rls.md`, `produto/multi-inquilino.md`.
+- Com uma operação que escreve na base e noutro sistema (um fornecedor de identidade, uma fila, um serviço de email, uma API externa): `fiabilidade/escritas-em-dois-sistemas.md`.
 - Alterações e dados: `base-de-dados/migracoes.md`, `base-de-dados/auditoria-e-apagamento.md`, `base-de-dados/backups-e-recuperacao.md`, `base-de-dados/seguranca-da-base-de-dados.md`, `seguranca/menor-privilegio-na-base-de-dados.md`, `seguranca/queries-parametrizadas.md`.
 - Só se o pedido falar em big data, Fabric ou MongoDB: `base-de-dados/big-data-e-lakehouse.md`, `base-de-dados/microsoft-fabric.md`, `base-de-dados/mongodb-modelo-indices-e-agregacao.md`, `base-de-dados/mongodb-consistencia-escala-seguranca-e-atlas.md`.
 - Segundo plano: `custo/orquestracao-de-trabalho.md`, `infraestrutura/mensageria-e-filas.md`, `plataformas/tarefas-em-segundo-plano.md`.
@@ -81,11 +83,19 @@ Quando nenhuma entrada cobre a tecnologia em causa (um motor de base de dados, u
 
 O critério de fim de cada passo é a linha «Para uma skill» da entrada que o cobre.
 
+Nenhum passo fecha só com texto. Também quando o pedido é «só o desenho», os passos 1 e 2 levam a sua prova: o contrato validado pela ferramenta e o esquema, com as migrações desenhadas, aplicado numa base vazia (um contentor descartável chega), com os comandos e a saída. Se o ambiente não deixa correr nenhuma das duas, o relatório diz o que faltou e o comando que fica por correr.
+
 1. **Contrato.** Escreve ou altera o OpenAPI: recursos, verbos, códigos de erro, paginação, filtros e limites, versão. Valida-o com a ferramenta do projeto. Mostra o resumo ao utilizador; as escolhas com mais de uma opção (estilo de paginação, estratégia de versão) vão a ele no formato das perguntas de `../orchestrate-sessions/regras.md`. Prova: o contrato validado.
 2. **Esquema.** Entidades normalizadas, nomes pela convenção do projeto, chaves primárias e estrangeiras, restrições e tipos que impedem dados inválidos, índices para as consultas do contrato. Prova: o esquema aplicado numa base vazia sem erros.
 3. **Migrações.** Uma migração por alteração, aditiva, com reversão. Prova: aplicar e reverter numa cópia da base, com a saída.
 4. **Implementação.** Endpoints que cumprem o contrato, queries parametrizadas, transações onde há mais de uma escrita, escritas e tarefas idempotentes com chave de idempotência, erros devolvidos como o contrato diz. Prova: os testes unitários e de integração a passar.
-5. **Testes de contrato.** No pipeline, a implementação verificada contra o OpenAPI, e o consumidor contra o fornecedor quando há mais de um serviço. Prova: a execução verde no pipeline.
+   Antes de pedires revisão, responde a cada pergunta com um teste, ou com «não se aplica» e a razão. Nas notas às skills de 2026-11-18 a 2026-12-15, foi aqui que o revisor mais achou defeitos:
+   - duas escritas em paralelo sobre a mesma linha perdem alguma atualização? (`base-de-dados/isolamento-e-concorrencia.md`);
+   - o que tem de ser único é garantido por uma restrição da base, com a organização na chave, e não por uma leitura antes da escrita? (`base-de-dados/constraints-e-integridade.md`, `base-de-dados/isolamento-por-organizacao-com-rls.md`);
+   - com várias organizações, a sessão de uma lê ou altera linhas de outra, com o papel que a aplicação usa? (`base-de-dados/isolamento-por-organizacao-com-rls.md`);
+   - uma operação que escreve na base e noutro sistema fica coerente se o segundo falhar a meio? (`fiabilidade/escritas-em-dois-sistemas.md`);
+   - cada `CHECK` e cada reversão foram corridos contra dados que os violam, e a reversão recusa-se quando ia perder dados? (`base-de-dados/migracoes.md`).
+5. **Testes de contrato.** No pipeline, a implementação verificada contra o OpenAPI, e o consumidor contra o fornecedor quando há mais de um serviço. O ficheiro do contrato tem de estar onde os testes correm: se correm dentro de uma imagem, o contrato vai na imagem de teste ou monta-se nela. Prova: a execução verde no pipeline.
 6. **Dados pessoais.** Se P11 os tem: retenção, apagamento e auditoria no esquema, e privilégios mínimos no utilizador da aplicação. Prova: o apagamento de um registo de teste e o registo de auditoria.
 7. **Humanizar.** O código, o contrato, os dados de exemplo e os commits não podem deixar perceber que foram feitos por uma IA. Corre a mini skill `humanizar` (ou `node ../humanizar/scripts/humanizar.mjs <ficheiros tocados> --commits <n>`) e relê o que o verificador não apanha com as secções «Código» e «Commits, documentação e dados» de `../humanizar/marcas.md`. Corriges só com autorização, categoria a categoria. Prova: a saída final do verificador.
 
