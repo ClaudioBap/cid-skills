@@ -1,6 +1,6 @@
 ---
 name: portal-de-agentes
-description: "Mini skill para decidir e desenhar um portal onde uma equipa vê e acompanha o trabalho dos seus agentes de IA (sessões do Claude Code, skills, subagentes): um mundo próprio para cada público, um espaço por pessoa e um projeto por repositório, perguntas das sessões respondidas à distância e no telemóvel, notas às skills em cada push e, se se quiser, um agente local que conduz o Claude Code a partir do portal. Conduz as decisões com knowledge/portais-de-agentes/, uma de cada vez, ou recria o portal de origem e só pergunta o nome, as contas, o domínio e os segredos; desenha a maqueta antes do código e devolve o plano por fases a quem a chamou. O portal lê o repositório das skills e adapta-se a qualquer conjunto delas. Usar quando alguém quer o seu portal de agentes, recriar o de origem ou um mundo novo para o mesmo fim, ou quando a orchestrate-sessions ou a start-project-with-trust têm um trabalho que pede um portal. É uma sub skill, que faz uma parte do trabalho, sozinha ou chamada por uma skill mãe."
+description: "Mini skill para decidir e desenhar um portal onde uma equipa vê e acompanha o trabalho dos seus agentes de IA (sessões do Claude Code, skills, subagentes): um mundo próprio para cada público, um espaço por pessoa e um projeto por repositório, perguntas das sessões respondidas à distância e no telemóvel, notas às skills no fim de cada turno e, se se quiser, um agente local que conduz o Claude Code a partir do portal. Conduz as decisões com knowledge/portais-de-agentes/, uma de cada vez, ou recria o portal de origem e só pergunta o nome, as contas, o domínio e os segredos; desenha a maqueta antes do código e devolve o plano por fases a quem a chamou. O portal lê o repositório das skills e adapta-se a qualquer conjunto delas. Usar quando alguém quer o seu portal de agentes, recriar o de origem ou um mundo novo para o mesmo fim, ou quando a orchestrate-sessions ou a start-project-with-trust têm um trabalho que pede um portal. É uma sub skill, que faz uma parte do trabalho, sozinha ou chamada por uma skill mãe."
 argument-hint: "O que queres ver dos teus agentes, «recriar» para o portal de origem, ou nada para começar pelas perguntas"
 metadata:
   estado: produção
@@ -21,7 +21,7 @@ Sabe, com `knowledge/portais-de-agentes/` e `knowledge/3d-webgl/mundo-3d-movido-
 - dizer se um portal compensa ou se chega uma lista, um aviso ou o Remote Control (`portal-de-agentes-quando-e-como.md`);
 - conduzir as onze decisões do dono, ou recriar o portal de origem com as escolhas dele (`perguntas-antes-de-construir.md`);
 - escolher o mundo de cada público e os papéis dos agentes (`um-mundo-por-publico.md`, `papeis-e-aspeto-dos-agentes.md`) e pedir a maqueta à `design-3d-motion`;
-- fazer o plano por fases, com a prova de cada uma e os critérios de eventos sem conteúdo, perguntas à distância, notas por push e agente local.
+- fazer o plano por fases, com a prova de cada uma e os critérios de eventos sem conteúdo, perguntas à distância, notas no fim do turno e agente local.
 
 Não faz, e diz para onde vai:
 - construir o portal: o plano volta à mãe que a chamou; chamada sozinha, recomenda a `orchestrate-sessions`;
@@ -34,6 +34,7 @@ Não faz, e diz para onde vai:
 
 Pedidos que se confundem:
 - «portal» para acompanhar as sessões, as skills e os subagentes de uma equipa, sim; portal de clientes, intranet ou site de conteúdos, não: é da `design-ux` e da `backend-dados`, repartido por uma mãe;
+- acrescentar uma rota, um ecrã ou uma regra a um portal que já existe: não é o percurso desta skill, que acaba num plano com maqueta. As entradas de `knowledge/portais-de-agentes/` servem então de critérios a quem constrói (`design-ux`, `backend-dados`, `seguranca`), e o relatório dessa skill cita-as. Se só se consultou a base, diz-se que foi uma consulta;
 - «monitorizar agentes» no sentido de ver quem trabalha e quem espera, e responder-lhes, sim; métricas de um agente de IA em produção (custo por pedido, latência, avaliações), não: `ia-aplicada` e `performance-verifier`.
 
 O que é de outra skill encaminha-se pelo padrão de `../orchestrate-sessions/regras.md`.
@@ -74,7 +75,7 @@ A ordem que resultou está em `portal-de-agentes-quando-e-como.md`. Cada fase fe
 2. A vista do mundo, a ler desse modelo.
 3. Contas, um espaço por pessoa e os projetos por repositório.
 4. A Caixa de perguntas, com avisos no telemóvel.
-5. As notas às skills em cada push (`avaliacao-de-skills-por-push.md`).
+5. As notas às skills no fim do turno em que foram usadas (`avaliacao-de-skills-por-push.md`).
 6. O agente local, só se o dono o escolheu.
 
 O plano é o que esta skill entrega. Devolve-o a quem a chamou com as decisões, a maqueta aprovada e, em cada fase, a mini skill que a faz: `design-3d-motion` (mundo), `design-ux` (ecrãs e telemóvel), `backend-dados` (servidor, eventos, base de dados), `seguranca` (contas, privacidade, emparelhamento, cofre), `infra-deploy` (publicação em HTTPS), `ia-aplicada` (hooks, Claude Code, licença), `operar` (runbook) e `humanizar` no fim. É a mãe que reparte a construção e lança as sessões. Chamada sozinha, a skill pára aqui e recomenda a `orchestrate-sessions` para executar o plano.

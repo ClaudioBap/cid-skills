@@ -36,6 +36,7 @@ Não faz, e para onde vai:
 
 Pedidos que se confundem:
 - «Vender por planos ou por módulos»: sim, é o passo 3. «Esconder um botão a quem não pagou»: também, mas esconder não protege nada; o direito verifica-se no servidor.
+- «Põe isto em configuração» (a marca, os textos ou um limite de uma organização) sem segundo caso à vista: é só o passo 4, e a prova é mudar o valor na configuração e ver o efeito, sem tocar no código. O inventário, o núcleo versionado e o segundo caso ficam de fora, e o relatório diz que a skill foi usada só para isso.
 - «Modularizar este código» num projeto de um caso só: não é desta skill, sem segundo caso a modularidade não se prova; é da `boas-praticas-codigo`.
 
 Quando parte do pedido é de outra skill, diz qual e porquê, como manda `../orchestrate-sessions/regras.md`.
@@ -50,6 +51,8 @@ Se o pedido, o questionário da `orchestrate-sessions` ou a mãe que te chamou j
 4. **Por onde se vende**, só se a escolha foi «produto». Opções, da mais barata à mais cara *(estimativa)*: não segmentar, por plano, por funcionalidade, pela API, por separador, janela ou ecrã, por bloco ou módulo. Recomenda a mais barata que serve o que o cliente quer comprar.
 
 ## 2. Inventário
+
+Antes do inventário, o segundo caso do passo 1 entra no repositório na forma mais pequena que o prove: uma pasta de configuração e dados só dele, sintéticos se os verdadeiros ainda não existem, e um teste que o instancia e que nesta altura falha. É esse teste que o passo 6 tem de pôr verde. Nas três notas que esta skill teve até 2026-12-15, o segundo caso ficou sempre para o fim e nunca chegou a ser instanciado.
 
 Lança um subagente (`haiku`, `low`) que lista os módulos, ficheiros e tabelas do projeto e marca cada um como `núcleo` (igual em todos os casos), `específico` (só deste caso) ou `misto` (os dois juntos), com a razão. Base: `nucleo-e-adaptadores.md`. Mostra a lista e pede validação. Os `misto` são decisões do utilizador: pergunta um de cada vez, no formato das perguntas de `../orchestrate-sessions/regras.md`.
 
@@ -81,7 +84,9 @@ Tudo o que mudou de caso para caso no inventário sai do código do núcleo: par
 
 ## 6. Prova
 
-Instancia o segundo caso só com configuração e conhecimento novos, e corre os testes. O critério de fim é duplo: o segundo caso funciona, e o núcleo não mudou (a diferença no núcleo entre os dois casos é vazia).
+Instancia o segundo caso só com configuração e conhecimento novos, e corre os testes, a começar pelo que o passo 2 deixou a falhar. O critério de fim é duplo: o segundo caso funciona, e o núcleo não mudou (a diferença no núcleo entre os dois casos é vazia).
+
+Se o trabalho pára antes daqui (só se fez o desenho da fronteira, ou só o formato da configuração), a modularidade não está provada: o relatório diz «segundo caso por instanciar», com o teste que falha e o que falta para o pôr verde.
 
 Se o produto se vende por partes, a prova inclui uma conta de teste com o plano mais baixo: a parte que não comprou não abre pela interface nem pelo endereço direto, a API dessa parte recusa o pedido, e nos ficheiros que o browser recebeu não aparece o código dela (procura um nome de rota ou um texto que só ela tem). Cola os pedidos e as respostas.
 
