@@ -6,8 +6,8 @@ paginas: []
 fonte: "https://code.claude.com/docs/en/hooks"
 data_lancamento: null
 confianca: alta
-verificado_em: 2026-11-18
-editado_em: 2026-11-23
+verificado_em: 2026-12-16
+editado_em: 2026-12-16
 ---
 
 # Quando compensa um portal de agentes e como se monta
@@ -58,7 +58,7 @@ O portal lê o repositório das skills e adapta-se a ele. As skills e o conhecim
 
 - O endereço do repositório das skills é configuração do portal. Trocá-lo troca o catálogo.
 - O portal descobre as skills pelo frontmatter de cada `SKILL.md` (`name` e `description`) e as categorias pelas pastas do conhecimento. Uma skill ou uma categoria nova aparece na sincronização seguinte, sem mexer no código do portal.
-- O que só serve o portal (nome a mostrar, aspeto, papel de avaliador, critério das notas por push) vive no portal, calculado por omissão e ajustável na administração ([Papéis e aspeto dos agentes na cena](papeis-e-aspeto-dos-agentes.md)).
+- O que só serve o portal (nome a mostrar, aspeto, papel de avaliador, critério das notas) vive no portal, calculado por omissão e ajustável na administração ([Papéis e aspeto dos agentes na cena](papeis-e-aspeto-dos-agentes.md)).
 - O campo `metadata` do `SKILL.md`, que o Claude Code ignora, leva só o que é da própria skill e serve qualquer leitor: o estado (`produção`, `testes` ou `demo`), se é mãe ou sub (`tipo`), as skills a que pede trabalho (`usa`) e o impacto em cada área (`impacto`, de 0 a 10). Os casos de uso ficam no «Quando usar» do `EXEMPLOS.md`. Nada disto nomeia o portal. O portal lê-os em cada leitura, e um verificador no repositório das skills falha se uma skill nova não os trouxer: uma skill nova aparece no portal com o que faz e o impacto, sem mexer no portal *(experiência do projeto)*.
 - *(experiência do projeto)* No projeto de origem, um agente do portal escreveu o critério das notas dentro da skill orquestradora, e os nomes e o aspeto das skills ficaram em tabelas fixas no código da cena. As duas coisas tiveram de ser desfeitas: a primeira prendia as skills a um portal, a segunda obrigava a publicar o portal por cada skill nova.
 
@@ -77,7 +77,7 @@ Cada fase fecha com prova e usa-se sozinha *(experiência do projeto)*.
 | 2 | O canal de eventos (hooks, servidor, modelo) e uma sala ao vivo, só para ver | Uma sessão real a mexer a sala; capturas de cada estado |
 | 3 | Responder à distância; se o telemóvel é o ecrã principal, o portal publica-se aqui, com https | Uma pergunta respondida no telemóvel chega à sessão |
 | 4 | Pessoas, projetos e salas partilhadas | Uma conta nunca lê dados de outra; dois clones caem na mesma sala |
-| 5 | Notas às skills ([Avaliar as skills em cada push](avaliacao-de-skills-por-push.md)) | Um push real gera notas |
+| 5 | Notas às skills ([Avaliar as skills no fim do turno](avaliacao-de-skills-por-push.md)) | Um turno real com uma skill usada gera notas |
 | 6 | O agente local: lançar e conduzir sessões a partir do portal | Licença lida antes do código; um browser não emparelhado não dá ordens |
 
 No projeto de origem a publicação estava no fim e subiu para a fase 3. Sem o portal publicado o telemóvel não lhe chega, e o objetivo era trabalhar a partir do telemóvel.
@@ -103,7 +103,7 @@ No projeto de origem a publicação estava no fim e subiu para a fase 3. Sem o p
 - [Um espaço por pessoa, um projeto por repositório](espaco-por-pessoa-e-projeto-por-repositorio.md) (Portais e mundos de agentes)
 - [Eventos das sessões e origem das skills](eventos-e-origem-das-skills.md) (Portais e mundos de agentes)
 - [Responder às sessões à distância](caixa-de-perguntas-a-distancia.md) (Portais e mundos de agentes)
-- [Avaliar as skills em cada push](avaliacao-de-skills-por-push.md) (Portais e mundos de agentes)
+- [Avaliar as skills no fim do turno](avaliacao-de-skills-por-push.md) (Portais e mundos de agentes)
 - [Licença, emparelhamento e cofre do agente local](agente-local-licenca-e-emparelhamento.md) (Portais e mundos de agentes)
 - [Mundo 3D movido por agentes](../3d-webgl/mundo-3d-movido-por-agentes.md) (3D, WebGL e animação)
 - [Painel de administração e controlo](../design/painel-de-administracao-e-controlo.md) (Design e experiência de utilizador)
@@ -122,6 +122,7 @@ No projeto de origem a publicação estava no fim e subiu para a fase 3. Sem o p
 
 ## Histórico
 
+- **2026-11-26**: antes, a fase 5 tinha como prova «Um push real gera notas» e o critério das notas era «por push» (experiência do projeto de 2026-11-18). Mudou porque o projeto de origem passou a pedir a nota no fim do turno em que a skill foi usada (ADR 0032, de 2026-11-26). Experiência do projeto. Editado a 2026-12-16.
 - **2026-11-23**: reescrito o ponto sobre o `metadata` do `SKILL.md`, em «A dependência vai num só sentido». Antes dizia: «O que o portal acrescenta (nome a mostrar, aspeto, papel de avaliador, critério das notas) vive no portal, calculado por omissão e ajustável na administração. O `SKILL.md` aceita um campo `metadata` livre, que o Claude Code ignora; mesmo assim não se usa para o portal, porque a skill passaria a saber dele.» As notas de impacto de cada skill estavam escritas à mão no portal, e uma skill nova ficava sem elas. O que é da própria skill (estado, tipo, o que usa, impacto) passou para o `metadata`, verificado no repositório. Experiência do projeto. Editado a 2026-11-23.
 - **2026-11-23**: acrescentado o ponto «Uma só fonte, viva» em «A dependência vai num só sentido», e uma frase no teste dessa secção. O texto que já lá estava não mudou. Experiência do projeto. Editado a 2026-11-23.
 
