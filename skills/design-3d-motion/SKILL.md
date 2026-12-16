@@ -79,7 +79,7 @@ Quando nenhuma entrada cobre o que o utilizador precisa (uma técnica, uma bibli
 ## 4. Construir e provar
 
 - Decisões (biblioteca, formato de asset, CSS ou WebGL, carregar logo ou a pedido): opções da mais barata à mais cara, com a base e uma recomendação, no formato das perguntas.
-- Dispositivos e orçamento: acorda com o utilizador a lista em que se mede (inclui sempre um telemóvel de gama média e um portátil sem placa gráfica dedicada) e os números que `orcamento-de-desempenho-3d.md` deixa em aberto (MB comprimidos da cena e FPS mínimos no telemóvel), e regista-os no guião da prova; sem a lista e os números, as medições não contam.
+- Dispositivos e orçamento, antes de construir e não no fim: acorda com o utilizador a lista em que se mede (inclui sempre um telemóvel de gama média e um portátil sem placa gráfica dedicada) e os números que `orcamento-de-desempenho-3d.md` deixa em aberto (MB comprimidos da cena e FPS mínimos no telemóvel), e regista-os no guião da prova; sem a lista e os números, as medições não contam. A medição no telemóvel faz-se num telemóvel verdadeiro: a emulação do browser num computador mostra o layout e não diz nada dos frames por segundo. Sem telemóvel à mão, o relatório diz «por medir no telemóvel», com o endereço e os passos para o utilizador a fazer.
 - Assets: quando é preciso um modelo 3D, segue `pipeline-blender-gltf.md`; o modelo final do cliente fica em «Por preencher» e usa-se um modelo de substituição marcado como tal.
 - Carregamento: a cena carrega a pedido ou depois do conteúdo principal, com um estado de carregamento visível, para a página servir quem não vai ver o 3D.
 - O critério de fim parte da linha «Para uma skill» das entradas usadas. A prova é o que qualquer pessoa pode repetir:
@@ -87,6 +87,7 @@ Quando nenhuma entrada cobre o que o utilizador precisa (uma técnica, uma bibli
   - acessibilidade: o comportamento com `prefers-reduced-motion` ativo, com captura, e a alternativa quando o WebGL não está disponível;
   - carregamento: a cena não bloqueia o resto da página (prova com o carregamento a pedido ou em segundo plano);
   - humanização: a saída final do verificador da `humanizar`.
+- Antes de mostrares a cena ao utilizador, olha para as capturas de cada estado e tira o que não serve quem a vê: objetos que não dizem nada, etiquetas repetidas, efeitos por cima de efeitos. Numa das notas a esta skill, o utilizador pediu várias correções ao visual depois da entrega, e cada correção pedida é trabalho que a prova não apanhou.
 - Humanizar: a experiência não pode deixar perceber que foi feita por uma IA. Antes de dar a tarefa por feita, corre a mini skill `humanizar` (ou `node ../humanizar/scripts/humanizar.mjs <pasta>`) sobre o que entregas e relê o que o verificador não apanha com a secção «Interface e design» de `../humanizar/marcas.md`. Corriges só com autorização, categoria a categoria.
 
 ## Relatório

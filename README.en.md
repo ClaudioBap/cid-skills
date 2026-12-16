@@ -15,7 +15,7 @@ The skills and the knowledge base are written in Portuguese (Portugal).
 | Part | What it is | For whom |
 |---|---|---|
 | [`skills/start-project-with-trust/`](skills/start-project-with-trust/SKILL.md) | The full version of starting projects, in testing | People who build projects for clients (consultants, development teams) and install it by name |
-| [`knowledge/`](knowledge/INDEX.md) | <!-- conhecimento:inicio -->413 good-practice entries in 30 sections<!-- conhecimento:fim -->, each with its source | Used by the skill; can also be read directly |
+| [`knowledge/`](knowledge/INDEX.md) | <!-- conhecimento:inicio -->417 good-practice entries in 30 sections<!-- conhecimento:fim -->, each with its source | Used by the skill; can also be read directly |
 | [`skills/orchestrate-sessions/`](skills/orchestrate-sessions/SKILL.md) | The skill you start with: it asks what you want, proposes the delegation plan and spreads the work across sessions, with a model and effort per task. It also holds the shared rules, the questions and the knowledge path | Everyone |
 | `skills/<mini skill>/` | The sixteen mini skills, one per topic (see the [catalogue](skills/orchestrate-sessions/catalogo.md)) | Whoever runs a task on one topic, alone or in an orchestrated session |
 | [`skills/update-knowledge/`](skills/update-knowledge/SKILL.md) | The skill that updates the knowledge | Whoever maintains the base (and each user, for their personal knowledge) |
@@ -58,18 +58,18 @@ If you stop, calling the skill again for the same project resumes where it left 
 ## Knowledge base
 
 <!-- conhecimento:inicio -->
-413 entries in 30 sections. Most were extracted from the PDF «Dicionário de Boas Práticas e Possibilidades» (Cláudio Baptista, BSO Consulting, 2026-11-03), with the source page in each file; the sections marked «outside the PDF» were written from official sources. Each entry has a summary, the content, a «Para uma skill» line with the criterion to check, and the official sources that back it.
+417 entries in 30 sections. Most were extracted from the PDF «Dicionário de Boas Práticas e Possibilidades» (Cláudio Baptista, BSO Consulting, 2026-11-03), with the source page in each file; the sections marked «outside the PDF» were written from official sources. Each entry has a summary, the content, a «Para uma skill» line with the criterion to check, and the official sources that back it.
 
 | Section | Entries | Section | Entries |
 |---|---|---|---|
-| [Security](knowledge/seguranca/README.md) | 32 | [Structure and documentation](knowledge/estrutura/README.md) | 17 |
+| [Security](knowledge/seguranca/README.md) | 34 | [Structure and documentation](knowledge/estrutura/README.md) | 17 |
 | [Privacy and compliance](knowledge/privacidade/README.md) | 4 | [CI/CD and tools](knowledge/cicd/README.md) | 24 |
-| [Reliability and resilience](knowledge/fiabilidade/README.md) | 10 | [Docker and orchestration](knowledge/docker/README.md) | 14 |
+| [Reliability and resilience](knowledge/fiabilidade/README.md) | 11 | [Docker and orchestration](knowledge/docker/README.md) | 14 |
 | [Design and user experience](knowledge/design/README.md) | 31 | [Infrastructure services](knowledge/infraestrutura/README.md) | 10 |
 | [3D, WebGL and animation](knowledge/3d-webgl/README.md) | 11 | [Digital sovereignty](knowledge/soberania/README.md) | 6 |
 | [SEO and discovery](knowledge/seo/README.md) | 2 | [Governance and process](knowledge/governacao/README.md) | 7 |
 | [API design](knowledge/api/README.md) | 6 | [Cloud and identity](knowledge/nuvem/README.md) | 8 |
-| [Databases](knowledge/base-de-dados/README.md) | 18 | [Sessions, orchestration and cost efficiency](knowledge/custo/README.md) | 8 |
+| [Databases](knowledge/base-de-dados/README.md) | 19 | [Sessions, orchestration and cost efficiency](knowledge/custo/README.md) | 8 |
 | [Python](knowledge/python/README.md) | 13 | [Web publishing and hosting](knowledge/publicacao/README.md) (outside the PDF) | 10 |
 | [Java](knowledge/java/README.md) | 13 | [Building with AI](knowledge/ia/README.md) | 70 |
 | [C#](knowledge/csharp/README.md) | 13 | [Remote access (SSH and RDP)](knowledge/acesso-remoto/README.md) (outside the PDF) | 4 |

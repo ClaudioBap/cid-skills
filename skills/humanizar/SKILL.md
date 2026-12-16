@@ -68,7 +68,7 @@ Por omissão não entra na pasta `knowledge/` (as entradas citam fontes com a po
 
 O verificador apanha o que se reconhece por padrão. Lê depois o que está marcado com **L** em `marcas.md`, no que foi entregue:
 
-- no texto: ritmo das frases, enumerações de três, paralelismos, resumos finais, títulos a mais, números sem fonte;
+- no texto: ritmo das frases, enumerações de três, paralelismos, resumos finais, títulos a mais, números sem fonte. O verificador não distingue um número com fonte de um sem ela: lê cada número, percentagem e preço do que foi entregue e confirma de onde vem;
 - no código: abstrações para um uso só, verificações impossíveis, `utils` onde cai tudo, mensagens de erro genéricas, testes que não testam;
 - na interface: alinhamento genérico (tudo centrado, caixas todas iguais, campos todos da mesma largura, espaçamentos todos iguais), página inicial de modelo, paleta e tipografia por omissão, estados vazios e de erro iguais em todo o lado. O que uma pessoa faz à mão é alinhar a uma grelha e ao conteúdo: larguras que seguem o que recebem, números à direita, mais espaço entre grupos do que dentro deles, assimetrias com intenção. Lê também o contrário, a interface achatada: tudo reto e parado, ações em links sublinhados, nada que responda ao passar, carregar ou focar, e a página inteira feita de blocos brancos da largura toda empilhados, que parece feita por um júnior (secção «Interface achatada» de `marcas.md`). Nem 8 nem 80: o meio de uma aplicação de trabalho bem feita;
 - nas listas, filtros e tabelas: listas com bolas onde cabia uma tabela, filtros em comprimidos redondos em vez de listas pendentes retas, tabelas sem ordenar nem filtrar pelo cabeçalho como no Excel, secções sem separadores nem cartões de resumo, componentes inventados em vez dos de uma biblioteca conhecida;
@@ -89,6 +89,8 @@ Mostra os achados agrupados por categoria (Pontuação, Fórmulas, Estrutura, L�
 2. **Só alguns**: diz-me quais ficam.
 3. **Nenhum**: fica como está, e registo porquê.
 ```
+
+Chamada por outra skill, ou numa sessão que trabalha sem perguntas pelo caminho, a regra é a mesma: sem a resposta do utilizador a uma categoria, a skill só aponta. Os achados dessa categoria ficam no relatório como «por autorizar», e não se corrige um para adiantar.
 
 As categorias de gravidade `media` levam a nota «confirmar a ler» e um exemplo onde a marca pode ser legítima. Mensagens de commit já publicadas não se reescrevem: o achado fica registado para os commits seguintes.
 

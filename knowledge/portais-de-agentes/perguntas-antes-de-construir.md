@@ -6,8 +6,8 @@ paginas: []
 fonte: "https://code.claude.com/docs/en/hooks"
 data_lancamento: null
 confianca: media
-verificado_em: 2026-11-25
-editado_em: 2026-11-25
+verificado_em: 2026-12-16
+editado_em: 2026-12-16
 ---
 
 # Perguntas antes de construir um portal de agentes
@@ -127,10 +127,10 @@ No projeto de origem: começou com prazo de 10 minutos e passou a sem prazo, res
 |---|---|---|
 | Sem notas | Nada a construir | Não se sabe que skill trabalha bem |
 | Cálculo automático (testes, tempo, tamanho do diff) | Sem tokens | Não mede se a skill fez o que promete |
-| A sessão dá nota a cada skill usada, num momento fixo como o push | Quem fez o trabalho sabe o que cada skill entregou | Tende a ser generosa consigo: precisa de teto sem prova |
+| A sessão dá nota a cada skill usada, num momento fixo como o fim do turno ou o push | Quem fez o trabalho sabe o que cada skill entregou | Tende a ser generosa consigo: precisa de teto sem prova |
 | Um avaliador à parte, noutra sessão | Mais isento | Tokens e tempo por avaliação |
 
-No projeto de origem: a sessão dá de 0 a 10 em cada push, com uma frase; sem prova o teto é 6; o orquestrador é o avaliador e não recebe nota. O cálculo automático foi posto de parte pelo dono ([Avaliar as skills em cada push](avaliacao-de-skills-por-push.md)).
+No projeto de origem: a sessão dá de 0 a 10 no fim do turno em que usou a skill, com uma frase; sem prova o teto é 6; o orquestrador é o avaliador e não recebe nota. Até 2026-11-26 a nota saía de cada push, e quase não havia notas. O cálculo automático foi posto de parte pelo dono ([Avaliar as skills no fim do turno](avaliacao-de-skills-por-push.md)).
 
 ### 9. Agente local e licença
 
@@ -185,7 +185,7 @@ No projeto de origem: construído e provado em local, publicado pelo dono com um
 - [Um espaço por pessoa, um projeto por repositório](espaco-por-pessoa-e-projeto-por-repositorio.md) (Portais e mundos de agentes)
 - [Eventos das sessões e origem das skills](eventos-e-origem-das-skills.md) (Portais e mundos de agentes)
 - [Responder às sessões à distância](caixa-de-perguntas-a-distancia.md) (Portais e mundos de agentes)
-- [Avaliar as skills em cada push](avaliacao-de-skills-por-push.md) (Portais e mundos de agentes)
+- [Avaliar as skills no fim do turno](avaliacao-de-skills-por-push.md) (Portais e mundos de agentes)
 - [Licença, emparelhamento e cofre do agente local](agente-local-licenca-e-emparelhamento.md) (Portais e mundos de agentes)
 - [Especificação antes do código](../estrutura/especificacao-antes-do-codigo.md) (Estrutura e documentação)
 - [Decisões registadas (ADR)](../estrutura/decisoes-registadas-adr.md) (Estrutura e documentação)
@@ -207,6 +207,7 @@ Fonte: experiência do projeto de origem e as fontes acima. Não vem do PDF.
 
 ## Histórico
 
+- **2026-11-26**: antes, «No projeto de origem: a sessão dá de 0 a 10 em cada push, com uma frase; sem prova o teto é 6; o orquestrador é o avaliador e não recebe nota.» (experiência do projeto de 2026-11-18). Mudou porque o projeto de origem passou a pedir a nota no fim do turno em que a skill foi usada (ADR 0032, de 2026-11-26). Experiência do projeto. Editado a 2026-12-16.
 - **2026-11-25**: antes, «No projeto de origem: começou só com o dono e passou a equipa, todos a entrar pela conta do GitHub através do Cloudflare Access. A conta é o email que o Access valida, e cada PC tem o seu token de serviço.» (experiência do projeto de 2026-11-18). Mudou porque, no projeto de origem, o GitHub saiu da entrada quando entrou o primeiro colega (pedia leitura das organizações), os papéis passaram para a base do portal, com aprovação de quem entra pela primeira vez, e o dono recusou os tokens de serviço do fornecedor: cada PC passou a ligar-se com um token criado pelo portal. Editado a 2026-11-25.
 - **2026-11-25**: antes, «No projeto de origem: privado por conta com o administrador a ver todos, e depois partilha por repositório. Perguntas, permissões, mensagens às sessões e instruções ficam sempre só de quem as fez. Eventos 7 dias, mensagens 24 horas, notas sem prazo.» (experiência do projeto de 2026-11-18). Mudou porque o projeto de origem juntou um grupo por projeto, com convite aceite e privilégios para mexer, pôs os projetos novos a nascer por partilhar e deixou a cada PC a escolha do que manda ao portal, desligada por omissão; as mensagens às sessões deixaram de ser só de quem as fez, porque os membros do grupo as veem e, com o privilégio de criar, as mandam. Editado a 2026-11-25.
 - **2026-11-25**: antes, «No projeto de origem: três. Um jornal público que se folheia, com as notícias do conhecimento; uma administração com aspeto de ferramenta; e uma escola, onde cada pessoa acompanha as suas sessões.» (experiência do projeto de 2026-11-18). Mudou porque a escola de cada pessoa passou a uma cidade aberta a toda a equipa, e o conhecimento passou a ver-se por todos os que entram, com a mudança reservada ao administrador. Editado a 2026-11-25.

@@ -81,12 +81,15 @@ Quando nenhuma entrada cobre o que o utilizador precisa (um padrão de interface
 ## 4. Desenhar e provar
 
 - Quando há uma decisão (biblioteca de componentes, estrutura de navegação, estratégia de tema), apresenta as opções da mais barata à mais cara, com a base de cada uma e uma recomendação, no formato das perguntas.
-- O critério de fim de cada tarefa parte da linha «Para uma skill» das entradas usadas. A prova é o que qualquer pessoa pode repetir:
+- O critério de fim de cada tarefa parte da linha «Para uma skill» das entradas usadas. A prova é o que qualquer pessoa pode repetir, num browser verdadeiro: o axe corrido em jsdom ou só em testes unitários não vê contraste, sobreposições nem deslocamento, e não substitui esta prova.
+  - o caminho mais curto é `node <pasta desta skill>/scripts/provar-ecra.mjs <endereços> [--larguras 390,1440,1600] [--temas claro,escuro] [--sessao <ficheiro>] [--orcamento]`, corrido na pasta do projeto (precisa de `playwright` e `axe-core` nele). Abre cada endereço em cada largura e tema, corre o axe, mede o deslocamento horizontal da página e de cada tabela, tira o LCP, o CLS e o TBT dessa carga e guarda as capturas e um `resultado.json`. Sai com 1 se houver violações ou deslocamento. Num ecrã com login, a sessão guarda-se à mão num ficheiro de estado do Playwright, nunca com credenciais no comando. Se o projeto já tem o seu próprio percurso com axe e capturas, usa esse;
+  - corre-o logo que o ecrã abre no browser e outra vez no fim, e cola a saída. Um ecrã que ainda não se consegue abrir (falta a API, falta o login) fica dito como «sem prova de browser ainda», com o que falta para a ter;
   - acessibilidade: a verificação automática (por exemplo axe ou Lighthouse) sem erros nos critérios que `acessibilidade-wcag.md` fixa, e a navegação por teclado dos fluxos principais descrita passo a passo;
-  - desempenho: os valores de Core Web Vitals e o orçamento de `orcamento-de-desempenho.md`, medidos e colados;
+  - desempenho: os valores de Core Web Vitals e o orçamento de `orcamento-de-desempenho.md`, medidos e colados. Sem dados de campo, colam-se o LCP, o CLS e o TBT de laboratório, ditos como tal (`desempenho-web-core-web-vitals.md`). Esta prova faz parte da descrição da skill, e nas dez notas que ela teve até 2026-12-15 não apareceu uma única vez;
   - responsividade: capturas nas larguras que `design-responsivo-e-multi-dispositivo.md` indica;
   - SEO, em sites públicos: a validação dos dados estruturados e os pontos de `seo-tecnico.md`;
   - humanização: a saída final do verificador da `humanizar`.
+- No nível topo, a prova não é uma passagem leve: cada ecrã entregue leva as capturas antes e depois nas larguras acordadas, e olhas para cada captura antes de a entregares. Sobreposições (um cabeçalho por cima da migalha, um texto cortado, uma ligação sem sublinhado) só se veem na imagem.
 - Antes de dar a interface por feita, confirma os erros que mais escapam, cada um com a entrada que o explica:
   - um só deslocamento por zona: capturas a 1600 e a 390 px sem barras de scroll a mais; a moldura ocupa a altura do ecrã, o menu lateral não se desloca inteiro e o bloco da conta fica fixo em baixo; numa vista de lista e detalhe, cada painel desloca-se sozinho e a roda num não mexe no resto (`navegacao-e-arquitetura-de-informacao.md`);
   - nenhuma tabela se desloca para o lado: mede-se a caixa de cada tabela (`scrollWidth` contra `clientWidth`) de 1920 a 390 px, e não só a página, e sem lugar a tabela passa a cartões pela largura do sítio onde está (`tabelas-e-dados-densos.md`);
@@ -102,7 +105,7 @@ Quando nenhuma entrada cobre o que o utilizador precisa (um padrão de interface
 
 - O que foi desenhado, o nível e de onde veio.
 - As entradas usadas e as fontes novas registadas.
-- As provas: acessibilidade, desempenho, responsividade, os erros que mais escapam (passo 4), SEO, humanização (com os achados que ficaram e porquê).
+- As provas: acessibilidade, desempenho, responsividade, os erros que mais escapam (passo 4), SEO, humanização (com os achados que ficaram e porquê). Para cada uma, a saída colada ou «por correr», com o comando.
 - O que ficou por preencher.
 
 

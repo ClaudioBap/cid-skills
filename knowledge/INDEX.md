@@ -20,11 +20,11 @@ Mapa de todos os ficheiros de `knowledge/`, extraídos do PDF **Dicionário de B
 - A entrada «Decisões registadas (ADR)» aparece nas págs. 42 e 59; está num só ficheiro (`estrutura/`) e a secção Governação aponta para ele.
 - **⚠️ Fora do PDF:** as secções `javascript/`, `node/`, `publicacao/`, `acesso-remoto/` e `plataformas/` não vêm do PDF. Cada ponto liga à fonte oficial que o apoia (MDN, Node.js, npm, OWASP, etc., consulta a 2026-11-03); os pontos marcados «sem fonte oficial» são convenções escritas pelo assistente. Têm `paginas: []` e a origem no campo `fonte`.
 - **Fontes oficiais:** as entradas que vêm do PDF têm, quando foi possível, uma secção «Fontes oficiais» com ligações externas que as apoiam (consulta a 2026-11-04). Quando uma fonte oficial diz algo diferente ou mais atual, fica uma «Nota (fonte oficial)» e o texto do PDF mantém-se. A lista dos sites por tema, que o agente de atualização percorre, está em [FONTES.md](FONTES.md).
-- Totais: 30 secções; 238 entradas do PDF em 237 ficheiros; 175 entradas fora do PDF; 412 ficheiros de entrada no total.
+- Totais: 30 secções; 238 entradas do PDF em 237 ficheiros; 179 entradas fora do PDF; 416 ficheiros de entrada no total.
 
 ## Secções
 
-### 1. [Segurança](seguranca/README.md) — págs. 3–9 (32 entradas)
+### 1. [Segurança](seguranca/README.md) — págs. 3–9 (34 entradas)
 
 - [Autorização no servidor, negar por omissão](seguranca/autorizacao-no-servidor.md) — A decisão de quem pode o quê vive no servidor, cada endpoint declara o que exige e, sem declaração, recusa. *(pág. 3)*
 - [Defesa contra XSS: escapar e CSP](seguranca/defesa-contra-xss.md) — Escapar por omissão todo o texto do utilizador e ter uma CSP sem `unsafe-inline` como segunda rede. *(pág. 3)*
@@ -58,6 +58,8 @@ Mapa de todos os ficheiros de `knowledge/`, extraídos do PDF **Dicionário de B
 - [Um link enviado por email nunca dá sessão](seguranca/links-por-email-sem-sessao.md) — Um email de convite, de aceitação ou de recuperação leva quem o recebe à página de entrada; é lá que a pessoa se autentica. Um token num link é de uso único, expira e não abre sessão. *(fora do PDF)*
 - [Cyber Resilience Act, obrigações de quem coloca software ou equipamentos no mercado da UE](seguranca/cyber-resilience-act.md) — O Regulamento (UE) 2024/2847 aplica-se aos produtos com elementos digitais disponibilizados no mercado da UE numa atividade comercial, a pagar ou de graça. Desde 11 de setembro de 2026 o fabricante notifica as vulnerabilidades ativamente exploradas e os incidentes graves pela plataforma única da ENISA, em 24 e 72 horas; a partir de 11 de dezembro de 2027 aplicam-se os requisitos dos produtos, entre eles a lista de materiais do software (SBOM), a política de divulgação coordenada de vulnerabilidades e um período de suporte de pelo menos cinco anos. *(fora do PDF)*
 - [Diretiva NIS2, entidades abrangidas, medidas mínimas e notificação de incidentes](seguranca/nis2-entidades-medidas-e-notificacao.md) — A NIS2 obriga as entidades essenciais e importantes dos setores dos seus anexos, a partir das médias empresas, a aplicar dez medidas mínimas de cibersegurança aprovadas pela gestão e a notificar cada incidente significativo em três tempos: aviso prévio em 24 horas, notificação em 72 horas e relatório final num mês. Em Portugal foi transposta pelo Decreto-Lei n.º 125/2025. *(fora do PDF)*
+- [Cabeçalhos do proxy: só vale o que um proxy de confiança escreveu](seguranca/cabecalhos-do-proxy-de-confianca.md) — `X-Forwarded-For`, `X-Forwarded-Proto` e `X-Forwarded-Host` chegam com o que o cliente quiser lá pôr. Para limites de taxa, listas de acesso e registos de segurança só conta o valor que um proxy de confiança acrescentou, e quem são esses proxies fica configurado por extenso. *(fora do PDF)*
+- [Corridas entre verificar e usar](seguranca/corridas-entre-verificar-e-usar.md) — Um fluxo que verifica um estado e só depois age sobre ele (um token por usar, um limite, um fator de autenticação) pode ser ultrapassado por dois pedidos ao mesmo tempo. A verificação e a ação fazem-se numa só operação atómica, e a prova é um teste com pedidos em paralelo. *(fora do PDF)*
 
 ### 2. [Privacidade e conformidade](privacidade/README.md) — pág. 10 (4 entradas)
 
@@ -66,7 +68,7 @@ Mapa de todos os ficheiros de `knowledge/`, extraídos do PDF **Dicionário de B
 - [Analytics com privacidade](privacidade/analytics-com-privacidade.md) — Medir o uso sem cookies nem perfis, com agregados e sem enviar dados pessoais a terceiros. *(pág. 10)*
 - [Minimização e retenção](privacidade/minimizacao-e-retencao.md) — Recolher o mínimo, com justificação por campo, prazo de retenção e apagamento automático. *(pág. 10)*
 
-### 3. [Fiabilidade e resiliência](fiabilidade/README.md) — págs. 11–12 (10 entradas)
+### 3. [Fiabilidade e resiliência](fiabilidade/README.md) — págs. 11–12 (11 entradas)
 
 - [SLO, SLI e orçamento de erro](fiabilidade/slo-sli-e-orcamento-de-erro.md) — Definir o que se mede (SLI), a meta (SLO) e usar o orçamento de erro para decidir entre lançar e estabilizar. *(pág. 11)*
 - [Degradação graciosa](fiabilidade/degradacao-graciosa.md) — Timeouts, retries com recuo, circuit breaker e fallback: melhor servir menos do que cair por inteiro. *(pág. 11)*
@@ -78,6 +80,7 @@ Mapa de todos os ficheiros de `knowledge/`, extraídos do PDF **Dicionário de B
 - [Monitorização: os quatro sinais dourados](fiabilidade/monitorizacao-quatro-sinais.md) — Quatro medidas chegam para saber se um serviço está bem (latência, tráfego, erros e saturação), e recolhem-se com um padrão aberto em vez da ferramenta de um só fornecedor. *(fora do PDF)*
 - [Operação padronizada e runbooks](fiabilidade/operacao-padronizada-e-runbooks.md) — As operações de rotina, pontuais e de emergência seguem procedimentos escritos e iguais para todos, apoiados em infraestrutura como código, monitorização e entregas seguras. *(fora do PDF)*
 - [Prontidão operacional e passagem](fiabilidade/prontidao-operacional-e-passagem.md) — Uma plataforma só se entrega a quem a vai operar quando existem, com prova, monitorização, runbooks, cópias testadas, processo de incidentes, registo de alterações e sondas de saúde. *(fora do PDF)*
+- [Escritas em dois sistemas](fiabilidade/escritas-em-dois-sistemas.md) — Uma operação que escreve na base de dados e noutro sistema (um fornecedor de identidade, uma fila, um serviço de email, uma API externa) não tem uma transação que cubra os dois. Decide-se a ordem, o que acontece se falhar a meio e como se retoma: com uma outbox gravada na mesma transação, ou com uma compensação que se pode repetir. *(fora do PDF)*
 
 ### 4. [Design e experiência de utilizador](design/README.md) — págs. 13–19 (31 entradas)
 
@@ -141,7 +144,7 @@ Mapa de todos os ficheiros de `knowledge/`, extraídos do PDF **Dicionário de B
 - [Paginação, filtros e limites](api/paginacao-filtros-e-limites.md) — Nunca devolver listas sem limite: paginar, filtrar e limitar tamanho e taxa. *(págs. 25, 26)*
 - [GraphQL: quando e cuidados](api/graphql-quando-e-cuidados.md) — GraphQL serve quando o cliente molda a resposta, mas exige limitar complexidade e autorizar por campo. *(pág. 26)*
 
-### 8. [Base de dados](base-de-dados/README.md) — págs. 27–30 (18 entradas)
+### 8. [Base de dados](base-de-dados/README.md) — págs. 27–30 (19 entradas)
 
 - [Nomenclatura](base-de-dados/nomenclatura.md) — Nomes consistentes em `snake_case`, uma convenção mantida e nomes que dizem o conteúdo. *(pág. 27)*
 - [Chaves primárias](base-de-dados/chaves-primarias.md) — Toda a tabela tem chave primária estável, e as chaves referenciadas nunca se reutilizam nem renumeram. *(pág. 27)*
@@ -161,6 +164,7 @@ Mapa de todos os ficheiros de `knowledge/`, extraídos do PDF **Dicionário de B
 - [Microsoft Fabric (OneLake, Lakehouse, Warehouse, capacidade e segurança)](base-de-dados/microsoft-fabric.md) — O Fabric é uma plataforma de análise em SaaS sobre um só lago, o OneLake. Escolhe-se Lakehouse para Spark e dados de qualquer forma, Warehouse para T-SQL com transações entre tabelas, e base de dados SQL para o operacional; paga-se por uma capacidade (SKU F) que se pode pausar, e a segurança de cada dado impõe-se na origem. *(fora do PDF)*
 - [MongoDB: consistência, réplicas, sharding, segurança e Atlas](base-de-dados/mongodb-consistencia-escala-seguranca-e-atlas.md) — O MongoDB tem transações entre documentos, mas o desenho do esquema deve evitá-las. Uma réplica (replica set) dá disponibilidade, o sharding só se usa com uma boa chave, o controlo de acesso vem desligado por omissão, e o Atlas é o serviço gerido, com um escalão gratuito limitado e sem backups nele. *(fora do PDF)*
 - [MongoDB: modelo de documentos, índices e agregação](base-de-dados/mongodb-modelo-indices-e-agregacao.md) — Usa-se MongoDB quando os dados se leem juntos e o esquema muda; o que se lê junto guarda-se junto (embutido), e referencia-se quando o filho cresce sem limite. Os índices compostos seguem a regra Igualdade, Ordenação, Intervalo (ESR) e medem-se com `explain`, e a agregação corre em estágios com limite de memória. *(fora do PDF)*
+- [Isolamento por organização com segurança ao nível da linha (RLS)](base-de-dados/isolamento-por-organizacao-com-rls.md) — Num esquema partilhado por várias organizações, a base recusa as linhas das outras com políticas de segurança ao nível da linha: ligadas e forçadas em cada tabela, com a condição da organização numa política restritiva, e com a aplicação ligada por um papel que não lhes passa por cima. *(fora do PDF)*
 
 ### 9. [Boas práticas de Python](python/README.md) — págs. 31–34 (13 entradas)
 
@@ -489,7 +493,7 @@ Mapa de todos os ficheiros de `knowledge/`, extraídos do PDF **Dicionário de B
 ### 27. [Portais e mundos de agentes](portais-de-agentes/README.md) — ⚠️ fora do PDF (9 entradas)
 
 - [Licença, emparelhamento e cofre do agente local](portais-de-agentes/agente-local-licenca-e-emparelhamento.md) — Para conduzir o Claude Code a partir de um portal, um agente em cada PC corre o binário `claude` oficial, sem o modificar, como subprocesso e com o login que a própria pessoa fez; nunca toca nas credenciais do Claude, só faz ligações de saída, só executa pedidos assinados por um browser emparelhado com um código mostrado no PC, guarda as chaves num cofre cifrado pelo sistema (DPAPI no Windows) e só trabalha nas pastas autorizadas no próprio PC. O telemóvel faz tudo menos instalar. *(fora do PDF)*
-- [Avaliar as skills em cada push](portais-de-agentes/avaliacao-de-skills-por-push.md) — Depois de um `git push` que enviou alguma coisa, um hook `PostToolUse` devolve à sessão, em `additionalContext`, o pedido para dar uma nota de 0 a 10 a cada skill usada no projeto desde o push anterior, com o critério escrito por extenso; a sessão avalia, um script tira os segredos e envia, e as notas ficam numa pauta por projeto, sem prazo. É autoavaliação feita por um modelo: serve para ver tendências, não substitui um eval. *(fora do PDF)*
+- [Avaliar as skills no fim do turno](portais-de-agentes/avaliacao-de-skills-por-push.md) — No fim de um turno em que a sessão usou skills, um hook `Stop` devolve-lhe, em `additionalContext`, o pedido para dar uma nota de 0 a 10 a cada uma, com o critério escrito por extenso; a sessão avalia, um script tira os segredos e envia, e as notas ficam numa pauta por projeto, sem prazo. Até 2026-11-26 o pedido saía de cada `git push`. É autoavaliação feita por um modelo: serve para ver tendências, não substitui um eval. *(fora do PDF)*
 - [Responder às sessões à distância](portais-de-agentes/caixa-de-perguntas-a-distancia.md) — As perguntas (`AskUserQuestion`) e os pedidos de permissão de uma sessão do Claude Code chegam ao portal por um hook `PermissionRequest` síncrono, com timeout longo, que espera sem prazo enquanto o diálogo local também está aberto; ganha a primeira resposta, dada no portal ou no Claude Code. A Caixa separa as perguntas por projeto, avisa por Web Push sem conteúdo, desenha-se primeiro para o telemóvel e só mostra cada pergunta a quem a fez. *(fora do PDF)*
 - [Um espaço por pessoa, um projeto por repositório](portais-de-agentes/espaco-por-pessoa-e-projeto-por-repositorio.md) — A pessoa é a identidade que o fornecedor de acesso já valida e cada PC entra com um token próprio; o projeto é o repositório git, identificado pelo endereço do `origin` normalizado ou, sem ele, pelo primeiro commit, e nunca pela pasta; só aparecem sessões em repositórios que a pessoa adicionou, e quem adicionou o mesmo repositório partilha a sala, com perguntas, permissões e instruções sempre privadas. *(fora do PDF)*
 - [Eventos das sessões e origem das skills](portais-de-agentes/eventos-e-origem-das-skills.md) — Um portal sabe o que as sessões do Claude Code estão a fazer por hooks assíncronos que mandam o tipo do evento, a sessão, o projeto e o nome da skill ou do agente, e nunca conteúdo; um batimento diz que a sessão continua viva; e a origem de cada skill descobre-se procurando nos sítios onde a documentação diz que as skills vivem, pela mesma ordem, sem ler o conteúdo nem a transcrição. *(fora do PDF)*

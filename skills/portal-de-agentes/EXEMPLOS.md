@@ -26,7 +26,7 @@ Decide e desenha um portal onde uma equipa acompanha o trabalho dos seus agentes
 **O que a skill faz:**
 
 1. Pergunta primeiro o que a pessoa quer ver e porquê. A resposta («quem está à espera de mim») pede só uma lista de estados e uma caixa de perguntas, e a skill propõe isso como opção mais barata. A pessoa quer também ver a equipa a trabalhar, num mundo.
-2. Segue `perguntas-antes-de-construir.md`: contas pelo fornecedor de acesso, um espaço por pessoa, um projeto por repositório git, perguntas e instruções privadas, notas às skills em cada push, sem agente local por agora.
+2. Segue `perguntas-antes-de-construir.md`: contas pelo fornecedor de acesso, um espaço por pessoa, um projeto por repositório git, perguntas e instruções privadas, notas às skills no fim de cada turno, sem agente local por agora.
 3. Propõe três mundos para o público da equipa (uma lista com estados, um escritório em open space, uma escola em que o projeto é o professor e as skills são alunos). A pessoa escolhe a escola.
 4. A `design-3d-motion` faz a maqueta com cada estado, a 390 px e em ecrã largo, em claro e em escuro. A pessoa aprova.
 5. O plano sai em cinco fases. A primeira só fecha quando uma sessão real aparece na lista e muda de estado.

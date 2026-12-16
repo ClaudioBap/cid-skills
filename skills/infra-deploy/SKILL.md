@@ -69,7 +69,8 @@ Quando nenhuma entrada cobre o fornecedor ou a ferramenta em causa, ou os limite
 3. **Contentores.** Imagem mínima e endurecida, utilizador sem privilégios, configuração por variáveis de ambiente, sondas de saúde, volumes só onde há estado.
 4. **Segredos e variáveis.** Cada valor que o utilizador tem de criar (conta, domínio, chave de API, segredo de cliente) vai para o `.env.example` com o nome e o formato, e para «Por preencher» de `entrega.md`. O resto continua até ao fim.
 5. **Jurisdição.** Para cada serviço externo, regista a localização dos dados e a fonte; se não está na UE e o projeto o exige (P11), a decisão volta ao utilizador com alternativas.
-6. **Prova.** Pipeline verde em cada evento que ouve, com o registo de cada execução: um push ao branch de produção e um pull request de teste, porque um passo pode precisar de uma permissão que só falta no pull request (`cicd/seguranca-do-pipeline.md`); imagem construída e a correr; deploy e reversão feitos em teste, e cada deploy seguido do smoke test que confirma a configuração (`cicd/observabilidade-do-deploy.md`).
+6. **Ensaio de ponta a ponta.** Antes da prova, corre o fluxo de publicação inteiro pelo menos uma vez contra um alvo de ensaio (um registo local, um ambiente de teste, uma cópia do servidor): construir, publicar, confirmar com o smoke test, reverter e repor. Quando a regra do projeto só deixa publicar à mão, corre-se o mesmo fluxo contra o alvo de ensaio e o relatório diz o que ficou por correr em produção, e porquê. Uma execução que falha sem causa apurada não se repete até passar: apura-se a causa, ou fica no relatório como falha por resolver. Nas notas às skills de 2026-11-18 a 2026-12-15, o revisor achou falhas no fluxo de publicação em quatro voltas, e duas vezes o fluxo ficou por correr.
+7. **Prova.** Pipeline verde em cada evento que ouve, com o registo de cada execução: um push ao branch de produção e um pull request de teste, porque um passo pode precisar de uma permissão que só falta no pull request (`cicd/seguranca-do-pipeline.md`); imagem construída e a correr; deploy e reversão feitos em teste, e cada deploy seguido do smoke test que confirma a configuração (`cicd/observabilidade-do-deploy.md`).
 
 ## 5. Publicar e verificar
 
@@ -87,6 +88,7 @@ Tem de terminar com `✓ Publicação verificada`. Se o projeto não está expos
 
 - A decisão de publicação (alojamento, domínio, TLS, borda, administração) e as razões.
 - O pipeline, as imagens e os ambientes montados, cada um com a prova.
+- O ensaio de ponta a ponta: o alvo, os comandos e a saída, e o que ficou por correr em produção.
 - A tabela de serviços externos com a jurisdição dos dados.
 - O que ficou por preencher pelo utilizador, com onde se obtém cada valor.
 - O que ficou fora do âmbito e para onde foi: a skill, pelo nome, ou «fora da base».

@@ -91,7 +91,7 @@ O aspeto nunca se declara dentro da skill. O `SKILL.md` aceita um campo `metadat
 - [Escolher o mundo de cada público](um-mundo-por-publico.md) (Portais e mundos de agentes)
 - [Quando compensa um portal de agentes e como se monta](portal-de-agentes-quando-e-como.md) (Portais e mundos de agentes)
 - [Eventos das sessões e origem das skills](eventos-e-origem-das-skills.md) (Portais e mundos de agentes)
-- [Avaliar as skills em cada push](avaliacao-de-skills-por-push.md) (Portais e mundos de agentes)
+- [Avaliar as skills no fim do turno](avaliacao-de-skills-por-push.md) (Portais e mundos de agentes)
 - [Um espaço por pessoa, um projeto por repositório](espaco-por-pessoa-e-projeto-por-repositorio.md) (Portais e mundos de agentes)
 - [Mundo 3D movido por agentes](../3d-webgl/mundo-3d-movido-por-agentes.md) (3D, WebGL e animação)
 - [Cor com significado](../design/cor-com-significado.md) (Design e experiência de utilizador)

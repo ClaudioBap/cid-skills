@@ -23,6 +23,12 @@ Sites oficiais que o agente de atualização percorre, por secção de `knowledg
 | [Entra: security defaults](https://learn.microsoft.com/en-us/entra/fundamentals/security-defaults) | MFA sem licença extra |
 | [Entra: fluxo de código de autorização](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-auth-code-flow) | PKCE, state e nonce no Entra |
 | [MITRE CWE](https://cwe.mitre.org/) | catálogo de fraquezas de software, com mitigação |
+| [OWASP ASVS 5.0.0](https://github.com/OWASP/ASVS/tree/v5.0.0/5.0/en) | Requisitos por capítulo e nível: V2 (lógica de negócio), V7 (sessões), V15 (concorrência segura) |
+| [MDN: X-Forwarded-For](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-Forwarded-For) | O cabeçalho forja-se; só valem os endereços escritos por proxies de confiança |
+| [RFC 7239 Forwarded HTTP Extension](https://www.rfc-editor.org/rfc/rfc7239.html) | O cabeçalho `Forwarded` e a secção sobre a validade do que ele diz |
+| [nginx: ngx_http_realip_module](https://nginx.org/en/docs/http/ngx_http_realip_module.html) | De que endereços o nginx aceita o endereço real do cliente |
+| [Express: behind proxies](https://expressjs.com/en/guide/behind-proxies.html) | `trust proxy` e o que o cliente pode forjar |
+| [Docker Engine security](https://docs.docker.com/engine/security/) | Quem pode controlar o daemon; a API só com TLS e numa rede de confiança |
 | [NIST CSRC](https://csrc.nist.gov/) | publicações NIST: autenticação, resposta a incidentes, SSDF, contentores |
 | [ENISA](https://www.enisa.europa.eu/) | ameaças, publicações e orientações de cibersegurança da UE |
 | [CNCS Portugal](https://www.cncs.gov.pt/) | referência nacional e incidentes (não lida: bloqueia acesso automático) |
@@ -53,6 +59,9 @@ Sites oficiais que o agente de atualização percorre, por secção de `knowledg
 | [AWS Well-Architected – Reliability](https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/welcome.html) | Boas práticas de fiabilidade: idempotência, retries, DR testado |
 | [Azure Well-Architected – Reliability](https://learn.microsoft.com/en-us/azure/well-architected/reliability/) | Metas, testes de resiliência, recuperação de desastre, padrões |
 | [Azure Architecture Center – padrões](https://learn.microsoft.com/en-us/azure/architecture/patterns/) | Circuit breaker, retry, bulkhead e outros padrões de resiliência |
+| [AWS Prescriptive Guidance: Transactional outbox](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html) | A escrita em dois sistemas e a outbox gravada na mesma transação |
+| [Azure Architecture Center: Compensating Transaction](https://learn.microsoft.com/en-us/azure/architecture/patterns/compensating-transaction) | Desfazer passos já feitos, com compensação idempotente e retomável |
+| [Azure Architecture Center: Saga](https://learn.microsoft.com/en-us/azure/architecture/patterns/saga) | Transações locais em sequência, sem isolamento entre serviços, e as contramedidas |
 | [Documentação k6](https://grafana.com/docs/k6/latest/) | Tipos de teste de carga e utilização da ferramenta |
 | [Documentação Gatling](https://docs.gatling.io/) | Testes de carga com Gatling |
 | [Documentação Locust](https://docs.locust.io/en/stable/) | Testes de carga com Locust |
@@ -141,6 +150,9 @@ Sites oficiais que o agente de atualização percorre, por secção de `knowledg
 | [PostgreSQL — Índices](https://www.postgresql.org/docs/current/indexes.html) | Tipos de índice, custo e uso |
 | [PostgreSQL — EXPLAIN](https://www.postgresql.org/docs/current/using-explain.html) | Ler o plano de execução |
 | [PostgreSQL — Isolamento](https://www.postgresql.org/docs/current/transaction-iso.html) | Níveis de isolamento e falhas de serialização |
+| [PostgreSQL — Row Security Policies](https://www.postgresql.org/docs/current/ddl-rowsecurity.html) | Segurança ao nível da linha: negação por omissão, quem passa por cima, canal encoberto |
+| [PostgreSQL — CREATE POLICY](https://www.postgresql.org/docs/current/sql-createpolicy.html) | `USING`, `WITH CHECK`, políticas permissivas e restritivas |
+| [PostgreSQL — Explicit Locking](https://www.postgresql.org/docs/current/explicit-locking.html) | Bloqueios de linha, bloqueios consultivos e ordem contra deadlocks |
 | [PostgreSQL — Backup e restauro](https://www.postgresql.org/docs/current/backup.html) | Estratégias de backup: dump, ficheiros, arquivo contínuo |
 | [SQL Server — Backup e restauro](https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/back-up-and-restore-of-sql-server-databases) | Testar restauro, cifrar, guardar separado |
 | [OWASP SQL Injection Prevention](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html) | Queries parametrizadas e menor privilégio |
