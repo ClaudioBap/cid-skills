@@ -691,7 +691,6 @@ Pontos que o agente de atualização verifica sempre, a pedido do dono do reposi
 |---|---|---|
 | IA | Se a OpenAI lança cursos ou certificação equivalentes; se sim, trazer toda a informação | [https://academy.openai.com/](https://academy.openai.com/) |
 | IA | Microsoft GraphRAG em modo de manutenção (3.3.0 a 2026-10-08): avisar se for descontinuado ou se a LazyGraphRAG entrar no pacote open source | [https://pypi.org/project/graphrag/](https://pypi.org/project/graphrag/) |
-| IA | Plataforma de fine-tuning da OpenAI em encerramento (já fechada a novos utilizadores): data final | [https://developers.openai.com/api/docs/guides/model-optimization](https://developers.openai.com/api/docs/guides/model-optimization) |
 | IA | Hugging Face TGI em modo de manutenção: avisar se for descontinuado | [https://huggingface.co/docs/text-generation-inference](https://huggingface.co/docs/text-generation-inference) |
 | IA | Licença do Llama por ler (llama.com redireciona para outro site); ler o texto atual da licença | [https://www.llama.com/](https://www.llama.com/) |
 | IA | OpenAI: `tts-1`, `tts-1-hd` e `gpt-4o-mini-tts` desligam a 2027-01-06; a substituição é o `gpt-realtime-2.1-mini` pela Realtime API; confirmar a data e o preço | [https://developers.openai.com/api/docs/guides/text-to-speech](https://developers.openai.com/api/docs/guides/text-to-speech) |
