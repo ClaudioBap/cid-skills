@@ -70,9 +70,9 @@ Antes de tudo, o pedido. Sem argumento, faz uma só pergunta: todos os temas (re
 
 Se parte do pedido é de outra skill (ver «Âmbito»), diz qual e porquê antes da primeira pergunta e recomenda-a. Esta skill só corre com `/update-knowledge`, por isso nenhuma skill mãe a chama e não há parte a devolver.
 
-1. **Encontrar o repositório.** A base partilhada trabalha-se numa cópia git de `ClaudioBap/dictionary-skills`, e não na cópia instalada pelo `npx`.
+1. **Encontrar o repositório.** A base partilhada trabalha-se numa cópia git de `ClaudioBap/cid-skills`, e não na cópia instalada pelo `npx`.
    - Se o diretório atual (ou um pai) tiver `knowledge/INDEX.md`, usa-o.
-   - Senão, pergunta ao utilizador onde está a cópia, ou propõe clonar com `gh repo clone ClaudioBap/dictionary-skills`.
+   - Senão, pergunta ao utilizador onde está a cópia, ou propõe clonar com `gh repo clone ClaudioBap/cid-skills`.
    - Se o utilizador não tiver nem quiser a cópia (por exemplo, só instalou as skills), trabalha em **modo local**: as fontes da base partilhada leem-se na cópia instalada, sem a alterar, e o que se encontrar vai para o conhecimento pessoal. Ver «Modo local», no passo 5.
    - Se pediu `pessoal`, salta a base partilhada e faz só o passo 5, com as fontes pessoais.
 2. Com a cópia git, trabalha no `main` (sem ramos à parte) e faz `git pull`. Se `git status` mostrar alterações em `knowledge/` de uma corrida anterior que não chegou a publicar, trata delas antes de procurar novidades: escreve as linhas do `CHANGELOG.md` que faltem (o `verificar-alteracoes.mjs` diz quais) e publica-as com o passo 4. Uma corrida nunca começa em cima de trabalho por gravar.

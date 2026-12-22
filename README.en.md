@@ -110,7 +110,7 @@ It keeps the knowledge base and the personal knowledge up to date. It only runs 
 
 It does not get around sites that block automated access: in those cases it asks you to open the page and paste the content, or records the source as unread.
 
-To maintain the shared base, work on a git clone of this repository (`gh repo clone ClaudioBap/dictionary-skills`), not on the installed copy. If you only installed the skills, it runs in **local mode**: it goes through the same sources as the shared base, but stores the changes in your personal knowledge without touching the installed copy (which `npx skills update` would replace).
+To maintain the shared base, work on a git clone of this repository (`gh repo clone ClaudioBap/cid-skills`), not on the installed copy. If you only installed the skills, it runs in **local mode**: it goes through the same sources as the shared base, but stores the changes in your personal knowledge without touching the installed copy (which `npx skills update` would replace).
 
 When it opens, `orchestrate-sessions` shows the date of the last shared-base update and of your local knowledge. If the more recent one is over 3 months old, it asks whether you want to run `/update-knowledge` before starting, noting that the changes stay in your local knowledge and that the update uses tokens.
 
@@ -125,7 +125,7 @@ Requirements:
 Every skill in the collection, with a single command:
 
 ```bash
-npx skills@latest add ClaudioBap/dictionary-skills --skill '*'
+npx skills@latest add ClaudioBap/cid-skills --skill '*'
 ```
 
 Skills added to the collection later are picked up by the same command, except those in testing (see [In testing](#in-testing)). Once installed, you start with `orchestrate-sessions` (see [Usage](#usage)).
@@ -133,7 +133,7 @@ Skills added to the collection later are picked up by the same command, except t
 To install a single mini skill, add `orchestrate-sessions`, `update-knowledge` and `humanizar`, which they all need: the first holds the path to the knowledge base, the shared rules and the questions, the second keeps the knowledge current and the third checks what is delivered. For example:
 
 ```bash
-npx skills@latest add ClaudioBap/dictionary-skills --skill seguranca --skill orchestrate-sessions --skill update-knowledge --skill humanizar
+npx skills@latest add ClaudioBap/cid-skills --skill seguranca --skill orchestrate-sessions --skill update-knowledge --skill humanizar
 ```
 
 - Without options, the skill is installed in the current project and only shows up in sessions opened in that folder. To have it in every project, add `-g`.
@@ -229,14 +229,14 @@ Today, `correction-loop` and `start-project-with-trust` are in testing. The othe
 In the trials, on an error with a failing test, a simple prompt reached the same fix in less than half the time and for about half the cost. The results are in [`medicao.md`](skills/correction-loop/medicao.md). The owner decided to close it on 2026-11-25, with no further investment. It only counts again if it beats a simple prompt in a case where locating by bisection (testing versions from the middle of the history) makes a difference, such as a regression with no test that points to the cause. Whoever wants to try it installs it by name:
 
 ```bash
-npx skills@latest add ClaudioBap/dictionary-skills --skill correction-loop
+npx skills@latest add ClaudioBap/cid-skills --skill correction-loop
 ```
 
 `skills/start-project-with-trust/` is in testing and is not installed with `--skill '*'`: the `metadata.internal` field of its `SKILL.md` leaves it out. It is the full version of starting a client project, with the goal loop up to «Plano aprovado», the checkers and the hooks (see [start-project-with-trust](#start-project-with-trust) and [How the goal loop is enforced](#how-the-goal-loop-is-enforced)). It uses the rules, the questions and the knowledge path from `orchestrate-sessions`, so it is installed after the collection. It takes two commands, because the installer only brings a skill in testing when it is requested by name, without `'*'` in the same request:
 
 ```bash
-npx skills@latest add ClaudioBap/dictionary-skills --skill '*'
-npx skills@latest add ClaudioBap/dictionary-skills --skill start-project-with-trust
+npx skills@latest add ClaudioBap/cid-skills --skill '*'
+npx skills@latest add ClaudioBap/cid-skills --skill start-project-with-trust
 ```
 
 Then call it with `/start-project-with-trust <project-name>`.
