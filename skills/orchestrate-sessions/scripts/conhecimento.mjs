@@ -11,7 +11,7 @@ import { homedir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const REPOSITORIO = 'https://github.com/ClaudioBap/dictionary-skills';
+const REPOSITORIO = 'https://github.com/ClaudioBap/cid-skills';
 
 export function caminhoConhecimento({ atualizar = false } = {}) {
   const tem = (p) => p && existsSync(join(p, 'INDEX.md'));
