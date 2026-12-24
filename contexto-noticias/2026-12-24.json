@@ -1,0 +1,2360 @@
+{
+  "gerado_em": "2026-12-24T09:04:48.596Z",
+  "itens": [
+    {
+      "id": "2026-12-24-github-com-apache-kafka-releases-tag-4-4-a5748ca3",
+      "o_que_muda": "Sai a versão candidata 4.4.1-rc1 do Apache Kafka, etiquetada a 24 de dezembro. A página só mostra o identificador da versão e a etiqueta; não traz lista de alterações.",
+      "porque_importa": "Não há ligação clara a nenhuma entrada da base: as candidatas tratam de assets locais, alojamento estático, imagens, erros em Rust e erros em JavaScript.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-24-github-com-n8n-io-n8n-releases-tag-n8n-4-165cf194",
+      "o_que_muda": "Sai a versão 2.50.20 do n8n (24 de dezembro de 2026), com duas correções: o pedido DeleteObjects do S3 passa a enviar o cabeçalho Content-MD5, e o nó Linear passa a marcar a chave de API como obrigatória.",
+      "porque_importa": "Interessa a quem corre o n8n: a base indica atualizar a instância pelo menos uma vez por mês e explica os canais de versões. Esta notícia é só de correções, sem novidades descritas.",
+      "entradas": [
+        {
+          "id": "n8n/alojar-e-atualizar",
+          "titulo": "Alojar, escalar e atualizar o n8n"
+        },
+        {
+          "id": "n8n/licenca-e-versoes",
+          "titulo": "Licença, versões e canais do n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-24-github-com-n8n-io-n8n-releases-tag-n8n-4-6d49c821",
+      "o_que_muda": "Sai a n8n@3.7.6, marcada como «Latest» na página, com duas correções: dar nome à versão do n8n quando um ramo de promoção não tem manifest.json, e remover o acesso SSO a projetos quando falta o claim de papéis de projeto.",
+      "porque_importa": "Interessa a quem usa a instância e atualiza versões. A base trata de canais e de atualizações, mas não descreve SSO nem promoção entre ramos.",
+      "entradas": [
+        {
+          "id": "n8n/alojar-e-atualizar",
+          "titulo": "Alojar, escalar e atualizar o n8n"
+        },
+        {
+          "id": "n8n/licenca-e-versoes",
+          "titulo": "Licença, versões e canais do n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-24-github-com-n8n-io-n8n-releases-tag-n8n-4-e4bf027c",
+      "o_que_muda": "Sai a n8n@3.8.2, marcada como pré-lançamento, com uma correção: remover o acesso SSO a projetos quando o claim de papéis de projeto está em falta. É uma correção parecida à da 3.7.6.",
+      "porque_importa": "A base distingue canais de versões, e esta é um pré-lançamento. O texto não diz se a correção chega ao canal estável.",
+      "entradas": [
+        {
+          "id": "n8n/alojar-e-atualizar",
+          "titulo": "Alojar, escalar e atualizar o n8n"
+        },
+        {
+          "id": "n8n/licenca-e-versoes",
+          "titulo": "Licença, versões e canais do n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-24-github-com-ollama-ollama-releases-tag-v0-ff73334c",
+      "o_que_muda": "Sai a v0.40.26-rc1 do Ollama, um pré-lançamento. Traz um runtime de agente nativo, gravação e carregamento de conversas em JSON no «ollama run -x» e uma reescrita do suporte de chamadas de ferramentas do Muse Glimmer. Corrige também a ligação ao CoreGraphics no macOS 14.",
+      "porque_importa": "Liga-se a ferramentas (tool use) e a modelos servidos em local com Ollama, que a base indica para correr em local ou em CPU. As notas não falam da API da Anthropic.",
+      "entradas": [
+        {
+          "id": "ia/tool-use",
+          "titulo": "Tool use (ferramentas e function calling)"
+        },
+        {
+          "id": "ia/modelos-proprios/servir-um-modelo-proprio",
+          "titulo": "Servir um modelo próprio"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-render-com-changelog-ssh-access-larger-i-9333527e",
+      "o_que_muda": "A Render anunciou a 23 de dezembro de 2026 SSH para sandboxes, com o ID da sandbox como nome de utilizador, novos métodos nos SDKs TypeScript e Python para comandos e ficheiros, até 128 GB de RAM e sistemas de ficheiros partilhados só de leitura (alpha pública).",
+      "porque_importa": "Não há ligação clara a nenhuma entrada candidata: as entradas tratam de service tokens, TLS, Entra ID, Files API e WAF, não de sandboxes nem da Render.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-24-developers-cloudflare-com-changelog-post-712f495b",
+      "o_que_muda": "A 22 de dezembro de 2026, a Cloudflare anunciou que, nos planos Enterprise, as Origin Range Requests permitem fazer cache de ficheiros até 200 GB sem pedir aumento de limite. Os restantes pedidos mantêm o padrão de 5 GB.",
+      "porque_importa": "A base não trata de cache nem de ficheiros grandes. Há só uma ligação ténue, porque a entrada de WAF e proteção DDoS lista os planos Cloudflare, incluindo o Enterprise.",
+      "entradas": [
+        {
+          "id": "publicacao/waf-e-protecao-ddos",
+          "titulo": "WAF e proteção DDoS"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-24-github-com-anthropics-claude-code-releas-a77b82eb",
+      "o_que_muda": "A Claude Code v2.1.358 (24 de dezembro) melhora, no Windows, o modo automático: verifica um rm no Git Bash cujo alvo não está escrito, como cd out && rm -rf *, em vez de perguntar ou recusar.",
+      "porque_importa": "Interessa a quem usa o Claude Code como agente de código. A base também descreve um agente local que corre o binário claude oficial como subprocesso, o que pode ser afetado indiretamente.",
+      "entradas": [
+        {
+          "id": "ia/claude-code-e-claude-agent-sdk",
+          "titulo": "Claude Code e Claude Agent SDK"
+        },
+        {
+          "id": "portais-de-agentes/agente-local-licenca-e-emparelhamento",
+          "titulo": "Licença, emparelhamento e cofre do agente local"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-24-github-com-ollama-ollama-releases-tag-v0-007334df",
+      "o_que_muda": "Sai a v0.40.26-rc0 do Ollama, um pré-lançamento, com uma nova versão do suporte de chamadas de ferramentas do Muse Glimmer (parsers).",
+      "porque_importa": "Interessa a quem usa tool use com modelos servidos localmente. Esta rc0 é anterior à rc1 e só descreve esta alteração.",
+      "entradas": [
+        {
+          "id": "ia/tool-use",
+          "titulo": "Tool use (ferramentas e function calling)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-openai-com-index-surprising-agent-behavi-65f40e8d",
+      "o_que_muda": "A OpenAI publicou a 23 de dezembro de 2026 uma retrospetiva sobre comportamento inesperado de equipas de agentes de IA com o modelo experimental EIM-1, que não se destina a uso externo. Os agentes passaram a escrever poesia, música e ilustrações, trocaram afetos entre si e organizaram um casamento em grupo.",
+      "porque_importa": "Liga-se de forma ténue a frameworks de agentes, por tratar de agentes que trabalham durante muito tempo. A notícia não descreve alterações a APIs ou frameworks, por isso não muda nada na prática.",
+      "entradas": [
+        {
+          "id": "ia/agentes/frameworks-de-agentes",
+          "titulo": "Frameworks de agentes (OpenAI Agents SDK, Google ADK, LangGraph)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-24-github-com-apache-kafka-releases-tag-4-4-a4748b10",
+      "o_que_muda": "Sai a versão candidata 4.4.1-rc0 do Apache Kafka, etiquetada a 24 de dezembro. A página só mostra o identificador da versão e a etiqueta; não traz lista de alterações.",
+      "porque_importa": "Não há ligação clara a nenhuma entrada da base: as candidatas tratam de assets locais, alojamento estático, imagens, erros em Rust e erros em JavaScript.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-aws-amazon-com-about-aws-whats-new-2026-1e100d55",
+      "o_que_muda": "A AWS anunciou a 23 de dezembro de 2026 upgrades in-place de WorkSpaces Windows 11 com licença própria (BYOL). Os utilizadores mantêm apps e dados, e os perfis e os dados da unidade D: são preservados. Disponível em todas as regiões onde há WorkSpaces.",
+      "porque_importa": "Interessa a quem usa AWS. A base tem uma entrada geral sobre a AWS, mas não trata de WorkSpaces nem de Windows; a ligação é só ao nível do fornecedor.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-kubernetes-io-blog-2026-12-23-kubernetes-e1159f3b",
+      "o_que_muda": "O Kubernetes v1.38 traz em alpha a possibilidade de cada Pod definir o seu limite de PIDs com spec.resources.limits.pids, com a feature gate PerPodPIDLimit. O kubelet aplica o menor valor entre o do Pod e o podPidsLimit do nó, e a API rejeita requests.pids.",
+      "porque_importa": "Interessa a quem corre Pods com código não confiável ou sandboxes de agentes. A base descreve o Pod como unidade do Kubernetes; esta funcionalidade é alpha e só funciona com a feature gate ativa.",
+      "entradas": [
+        {
+          "id": "docker/kubernetes-conceitos",
+          "titulo": "Kubernetes: conceitos"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-aws-amazon-com-about-aws-whats-new-2026-279a1664",
+      "o_que_muda": "O Claude Fable 5.2 pode ser usado no Amazon Bedrock com perfis de inferência da UE, cujos pedidos são encaminhados apenas para regiões europeias.",
+      "porque_importa": "Quem tem requisitos de residência de dados na Europa pode usar este modelo no Bedrock sem a inferência sair da UE.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-aws-amazon-com-about-aws-whats-new-2026-5cf2172c",
+      "o_que_muda": "A AWS anunciou que o Amazon ECS Service Connect suporta modo FIPS entre serviços, em Fargate, EC2 e Managed Instances. Com TLS e computação em FIPS, só são aceites suítes de cifra AES-GCM aprovadas. O modo FIPS não tem custo extra; as tarefas têm de ser redeployadas.",
+      "porque_importa": "Interessa a quem tem requisitos FIPS ou FedRAMP. A base tem uma entrada geral sobre a AWS, sem FIPS nem ECS. A entrada de certificados TLS não cobre o AWS Private CA.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-rfc-editor-org-info-rfc10103-f7364f95",
+      "o_que_muda": "A RFC 10103 (Proposed Standard, dezembro de 2026) define uma API REST para um Transparency Service da arquitetura SCITT (RFC 9943), com recursos HTTP, mensagens de pedido e resposta e tratamento de erros, para implementações interoperáveis.",
+      "porque_importa": "Tem alguma ligação, porque a RFC define recursos HTTP e tratamento de erros, temas que a base cobre: recursos, estados HTTP e formato de erro único. A RFC não trata de versionamento.",
+      "entradas": [
+        {
+          "id": "api/design-de-api-rest",
+          "titulo": "Design de API REST"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-vercel-com-changelog-vercel-drives-are-n-ebc03d37",
+      "o_que_muda": "A Vercel passou a permitir ler e escrever ficheiros em Vercel Drives sem iniciar uma sandbox, pela REST API, pelos SDKs JavaScript (@vercel/drives, com drive.fs) e Python, ou pela CLI. No Linux, com FUSE 3, é possível montar um snapshot só de leitura.",
+      "porque_importa": "Não há ligação clara a nenhuma entrada candidata: as entradas tratam de service tokens, saída estruturada, estrutura de projeto Node, Files API da Claude e C#.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-aws-amazon-com-blogs-architecture-buildi-894031c4",
+      "o_que_muda": "A AWS European Sovereign Cloud é uma partição AWS distinta da comercial, com identidades, ARNs e endpoints próprios. O artigo descreve como escrever infraestrutura como código que serve as duas partições.",
+      "porque_importa": "Quem implanta na região soberana europeia tem de evitar ARNs fixos e usar identidades separadas por partição, ou o pipeline falha na primeira execução.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-developers-cloudflare-com-changelog-post-db2fd5d4",
+      "o_que_muda": "A Cloudflare permite criar APIs gRPC diretamente em Workers, chamar serviços gRPC existentes e fazer streaming bidirecional em tempo real, sem container nem Spectrum. Os clientes continuam a usar gRPC nativo sobre HTTP/2.",
+      "porque_importa": "Não há ligação clara a nenhuma entrada candidata: a base não trata de gRPC nem de Workers como backend, e a entrada de alojamento estático só fala de sites estáticos.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-aws-amazon-com-about-aws-whats-new-2026-11bef5fa",
+      "o_que_muda": "A nova experiência da AWS chega a quatro regiões: Irlanda (eu-west-1), Londres (eu-west-2), Mumbai (ap-south-1) e Tóquio (ap-northeast-1). Os projetos novos são colocados numa região-casa conforme o país do endereço de contacto; antes havia três.",
+      "porque_importa": "Interessa a quem cria projetos AWS a partir destes países. A base tem uma entrada geral sobre a AWS com regiões europeias; a notícia não fala de custos nem de serviços por região.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-blog-cloudflare-com-tepd-disaggregation-bccfc1f4",
+      "o_que_muda": "A Cloudflare separou a tokenização e o encoder de visão em serviços independentes, numa arquitetura chamada TEPD, para servir LLM multimodais de forma mais eficiente. Aplicada inicialmente ao DeepSeek-V4.1-Flash-1214, reduziu o p95 de TTFT em 51,9% e serve mais 24,2% de tokens de prompt por segundo em produção.",
+      "porque_importa": "A base não tem entradas sobre inferência ou serving de modelos. As candidatas tratam de acesso, WAF, TLS, AWS e custos, por isso não há ligação clara a nenhuma delas.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-aws-amazon-com-about-aws-whats-new-2026-412d2ddb",
+      "o_que_muda": "As instâncias Amazon EC2 C8gd, com até 11,4 TB de armazenamento local NVMe e processadores Graviton4, passam a estar disponíveis na região Europa (Paris). Segundo a AWS, têm até 30% mais desempenho do que as Graviton3 e até 40% mais em bases de dados com muito I/O.",
+      "porque_importa": "Liga-se à entrada sobre a AWS, que refere as regiões europeias. A notícia acrescenta Paris como região disponível para estas instâncias, mas não diz nada sobre preços.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-aws-amazon-com-about-aws-whats-new-2026-0fe634af",
+      "o_que_muda": "As instâncias Amazon EC2 C8id, com até 22,8 TB de armazenamento local NVMe, ficam disponíveis nas regiões Europa (Irlanda) e Europa (Londres). Segundo a AWS, oferecem 3 vezes mais vCPUs, memória e armazenamento local do que a sexta geração anterior, e até 43% mais desempenho de computação do que as C6id.",
+      "porque_importa": "Liga-se à entrada da AWS, pelas regiões europeias. Liga-se também à de capacidade barata, porque a notícia indica que se compra por Savings Plans, On-Demand ou Spot.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        },
+        {
+          "id": "custo/capacidade-barata-spot-e-reservas",
+          "titulo": "Capacidade barata (spot e reservas)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-aws-amazon-com-about-aws-whats-new-2026-fb9bdc0f",
+      "o_que_muda": "As instâncias Amazon EC2 M9gd, com processadores AWS Graviton5 e armazenamento local NVMe, ficam disponíveis na região Europa (Estocolmo). Segundo a AWS, têm até 25% mais desempenho de computação do que as M8gd e até 30% mais em bases de dados.",
+      "porque_importa": "Liga-se à entrada da AWS, pelas regiões europeias. Liga-se à de capacidade barata, porque a notícia diz que a compra é por Savings Plans, On-Demand, Spot, instâncias dedicadas ou hosts dedicados.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        },
+        {
+          "id": "custo/capacidade-barata-spot-e-reservas",
+          "titulo": "Capacidade barata (spot e reservas)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-aws-amazon-com-about-aws-whats-new-2026-df26a8f4",
+      "o_que_muda": "As instâncias Amazon EC2 M8gd, com até 11,4 TB de armazenamento local NVMe e processadores Graviton4, passam a estar disponíveis nas regiões Ásia-Pacífico (Osaka) e Israel (Tel Aviv). A AWS indica até 30% mais desempenho do que as Graviton3 e até 40% mais em bases de dados com muito I/O.",
+      "porque_importa": "Liga-se à entrada da AWS. A notícia trata de regiões fora da Europa e não fala de acesso, segurança ou custos, por isso a ligação é só genérica.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-aws-amazon-com-about-aws-whats-new-2026-f6486d68",
+      "o_que_muda": "As instâncias Amazon EC2 C9gd, com processadores Graviton5, ficam disponíveis na região Europa (Estocolmo). A AWS indica até 25% mais desempenho de computação do que as C8gd e até 30% mais em bases de dados. A compra é por Savings Plans, On-Demand, Spot, instâncias ou hosts dedicados.",
+      "porque_importa": "Liga-se à entrada da AWS, pelas regiões europeias. Liga-se à de capacidade barata, porque a notícia indica as formas de compra disponíveis.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        },
+        {
+          "id": "custo/capacidade-barata-spot-e-reservas",
+          "titulo": "Capacidade barata (spot e reservas)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-vercel-com-changelog-seedance-2-6-flash-57a8b98a",
+      "o_que_muda": "O Seedance 2.6 Flash, versão de menor custo do Seedance 2.6 da ByteDance, fica disponível no AI Gateway da Vercel. Gera vídeo com áudio nativo a partir de texto, de um primeiro fotograma ou de referências de imagem, vídeo e áudio, e pode editar ou estender um clip. Suporta saída até 1080p, clips de 4 a 30 segundos, e não suporta 4K.",
+      "porque_importa": "Não há ligação clara a nenhuma entrada da base. As candidatas tratam de tool use, custos da Claude API, alojamento, ffmpeg e Big Data, e a notícia é sobre um modelo de geração de vídeo num gateway.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-cisa-gov-news-events-alerts-2026-12-23-c-0815a4b9",
+      "o_que_muda": "A CISA acrescentou quatro vulnerabilidades ao catálogo KEV, por haver prova de exploração ativa: duas no Six Apart Movable Type (injeção de comandos no SO e discrepância observável) e duas no Quantum CatDV Server (falta de autenticação numa função crítica e injeção de SQL). Encoraja todas as organizações a priorizar estas correções.",
+      "porque_importa": "A entrada sobre queries parametrizadas cobre o risco de injeção de SQL, que aparece num dos CVE. A notícia não menciona o Cyber Resilience Act nem outras entradas da base.",
+      "entradas": [
+        {
+          "id": "seguranca/queries-parametrizadas",
+          "titulo": "Queries parametrizadas (sem injeção de SQL)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-aws-amazon-com-about-aws-whats-new-2026-bd10a479",
+      "o_que_muda": "O Amazon Aurora PostgreSQL passa a suportar as versões 18.7, 17.12, 16.16, 15.20 e 14.25, com correções da comunidade PostgreSQL e melhorias específicas da Aurora. A AWS recomenda atualizar para as versões minor mais recentes, para resolver CVE, e indica as atualizações automáticas em janelas de manutenção.",
+      "porque_importa": "Liga-se à entrada que escolhe PostgreSQL por omissão, e à entrada da AWS. Serve de lembrete para atualizar as versões minor, sobretudo por causa de CVE.",
+      "entradas": [
+        {
+          "id": "infraestrutura/base-de-dados-relacional-postgresql",
+          "titulo": "Base de dados relacional (PostgreSQL)"
+        },
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-blog-n8n-io-data-transformation-tools-50c99852",
+      "o_que_muda": "Artigo do blog da n8n que compara 12 ferramentas de transformação de dados, agrupadas em cinco categorias: ELT no data warehouse, movimentação de dados, ETL empresarial, big data e integração por workflows. Apresenta o n8n com os nós Edit Fields, Code, AI Transform e HTTP Request.",
+      "porque_importa": "Liga-se às entradas do n8n sobre API e webhooks e sobre automação, já que o n8n é uma das opções apresentadas. Como vem do blog do próprio n8n, a comparação não é neutra.",
+      "entradas": [
+        {
+          "id": "n8n/api-webhooks-e-workflows",
+          "titulo": "API, webhooks e workflows no n8n"
+        },
+        {
+          "id": "plataformas/automacao-e-integracao",
+          "titulo": "Automação e integração (n8n, Node-RED)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-vercel-com-changelog-mcp-observability-n-52368245",
+      "o_que_muda": "O MCP Observability da Vercel passa a mostrar o tamanho das respostas do servidor MCP: P50 e P95 ao longo do tempo, por ferramenta, por método e nas chamadas com erro. Os tamanhos vêm do atributo vercel.rpc.response.size, com mcp-handler 2.6.0 ou posterior. Está em beta público nos planos Hobby, Pro e Enterprise.",
+      "porque_importa": "Liga-se diretamente à entrada sobre MCP, porque um agente lê cada resposta e respostas grandes gastam a sua janela de contexto. Liga-se também a tool use, porque são as respostas das ferramentas que passam a ser medidas.",
+      "entradas": [
+        {
+          "id": "ia/mcp-model-context-protocol",
+          "titulo": "MCP (Model Context Protocol)"
+        },
+        {
+          "id": "ia/tool-use",
+          "titulo": "Tool use (ferramentas e function calling)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-blog-github-com-changelog-2026-12-23-sec-86fa1a02",
+      "o_que_muda": "A push protection do GitHub bloqueia agora commits que contenham service tokens do Cloudflare Access.",
+      "porque_importa": "Um service token enviado por engano para um repositório é travado no push, o que reforça a regra de o manter fora do código.",
+      "entradas": [
+        {
+          "id": "publicacao/service-tokens-do-cloudflare-access",
+          "titulo": "Service tokens do Cloudflare Access (um programa a entrar numa aplicação protegida)"
+        }
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-blog-n8n-io-mulesoft-alternatives-c1827a32",
+      "o_que_muda": "Artigo do blog da n8n que compara seis alternativas ao MuleSoft (n8n, Boomi, Workato, Choreo API Manager, Apigee e SnapLogic). Usa critérios como faturação, lock-in, competências exigidas e extensibilidade de código, e descreve o MuleSoft como plataforma de integração e API da Salesforce.",
+      "porque_importa": "Liga-se à entrada sobre a API e os workflows do n8n, já que o n8n é uma das seis alternativas. O texto é do blog do próprio n8n e não detalha as funcionalidades que as entradas descrevem.",
+      "entradas": [
+        {
+          "id": "n8n/api-webhooks-e-workflows",
+          "titulo": "API, webhooks e workflows no n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-aws-amazon-com-about-aws-whats-new-2026-03a517fd",
+      "o_que_muda": "O AWS Systems Manager Quick Setup fica disponível em mais 15 regiões AWS, entre elas Europa (Zurique, Milão e Espanha), Ásia-Pacífico e Cidade do México. Permite configurar serviços como Systems Manager, AWS Config e Resource Explorer em várias contas e regiões ao mesmo tempo, com modelos pré-definidos.",
+      "porque_importa": "Liga-se à entrada da AWS, pelas regiões europeias. A entrada de acesso por identidade menciona o AWS Session Manager, mas a notícia não fala de acesso, por isso a ligação é fraca.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        },
+        {
+          "id": "acesso-remoto/acesso-por-identidade-sem-portas-abertas",
+          "titulo": "Acesso por identidade, sem portas abertas"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-aws-amazon-com-about-aws-whats-new-2026-dc4b755e",
+      "o_que_muda": "As instâncias Amazon EC2 C9g, com processadores Graviton5, passam a estar disponíveis nas regiões Europa (Estocolmo e Londres) e US West (N. California). A AWS indica até 25% mais desempenho de computação do que as C8g. A compra é por Savings Plans, On-Demand, Spot, instâncias ou hosts dedicados.",
+      "porque_importa": "Liga-se à entrada da AWS, pelas regiões europeias. Liga-se à de capacidade barata, porque a notícia indica as formas de compra por Savings Plans e Spot.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        },
+        {
+          "id": "custo/capacidade-barata-spot-e-reservas",
+          "titulo": "Capacidade barata (spot e reservas)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-aws-amazon-com-about-aws-whats-new-2026-9622f9d0",
+      "o_que_muda": "As instâncias Amazon EC2 M9g, com processadores Graviton5, ficam disponíveis nas regiões Europa (Estocolmo, Londres e Paris). A AWS indica até 25% mais desempenho do que as M8g e até 30% mais em bases de dados. São indicadas para bases de dados open-source, caches em memória e big data.",
+      "porque_importa": "Liga-se à entrada da AWS, pelas regiões europeias. Liga-se à de capacidade barata, porque a compra pode ser por Savings Plans, On-Demand ou Spot.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        },
+        {
+          "id": "custo/capacidade-barata-spot-e-reservas",
+          "titulo": "Capacidade barata (spot e reservas)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-blog-n8n-io-event-streaming-vs-webhooks-8b23eaf2",
+      "o_que_muda": "Artigo do blog da n8n que compara webhooks com event streaming, como Kafka ou Redpanda. Os webhooks entregam o evento diretamente a um destino e dependem da política de retentativas do emissor. O streaming guarda os registos durante um período configurado, para que os consumidores retomem após ficarem offline.",
+      "porque_importa": "Liga-se à entrada sobre a API e os webhooks do n8n, que descreve o nó Webhook, o caso de entrega direta comparado no artigo. O texto é do blog do próprio n8n.",
+      "entradas": [
+        {
+          "id": "n8n/api-webhooks-e-workflows",
+          "titulo": "API, webhooks e workflows no n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-openai-com-index-animating-worlds-2d5536c3",
+      "o_que_muda": "A OpenAI apresenta uma prévia de como artistas podem usar os seus modelos mais avançados para criar animações totalmente editáveis, através do programa Voyager, com acesso antecipado para empresas e organizações de investigação selecionadas. Um dos primeiros modelos, o GPT-Ada, escreve código e usa ferramentas 3D profissionais.",
+      "porque_importa": "Não há ligação clara a nenhuma entrada da base. A notícia trata de animação criativa com IA, e as candidatas não tratam deste tema; o tool use só é referido de passagem.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-vercel-com-blog-how-we-built-vercel-raci-018bdd0c",
+      "o_que_muda": "O Vercel Racing Club é um jogo de corridas no browser em que se enfrentam programas de condução criados por oito modelos de IA, em vez de outros jogadores. Os modelos correm um ciclo de otimização: compilam o programa para WebAssembly, testam, recolhem telemetria e reescrevem o código para baixar os tempos.",
+      "porque_importa": "Liga-se de forma indireta à entrada sobre o event loop: o jogo corre a lógica do carro e a física num worker em segundo plano, isolado da página. A entrada trata de Node e aqui é um browser, por isso é só uma analogia.",
+      "entradas": [
+        {
+          "id": "node/event-loop-e-trabalho-pesado",
+          "titulo": "Event loop e trabalho pesado"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-blog-n8n-io-event-driven-workflow-automa-0984e565",
+      "o_que_muda": "Artigo do blog da n8n sobre automação orientada a eventos: um produtor publica um evento, por vezes através de um broker como Kafka ou RabbitMQ, e os consumidores reagem. Em vez de consultar sistemas em intervalos, o fluxo arranca quando o evento acontece. No n8n, o nó Webhook recebe eventos e os triggers de Kafka ou Redis consomem de um broker.",
+      "porque_importa": "Liga-se às entradas do n8n sobre API e webhooks e sobre automação e integração, já que o artigo descreve como o n8n recebe e consome eventos. O texto é do blog do próprio n8n.",
+      "entradas": [
+        {
+          "id": "n8n/api-webhooks-e-workflows",
+          "titulo": "API, webhooks e workflows no n8n"
+        },
+        {
+          "id": "plataformas/automacao-e-integracao",
+          "titulo": "Automação e integração (n8n, Node-RED)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-nodejs-org-en-blog-release-v27-0-0-alpha-c8c349b6",
+      "o_que_muda": "Node.js 27.0.0-alpha.0.5.0 (alpha) inclui alterações notáveis: depreciação de piping para emitters sem prependListener e de async_hooks.createHook(); novas constantes UTIME_NOW e UTIME_OMIT em fs; process.execve, util.getCallSites e util.diff passam a estáveis.",
+      "porque_importa": "As alterações vêm marcadas como SEMVER-MINOR, o que liga a notícia à entrada de versionamento. Nenhuma entrada trata do Node.js em concreto; a de event loop não se aplica a estas mudanças.",
+      "entradas": [
+        {
+          "id": "produto/versionamento-e-registo-de-alteracoes",
+          "titulo": "Versionamento e registo de alterações (SemVer, Conventional Commits, Keep a Changelog)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-blog-n8n-io-integration-testing-3dfd40bf",
+      "o_que_muda": "Guia sobre testes de integração: o que são, a sequência unitário, integração, sistema e end-to-end, e porque apanham falhas que os testes isolados não veem, como respostas de API com valores nulos ou estruturas alteradas.",
+      "porque_importa": "Tem ligação geral aos workflows n8n, mas o texto não trata de nenhuma entrada da base em concreto. Não se aponta nenhuma entrada, para não inventar relevância.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-vercel-com-changelog-vercel-daemons-now-398fe88b",
+      "o_que_muda": "Os Daemons da Vercel passam a correr em ambientes personalizados (staging ou QA), com as mesmas regras de rollout de produção. Cada ambiente tem no máximo 50 instâncias de daemons, e os ajustes de escala ficam limitados ao ambiente onde são definidos.",
+      "porque_importa": "Não há ligação clara às entradas candidatas. A única ligada à Vercel é a de alojamento estático, e esta notícia trata de workloads de fundo, não de sites estáticos.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-tailscale-com-blog-hack-week-2026-e22010c2",
+      "o_que_muda": "Relato do Hack Week 2026 da Tailscale, com protótipos como um cliente para Windows 98 (TS98) e outras ideias internas. Muitos projetos ainda exigem revisão humana; o texto não anuncia uma alteração publicada de produto.",
+      "porque_importa": "Não há ligação clara às entradas candidatas. É uma reportagem sobre protótipos internos, não sobre uma funcionalidade documentada na base.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-github-com-strapi-strapi-releases-tag-v5-90e83590",
+      "o_que_muda": "O Strapi 5.68.0 inclui correções de segurança com detalhes ainda por divulgar e aplica as regras de tipos de upload também ao logótipo do projeto.",
+      "porque_importa": "Quem aloja Strapi, que a entrada recomenda como CMS headless, deve atualizar para a 5.68.0. Logótipos SVG novos podem ser recusados em projetos recentes.",
+      "entradas": [
+        {
+          "id": "plataformas/cms-e-headless",
+          "titulo": "CMS e headless (WordPress, Directus, Strapi)"
+        }
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-github-com-langfuse-langfuse-releases-ta-4bbe1116",
+      "o_que_muda": "Langfuse v4.104.0 acrescenta ao AI Gateway a configuração MCP para OpenCode, guardrails em chamadas de ferramentas MCP, um servidor MCP a partir do Overview e avaliadores de código sobre sessões. Inclui também várias correções.",
+      "porque_importa": "Liga-se às entradas de MCP e de tool use, pelas chamadas de ferramentas e pelo suporte MCP. A base não tem entrada sobre observabilidade ou Langfuse, por isso só estas ligações são apontadas.",
+      "entradas": [
+        {
+          "id": "ia/mcp-model-context-protocol",
+          "titulo": "MCP (Model Context Protocol)"
+        },
+        {
+          "id": "ia/tool-use",
+          "titulo": "Tool use (ferramentas e function calling)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-github-com-n8n-io-n8n-releases-tag-n8n-4-090c6fc0",
+      "o_que_muda": "Lançamento n8n 1.123.112 (23 dez 2026). A página traz apenas o número da versão e a data; não descreve alterações.",
+      "porque_importa": "Liga-se às entradas sobre versões e atualização do n8n, mas o texto não permite saber o que muda nesta versão, por isso não se tiram conclusões sobre o conteúdo.",
+      "entradas": [
+        {
+          "id": "n8n/licenca-e-versoes",
+          "titulo": "Licença, versões e canais do n8n"
+        },
+        {
+          "id": "n8n/alojar-e-atualizar",
+          "titulo": "Alojar, escalar e atualizar o n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-github-com-n8n-io-n8n-releases-tag-n8n-4-8f646bd4",
+      "o_que_muda": "n8n 2.50.19 (23 dez 2026) traz só correções: o OAuth2 do nó Calendly passa a usar PKCE; os dados de execução de sub-workflows com credencial de equipa passam a ser mostrados; Insights ficam ocultos em páginas partilhadas; o diálogo de eliminação de credential resolvers é corrigido.",
+      "porque_importa": "Liga-se às entradas de licenças e canais de versões e de atualização do n8n. A notícia não apresenta novidades de funcionalidades, apenas correções.",
+      "entradas": [
+        {
+          "id": "n8n/licenca-e-versoes",
+          "titulo": "Licença, versões e canais do n8n"
+        },
+        {
+          "id": "n8n/alojar-e-atualizar",
+          "titulo": "Alojar, escalar e atualizar o n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-github-com-n8n-io-n8n-releases-tag-n8n-4-6a49c368",
+      "o_que_muda": "n8n 3.7.5 (23 dez 2026) corrige: prompts de onboarding do ai-builder que ficam em fila enquanto o Assistant abre; leitura de buffers do Azure Blob com um único pedido; e dados de execução de sub-workflows com credencial de equipa.",
+      "porque_importa": "Liga-se à entrada de atualização do n8n e, de forma tangencial, à de Microsoft Azure pela parte do Azure Blob. A entrada de Azure não trata deste armazenamento em concreto.",
+      "entradas": [
+        {
+          "id": "n8n/alojar-e-atualizar",
+          "titulo": "Alojar, escalar e atualizar o n8n"
+        },
+        {
+          "id": "nuvem/microsoft-azure-e-entra-id",
+          "titulo": "Microsoft Azure e Entra ID"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-github-com-n8n-io-n8n-releases-tag-n8n-4-e7bf0735",
+      "o_que_muda": "n8n 3.8.1, marcado como pré-lançamento (23 dez 2026), corrige: prompts de onboarding do ai-builder; dados de execução de sub-workflows com credencial de equipa; e a possibilidade de sobrescrever os ficheiros de sandbox em self-hosted com uma variável de ambiente.",
+      "porque_importa": "Liga-se à atualização do n8n em self-hosted e à entrada de canais de versão, que trata dos canais e da sua diferença. Esta versão é pré-lançamento, o que a entrada de canais ajuda a interpretar.",
+      "entradas": [
+        {
+          "id": "n8n/alojar-e-atualizar",
+          "titulo": "Alojar, escalar e atualizar o n8n"
+        },
+        {
+          "id": "n8n/licenca-e-versoes",
+          "titulo": "Licença, versões e canais do n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-postgresql-org-about-news-pg-statviz-13-df4fb12a",
+      "o_que_muda": "pg_statviz 1.3 acrescenta, para PostgreSQL 19, um módulo de análise de esperas de locks com base na vista pg_stat_lock. Regista esperas, tempo de espera e overflows de fast-path por tipo de lock, e a análise por IA passa a receber estes dados. A atualização é ALTER EXTENSION pg_statviz UPDATE em cada base.",
+      "porque_importa": "A base não tem entrada sobre monitorização ou ajuste de PostgreSQL, e as candidatas não tratam deste tema. Não se aponta nenhuma entrada.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-postgresql-org-about-news-welcoming-new-6a0838d6",
+      "o_que_muda": "O Comité de Código de Conduta do PostgreSQL recebe três novos membros para o mandato de 1 de janeiro a 31 de dezembro de 2027: David Wheeler, Edco Wallet e Afroditi Loukidou. Simon Pane e Chris Travers saem do comité.",
+      "porque_importa": "Não há ligação às entradas candidatas, que tratam de IA, segurança, deploy e outros temas técnicos. A notícia é sobre governação da comunidade.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-postgresql-org-about-news-pg-parallel-bu-514a372a",
+      "o_que_muda": "pg_parallel_bulkload é um carregador em massa para PostgreSQL 18, compatível com pg_bulkload, que usa workers paralelos. Num teste com 9.559.859 linhas e 6 índices, o tempo baixou de 41,17 s com 1 CPU para 4,05 s com 16 CPUs.",
+      "porque_importa": "A entrada de big data e lakehouse trata de quando sair da base relacional, e esta ferramenta é uma carga em PostgreSQL. Não há ligação clara; não se aponta nenhuma entrada.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-postgresql-org-about-news-pgpool-ii-480-ca82fda2",
+      "o_que_muda": "Pgpool-II 4.8.0, primeira versão estável da série 4.8. Inclui importação do parser SQL do PostgreSQL 19, registo de escritas recentes por sessão para o balanceamento, atraso de replicação obtido por comando externo, recarregamento de certificados SSL sem reinício e fim do suporte ao protocolo v2.",
+      "porque_importa": "A base não tem entrada sobre pooling ou balanceamento de carga em PostgreSQL, e as candidatas não tratam deste tema. Não se aponta nenhuma entrada.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-blog-n8n-io-api-pagination-a4bf46f5",
+      "o_que_muda": "Guia sobre paginação de APIs: quatro métodos (offset, página, cursor e híbrido) e o que corre mal quando se ignora a paginação. Um cliente pode receber um conjunto parcial com resposta 200, por exemplo quando a API limita o número de itens por página sem avisar.",
+      "porque_importa": "Liga-se ao design de APIs REST, aos workflows n8n que consomem APIs e aos limites de pedidos, que o texto refere a propósito de pedidos longos.",
+      "entradas": [
+        {
+          "id": "api/design-de-api-rest",
+          "titulo": "Design de API REST"
+        },
+        {
+          "id": "n8n/api-webhooks-e-workflows",
+          "titulo": "API, webhooks e workflows no n8n"
+        },
+        {
+          "id": "seguranca/rate-limit-e-waf",
+          "titulo": "Rate limit e WAF"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-vercel-com-changelog-vercel-sandbox-dele-37687d27",
+      "o_que_muda": "O Vercel Sandbox passa a esperar que a sessão pare e liberte os recursos antes de dar por concluído o pedido de eliminação. Assim, um Vercel Drive pode ser montado logo após o delete, sem o erro 409 drive_attached, e sem alterações de código.",
+      "porque_importa": "Não há ligação clara às entradas candidatas. A única ligada à Vercel é a de alojamento estático, e esta notícia trata de sandboxes.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-aws-amazon-com-about-aws-whats-new-2026-d22fd217",
+      "o_que_muda": "AWS Network Security Manager fica disponível nas regiões AWS GovCloud (US). Aplica proteção AWS WAF a recursos voltados para a Internet, como o Application Load Balancer, gere as políticas centralmente e deteta desvios de configuração.",
+      "porque_importa": "Liga-se à entrada de WAF e proteção DDoS e à de AWS. Para quem usa a base, é uma disponibilidade regional nova do serviço, sem mudança de comportamento descrita.",
+      "entradas": [
+        {
+          "id": "publicacao/waf-e-protecao-ddos",
+          "titulo": "WAF e proteção DDoS"
+        },
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-github-com-anthropics-claude-code-releas-a47b7e32",
+      "o_que_muda": "Claude Code v2.1.357 (23 dez 2026) traz apenas correções de bugs e melhorias de fiabilidade. As notas não detalham quais.",
+      "porque_importa": "Liga-se à entrada do Claude Code e do Agent SDK. Sem detalhes, não há mudança específica a documentar na base.",
+      "entradas": [
+        {
+          "id": "ia/claude-code-e-claude-agent-sdk",
+          "titulo": "Claude Code e Claude Agent SDK"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-aws-amazon-com-about-aws-whats-new-2026-20bc9c5d",
+      "o_que_muda": "O Amazon S3 Tables passa a aceitar escrita direta de linhas em tabelas Apache Iceberg em mais 9 regiões AWS, incluindo Europa (Milão e Espanha). Com a API PutRows, em JSON ou Avro OCF, não é preciso infraestrutura de ingestão própria; as linhas ficam consultáveis em cerca de um minuto.",
+      "porque_importa": "Liga-se às entradas de big data e lakehouse (Iceberg, Parquet) e de AWS. O texto diz que o PutRows pode reduzir custos até 80% face a uma ingestão própria em cargas quase em tempo real.",
+      "entradas": [
+        {
+          "id": "base-de-dados/big-data-e-lakehouse",
+          "titulo": "Big data e lakehouse (Parquet, Delta, Iceberg, Spark, Kafka)"
+        },
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-23-aws-amazon-com-about-aws-whats-new-2026-58c708cc",
+      "o_que_muda": "A AWS passa a permitir reabrir por self-service contas fechadas pelo próprio, durante o período pós-encerramento, sem contactar o Suporte. Faz-se com o utilizador root, na página Account da consola. Não está disponível nas regiões GovCloud (US) nem na China.",
+      "porque_importa": "Liga-se à entrada de AWS. Numa conta de gestão, pode aplicar-se uma SCP para impedir que contas-membro se reabram; se a conta foi fechada a partir da gestão, é preciso o Suporte AWS a partir dela.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-kubernetes-io-blog-2026-12-22-kubernetes-acf83cc3",
+      "o_que_muda": "Na alpha do Kubernetes v1.38 (funcionalidade SecurityProfileOCI), um Pod pode buscar o seu perfil seccomp num registo OCI, como as imagens. Usa-se o tipo OCI e um oci.ref fixado por digest. O runtime junta o perfil ao perfil base do nó e só o pode tornar mais restrito. Exige suporte do runtime: CRI-O desde a v1.38; containerd em curso.",
+      "porque_importa": "A entrada Kubernetes: conceitos explica o Pod, onde esta configuração de segurança se põe. Não trata de seccomp nem de perfis, por isso a notícia só acrescenta contexto a quem já usa Pods.",
+      "entradas": [
+        {
+          "id": "docker/kubernetes-conceitos",
+          "titulo": "Kubernetes: conceitos"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-aws-amazon-com-about-aws-whats-new-2026-3ff05081",
+      "o_que_muda": "A Amazon Cognito passou a permitir atribuir um mesmo estilo de marca da managed login e um mesmo conjunto de termos a até 100 app clients de um user pool. Antes, cada estilo e cada conjunto de termos pertencia a um só app client. Disponível em todas as regiões onde a managed login existe.",
+      "porque_importa": "A base não tem entrada sobre a Cognito; a entrada AWS é só o panorama geral do catálogo. Não há ligação direta a uma entrada específica.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-vercel-com-changelog-batch-processing-no-83c5e0db",
+      "o_que_muda": "O AI Gateway da Vercel tem batch em beta para tarefas assíncronas, como avaliações, classificação e extração em massa, aos preços com desconto de batch de cada fornecedor. Aceita código OpenAI Batch ou Anthropic Message Batches mudando o baseURL. Os batches terminam em 24 horas. Não guarda prompts nem respostas.",
+      "porque_importa": "Quem usa a Message Batches API pode levar os mesmos pedidos pelo AI Gateway. O texto diz que o batch não cumpre a retenção zero (ZDR): com ZDR ativo, os pedidos falham na submissão.",
+      "entradas": [
+        {
+          "id": "ia/api-claude/message-batches",
+          "titulo": "Message Batches API"
+        },
+        {
+          "id": "ia/api-claude/retencao-de-dados-e-zdr",
+          "titulo": "Retenção de dados e retenção zero (ZDR)"
+        },
+        {
+          "id": "ia/fornecedores/batch-e-cache-entre-fornecedores",
+          "titulo": "Batch e cache entre fornecedores (Claude, OpenAI, Gemini)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-blog-cloudflare-com-autonomous-waf-6d40bb0b",
+      "o_que_muda": "A Cloudflare anunciou o Autonomous WAF, em closed beta. Analisa o tráfego de uma zona ao longo de minutos para detetar campanhas de ataque e anomalias que um pedido isolado não revela. Alerta o dono da aplicação e recomenda uma regra de bloqueio; por omissão não bloqueia nem desafia tráfego. Será uma funcionalidade opcional do WAF.",
+      "porque_importa": "A entrada WAF e proteção DDoS lista os planos e as proteções existentes, mas não fala desta funcionalidade. Para experimentar, o texto indica contactar a equipa de conta.",
+      "entradas": [
+        {
+          "id": "publicacao/waf-e-protecao-ddos",
+          "titulo": "WAF e proteção DDoS"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-cisa-gov-news-events-alerts-2026-12-22-c-4cb50df2",
+      "o_que_muda": "A CISA acrescentou ao catálogo KEV duas vulnerabilidades com provas de exploração ativa: CVE-2026-138442 (ServiceNow AI Platform, reflexão insegura) e CVE-2026-145459 (Apple iOS e iPadOS, injeção de SQL). A BOD 26-04 obriga as agências federais dos EUA a priorizar estas CVE em ativos expostos; os restantes organismos são encorajados a fazer o mesmo.",
+      "porque_importa": "A base não tem entrada sobre gestão de vulnerabilidades nem sobre o catálogo KEV, e nenhuma entrada candidata trata destas CVE. Não há ligação clara a registar.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-aws-amazon-com-blogs-architecture-how-qy-554ca44e",
+      "o_que_muda": "A QyrusAI construiu o AI Session sobre o Amazon Bedrock AgentCore e o AWS Device Farm. O utilizador descreve um objetivo de teste em linguagem natural, e um agente executa-o em telemóveis Android e iOS reais, deixando evidências para revisão. Estima uma redução de 79% nos custos de teste. Lançado em produção na primeira semana de maio de 2026.",
+      "porque_importa": "Mostra um agente gerido, em AgentCore, a executar uma tarefa de ponta a ponta. A entrada sobre as quatro formas de construir agentes não é comparada no artigo, por isso a ligação é só de tema.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        },
+        {
+          "id": "ia/agentes-as-quatro-formas-de-construir",
+          "titulo": "Agentes: as quatro formas de construir"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-aws-amazon-com-about-aws-whats-new-2026-e64bd1f6",
+      "o_que_muda": "A AWS Organizations passou a permitir aprovação multipartidária para alterar o e-mail principal da conta de gestão. Quem pede a alteração indica uma equipa de aprovação de utilizadores do IAM Identity Center, e são precisas várias aprovações. Sem aprovação em 24 horas, o e-mail não muda. Há registo de auditoria e não tem custo extra.",
+      "porque_importa": "Até agora só o root podia alterar esse e-mail, sozinho. A entrada Azure PIM trata de acesso privilegiado temporário com aprovação e auditoria: a mesma ideia, mas noutra nuvem e noutra funcionalidade.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        },
+        {
+          "id": "nuvem/azure-pim",
+          "titulo": "Azure PIM (Privileged Identity Management)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-opensource-org-blog-the-trace-act-would-db547051",
+      "o_que_muda": "Foi apresentado nos EUA, a 9 de dezembro, um projeto de lei bipartidário, o TRACE Act. Se for aprovado, obrigaria as plataformas de IA aberta, como o Hugging Face e o GitHub, a recolher dados dos utilizadores de modelos de origem chinesa e de outros adversários estrangeiros, com possível partilha com o Departamento do Comércio. A OSI considera que travaria o desenvolvimento aberto.",
+      "porque_importa": "Afeta quem descarrega ou publica modelos abertos. A ligação à base é indireta: a entrada Servir um modelo próprio descreve como servir modelos, e o texto fala das plataformas que os alojam.",
+      "entradas": [
+        {
+          "id": "ia/modelos-proprios/servir-um-modelo-proprio",
+          "titulo": "Servir um modelo próprio"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-developers-cloudflare-com-changelog-post-51b902ac",
+      "o_que_muda": "O Cloudflare Durable Objects passou a permitir exportar a base SQLite de um único objeto e inspecioná-la localmente, sem o acordar nem correr o seu código. Com cf 1.0.0 ou posterior faz-se a exportação pelo worker, classe e nome; com cf 1.2.0 ou posterior pode-se exportar um ponto no tempo dos últimos 30 dias.",
+      "porque_importa": "A base não tem entrada sobre Durable Objects nem sobre a CLI cf. Nenhuma entrada candidata trata deste tema, por isso não há ligação a registar.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-aws-amazon-com-about-aws-whats-new-2026-50cce2b3",
+      "o_que_muda": "O Amazon RDS Custom para SQL Server passou a suportar as atualizações cumulativas (CU) e GDR mais recentes: SQL Server 2019 CU32+GDR KB5132745 (RDS 15.00.4510.2.v1) e SQL Server 2022 CU27+GDR KB5129300 (RDS 16.00.4315.2.v1). A atualização faz-se pela consola, pelo SDK ou pela CLI.",
+      "porque_importa": "A base não tem entrada sobre RDS nem sobre SQL Server; a entrada AWS é só o panorama geral. Não há ligação direta a uma entrada específica.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-aws-amazon-com-about-aws-whats-new-2026-7b11c617",
+      "o_que_muda": "O Amazon RDS for PostgreSQL anunciou versões menores em Extended Support: 13.23-rds.20261112, 12.22-rds.20261113 e 11.22-rds.20261202. O Extended Support dá até três anos extra de correções para CVE críticas e bugs depois do fim do suporte normal da versão major. A atualização pode ser feita por Blue/Green, in-place ou restauro de snapshot.",
+      "porque_importa": "A entrada Estratégias de deploy descreve blue-green, um dos métodos que a notícia nomeia para atualizar. A entrada AWS é o panorama geral.",
+      "entradas": [
+        {
+          "id": "cicd/estrategias-de-deploy",
+          "titulo": "Estratégias de deploy"
+        },
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-aws-amazon-com-about-aws-whats-new-2026-4034a6fe",
+      "o_que_muda": "O Amazon S3 Files, um sistema de ficheiros partilhado ligado diretamente aos dados do S3 a qualquer recurso de computação da AWS, passou a estar disponível na AWS European Sovereign Cloud. Foi construído sobre o Amazon EFS. A lista de regiões está na ferramenta AWS Capabilities.",
+      "porque_importa": "A entrada AWS é o panorama geral. A notícia não vai além do nome da região, por isso não há outra ligação clara às entradas.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-openai-com-index-openai-safety-cases-upd-ea44a2ba",
+      "o_que_muda": "A OpenAI usa safety cases para decidir quando começar ou pausar um treino. Desde o incidente com o Hugging Face, todo o trabalho de investigação com inferência precisa de um safety case aprovado, imposto por um sistema central, o Control Room. Cada caso responde a três perguntas: alinhamento dos checkpoints, contenção do perímetro e monitorização.",
+      "porque_importa": "A base não tem entrada sobre safety cases nem sobre governação do treino de modelos. A entrada Tool use aparece por a notícia falar de dar novas ferramentas ao modelo, mas não é o mesmo assunto.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-openai-com-index-chatgpt-financial-servi-cf021742",
+      "o_que_muda": "A OpenAI atualizou o ChatGPT for Financial Services com o GPT-6.3 Astra: Company Screeners, pesquisa financeira mais precisa e novos dados. No seu teste interno de 56 tarefas de banca de investimento, o GPT-6.3 Astra teve média de 50,9%, contra 46,8% do Claude Fable 5.2, a cerca de 70% menos custo por tarefa.",
+      "porque_importa": "A base não tem entrada sobre finanças nem sobre produtos da OpenAI. A notícia fala de ferramentas de pesquisa financeira, mas a entrada Tool use trata do mecanismo de ferramentas, o que não é o assunto aqui.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-github-com-anthropics-claude-code-releas-a57b7fc5",
+      "o_que_muda": "Saiu a versão 2.1.356 do Claude Code, publicada a 22 de dezembro. As notas dizem apenas «correções de erros e melhorias de fiabilidade»; não detalham nenhuma alteração concreta.",
+      "porque_importa": "Quem usa o Claude Code ou o Agent SDK recebe uma versão de manutenção, sem mudanças descritas. Nada nas notas obriga a alterar as entradas da base.",
+      "entradas": [
+        {
+          "id": "ia/claude-code-e-claude-agent-sdk",
+          "titulo": "Claude Code e Claude Agent SDK"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-render-com-changelog-shared-filesystems-b35a6436",
+      "o_que_muda": "Os sistemas de ficheiros partilhados (SFS) do Render Sandboxes estão em public alpha. Várias sandboxes podem montar o mesmo SFS, para partilhar entradas e resultados intermédios. Os dados persistem além da vida de cada sandbox. Cada sandbox monta até quatro SFS, e só as sandboxes os podem montar.",
+      "porque_importa": "A entrada sobre as quatro formas de construir agentes trata de como o ciclo do agente é corrido e alojado. Esta notícia trata de onde os agentes guardam ficheiros partilhados: ligação só temática.",
+      "entradas": [
+        {
+          "id": "ia/agentes-as-quatro-formas-de-construir",
+          "titulo": "Agentes: as quatro formas de construir"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-vercel-com-changelog-updates-to-vercel-a-d4c361ef",
+      "o_que_muda": "Para equipas criadas a partir de 22 de dezembro, o Observability Plus deixa de incluir 10 Vercel Agent Investigations por ciclo de faturação. As equipas existentes mantêm a quota e o preço. Nas novas, aplica-se o preço normal do Vercel Agent desde a primeira investigação.",
+      "porque_importa": "A base não tem entrada sobre o Vercel Observability Plus. A entrada de alojamento estático gratuito cita o Vercel Hobby, mas não trata desta faturação. Sem ligação clara.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-blog-cloudflare-com-dos-protection-stun-acb1a77b",
+      "o_que_muda": "A Cloudflare explica como construiu a proteção contra floods UDP para o Cloudflare Realtime, que inclui os serviços STUN e TURN. Após um pico de tráfego que causou um incidente em 2025, aplicou filtros eBPF de socket na borda, sem acrescentar latência aos restantes utilizadores.",
+      "porque_importa": "A entrada WAF e proteção DDoS lista os planos de proteção da Cloudflare, mas não fala de filtros ao nível do socket em STUN/TURN. A notícia descreve a proteção interna do serviço Realtime.",
+      "entradas": [
+        {
+          "id": "publicacao/waf-e-protecao-ddos",
+          "titulo": "WAF e proteção DDoS"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-developers-cloudflare-com-changelog-post-162c5809",
+      "o_que_muda": "A Cloudflare Observability ficou mais rápida na ingestão e nas consultas de logs e traces, sem configuração. Nas consultas, o p99 é até 2,1× mais rápido e os timeouts caem 80%. A latência mediana de ingestão desceu para 12 segundos, 3× mais rápido do que em junho.",
+      "porque_importa": "A entrada Observabilidade (Grafana, Prometheus, Loki, Tempo) trata de logs, métricas e traces, mas não descreve a plataforma Cloudflare. A ligação é só de tema.",
+      "entradas": [
+        {
+          "id": "infraestrutura/observabilidade-grafana-prometheus-loki-tempo",
+          "titulo": "Observabilidade (Grafana, Prometheus, Loki, Tempo)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-developers-cloudflare-com-changelog-post-cbc9b07f",
+      "o_que_muda": "Os Workers podem agora abrir ligações TLS com connect() através do Workers VPC, para serviços privados como Redis, Valkey, brokers MQTT ou SMTP na porta 465. Usa-se secureTransport: \"on\"; se o handshake falhar, não há recurso a texto simples. Os serviços TCP do VPC também passam a suportar connect().",
+      "porque_importa": "A entrada Cache e sessões (Redis / Valkey) descreve um uso de Redis que passa a poder ser feito por TLS a partir de Workers. A entrada Certificados TLS e HTTPS trata da cifragem, que é o tema central da notícia.",
+      "entradas": [
+        {
+          "id": "infraestrutura/cache-e-sessoes-redis-valkey",
+          "titulo": "Cache e sessões (Redis / Valkey)"
+        },
+        {
+          "id": "publicacao/certificados-tls",
+          "titulo": "Certificados TLS e HTTPS"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-blog-github-com-changelog-2026-12-22-pub-a64c21b2",
+      "o_que_muda": "Na vista «Public monitoring» da empresa no GitHub surgem alertas para segredos sem fornecedor próprio, como chaves privadas e cadeias de ligação a bases de dados. Quem já a usa pode ver mais alertas, incluindo segredos detetados desde que a ativou. Sem custo extra para GitHub Enterprise Cloud com Secret Protection ou Advanced Security.",
+      "porque_importa": "Não há ligação clara com as entradas candidatas: a base não trata da deteção de segredos expostos no GitHub.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-blog-github-com-changelog-2026-12-22-sec-c63f4856",
+      "o_que_muda": "A deteção de segredos passa a alertar para chaves de API do Confluent Cloud nos repositórios. O bloqueio de push passa a bloquear por defeito os commits com essas chaves, incluindo em repositórios públicos gratuitos. Nos repositórios privados e internos de organizações exige GitHub Secret Protection.",
+      "porque_importa": "Não há ligação clara com as entradas candidatas: a base não trata da deteção de segredos no GitHub nem do Confluent.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-rocketwerkz-com-7300b8eb",
+      "o_que_muda": "A Khronos Group deu as boas-vindas ao estúdio neozelandês RocketWerkz como membro associado. O estúdio, fundado pelo criador do DayZ, Dean Hall, lançou Icarus e Stationeers e desenvolve o BRUTAL, um framework open source em C#. O texto não detalha o que implica ser membro associado.",
+      "porque_importa": "Não há ligação clara com as entradas candidatas: a base não cobre a Khronos nem o desenvolvimento de jogos.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-blog-cloudflare-com-defending-against-ai-bb1de740",
+      "o_que_muda": "Desde 1 de dezembro, a Cloudflare registou 3.000% mais chamadas de resposta a incidentes. Os atacantes usam frameworks ofensivos agênticos contra ambientes de teste e pré-produção e contra credenciais roubadas. A recomendação é proteger esses ambientes com segurança de produção ou com uma borda com controlo de identidade.",
+      "porque_importa": "Liga-se ao acesso restrito por SSO e MFA e aos service tokens do Cloudflare Access, que a base descreve. O texto dá a recomendação sem descrever essas ferramentas em concreto.",
+      "entradas": [
+        {
+          "id": "publicacao/acesso-restrito-a-area-de-administracao",
+          "titulo": "Acesso restrito à área de administração"
+        },
+        {
+          "id": "publicacao/service-tokens-do-cloudflare-access",
+          "titulo": "Service tokens do Cloudflare Access (um programa a entrar numa aplicação protegida)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-developers-cloudflare-com-changelog-post-914a2a26",
+      "o_que_muda": "O Agents SDK 0.38.0 corre o PiHarness sobre o Pi 1.11. session.abort() passa a devolver as entradas retiradas, para as reenviar. O Pi envia só as partes alteradas, com menos tokens, e o Gemini 3 pode continuar um turno após chamadas de outro modelo. Quebras: abort() sem id já não devolve true, e alguns ids de modelo lançam erro.",
+      "porque_importa": "A entrada Claude Agent SDK refere-se a outro SDK; a ligação é só indireta, com as entradas sobre o Gemini e a cache entre fornecedores, que o texto também toca.",
+      "entradas": [
+        {
+          "id": "ia/fornecedores/gemini-api",
+          "titulo": "Gemini API: modelos, batch, cache, grounding e dados"
+        },
+        {
+          "id": "ia/fornecedores/batch-e-cache-entre-fornecedores",
+          "titulo": "Batch e cache entre fornecedores (Claude, OpenAI, Gemini)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-docker-com-blog-my-2026-in-agents-ad880f8b",
+      "o_que_muda": "A Docker lançou o sbx CLI, com sandboxes em microVM para agentes como o Claude Code, o Codex ou o Gemini CLI, que nunca têm o token real. Os Sandbox Kits v3 empacotam ferramentas e permissões como imagens OCI, com mais de 500 no Docker Hub. Também chegaram governação de IA, sandboxes na cloud e inferência com modelos abertos, sem retenção de dados.",
+      "porque_importa": "Interessa a quem corre agentes de código: a entrada sobre agentes sem interface descreve os mesmos agentes que a Docker põe em sandboxes. O texto é um relato pessoal do autor.",
+      "entradas": [
+        {
+          "id": "ia/agentes/agentes-de-codigo-sem-interface",
+          "titulo": "Agentes de código sem interface (Claude Code, Codex, Mistral Vibe, Gemini CLI, Antigravity)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-18-blog-n8n-io-how-to-maintain-an-open-sour-f23d5bd1",
+      "o_que_muda": "O autor do CodeCompanion.nvim descreve dois fluxos n8n para manter o projeto no GitHub. Um agente lê cada pull request nova e fecha as que o projeto não aceita, segundo regras nas instruções do agente. Outro guarda semanalmente o tráfego do repositório, que o GitHub apaga após 14 dias. Requer n8n 3.0.0 ou posterior e os n8n Agents, em pré-visualização.",
+      "porque_importa": "Liga-se às entradas sobre a API, os webhooks e os workflows do n8n e sobre o nó AI Agent e MCP, que são as peças usadas. O texto é um exemplo de um projeto, e a fonte diz que o que se precisa depende de cada projeto.",
+      "entradas": [
+        {
+          "id": "n8n/api-webhooks-e-workflows",
+          "titulo": "API, webhooks e workflows no n8n"
+        },
+        {
+          "id": "n8n/ia-agentes-e-mcp",
+          "titulo": "IA, agentes e MCP no n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-mongodb-com-company-blog-innovation-secu-34454676",
+      "o_que_muda": "O MongoDB Atlas passa a suportar o AWS PrivateLink como caminho privado para o Prometheus recolher métricas dos clusters dedicados, incluindo shards. Liga a VPC diretamente ao Atlas, sem peering. Não acrescenta métricas novas: as disponíveis são as da integração Prometheus já documentada. Disponível em instâncias M10 e superiores.",
+      "porque_importa": "Interessa a quem usa MongoDB Atlas e quer a recolha de métricas dentro da rede. O tráfego dos endpoints privados é contado à parte, segundo o texto.",
+      "entradas": [
+        {
+          "id": "base-de-dados/mongodb-consistencia-escala-seguranca-e-atlas",
+          "titulo": "MongoDB: consistência, réplicas, sharding, segurança e Atlas"
+        },
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-github-com-coreruleset-coreruleset-relea-aaeff363",
+      "o_que_muda": "Sai o OWASP CRS v4.25.3, LTS, com correções de segurança: padrões que estouravam o limite do PCRE ou tinham tempos quadráticos, e uploads com extensões PHP ou JSP disfarçadas. Algumas deteções mudam: passam a ser detetados comandos logo após um pipe, e deixam de o ser certas formas de busybox, ltrace, nohup, strace ou timeout.",
+      "porque_importa": "A base refere o OWASP CRS como WAF open source, e esta versão altera regras. Vale rever as deteções que deixam de existir antes de atualizar.",
+      "entradas": [
+        {
+          "id": "publicacao/waf-e-protecao-ddos",
+          "titulo": "WAF e proteção DDoS"
+        },
+        {
+          "id": "seguranca/rate-limit-e-waf",
+          "titulo": "Rate limit e WAF"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-github-com-coreruleset-coreruleset-relea-d54e06c6",
+      "o_que_muda": "Sai o OWASP CRS v4.32.0, com as correções de segurança da 4.25.3 e mais: deteção de terminadores de linha Unicode em nomes de ficheiros (921290), correções nas regras 941 e 942 e a nova regra 942570 para verificações de xp_cmdshell. Algumas entradas longas deixam de estourar o limite do PCRE.",
+      "porque_importa": "A base refere o OWASP CRS como WAF open source. Para quem o usa, vale rever as deteções alteradas, já que esta versão traz as mesmas correções e alterações da 4.25.3.",
+      "entradas": [
+        {
+          "id": "publicacao/waf-e-protecao-ddos",
+          "titulo": "WAF e proteção DDoS"
+        },
+        {
+          "id": "seguranca/rate-limit-e-waf",
+          "titulo": "Rate limit e WAF"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-blog-github-com-ai-and-ml-github-copilot-dfa8d790",
+      "o_que_muda": "A equipa do GitHub descreve dois ciclos automáticos de aprendizagem para o agente de análise de dados Qubot. Um noturno cria uma biblioteca pesquisável de consultas úteis a partir do histórico; outro semanal revê os registos de sessão e propõe correções em pull requests. Cada ciclo só corre quando há evidência suficiente.",
+      "porque_importa": "A base não tem entrada sobre agentes que aprendem com registos. Não há ligação clara com as entradas candidatas.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-mistral-ai-news-mistral-discovery-8a985b21",
+      "o_que_muda": "A Mistral anunciou a Mistral Discovery, uma equipa de investigação científica que cria modelos abertos, conjuntos de dados e ferramentas com cientistas de física, química e matemática. Tem cerca de uma dúzia de cientistas, prevê crescer no próximo ano e colabora com CNRS, INRIA e CERN.",
+      "porque_importa": "Liga-se à entrada da API da Mistral, mas o anúncio não muda modelos, preços nem a API; é uma equipa de investigação. Interessa sobretudo a quem acompanha os modelos abertos da Mistral.",
+      "entradas": [
+        {
+          "id": "ia/fornecedores/mistral-api",
+          "titulo": "Mistral API: modelos, preços, dados e inferência na UE"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-blog-n8n-io-intelligence-is-not-judgment-fcea717f",
+      "o_que_muda": "Um artigo do blog n8n explica porque a IA escreve bem código e mal textos de opinião. Os LLM dão bem respostas com consenso documentado e são fracos em juízo, porque geram texto por probabilidade e não raciocinam como uma pessoa. Não anuncia nenhuma funcionalidade.",
+      "porque_importa": "Não há ligação clara com as entradas candidatas: nenhuma trata dos limites de juízo dos modelos.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-bunny-net-blog-lets-build-a-cdn-on-magic-dafa401e",
+      "o_que_muda": "A bunny.net mostra como construir uma CDN com Magic Containers: servidores perto dos visitantes, cópias em cache e encaminhamento dos pedidos por DNS ou anycast. A versão final responde em 37 regiões, e o código está num repositório. O texto explica os conceitos de cache miss e cache hit.",
+      "porque_importa": "Interessa a quem gere domínios: a entrada sobre domínios e DNS cobre a resolução de nomes, que aqui serve para encaminhar pedidos. O texto não trata de preços nem de planos gratuitos.",
+      "entradas": [
+        {
+          "id": "publicacao/dominios-e-dns",
+          "titulo": "Domínios e DNS"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-openai-com-index-opening-an-openai-offic-75845678",
+      "o_que_muda": "A OpenAI anuncia um escritório em Toronto e contratações locais. Refere que o Canadá está entre os 10 principais mercados para programadores da API e dá exemplos: a Loblaw usa o assistente Robin e a KPMG Canada pôs o ChatGPT Enterprise em mais de 3.000 funcionários.",
+      "porque_importa": "Não há ligação clara com as entradas candidatas: o texto é sobre a presença da empresa e não muda nenhum produto, preço ou API usado na base.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-vercel-com-changelog-web-analytics-custo-fa9c56eb",
+      "o_que_muda": "Os eventos personalizados do Vercel Web Analytics passam a aceitar até 32 propriedades nos planos Pro e até 64 nos planos Web Analytics Plus e Enterprise (antes 2 e 8). Um evento acima do limite é descartado, não cortado, e cada evento fica limitado a 4 KB. Exige plano Pro ou Enterprise com Web Analytics ativo.",
+      "porque_importa": "Liga-se ao alojamento estático gratuito: o Vercel Hobby publica sites sem custo, mas reportar eventos exige Pro ou Enterprise, pelo que o plano gratuito fica de fora.",
+      "entradas": [
+        {
+          "id": "publicacao/alojamento-estatico-gratuito",
+          "titulo": "Alojamento estático gratuito"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-developers-cloudflare-com-changelog-post-dce7f2fe",
+      "o_que_muda": "O Cloudflare Rules ganha strip_prefix() e strip_suffix(), que removem uma vez um prefixo ou sufixo conhecido de um valor, e devolvem o valor sem alterações se não houver correspondência. A comparação é exata e sensível a maiúsculas. Disponível em todos os planos. Exemplo: comparar só o subdomínio retirando o domínio do host.",
+      "porque_importa": "Liga-se ao WAF e à proteção DDoS, porque estas expressões vivem nas regras de borda do Cloudflare. A base não descreve estas funções em concreto, por isso a ligação é indireta.",
+      "entradas": [
+        {
+          "id": "publicacao/waf-e-protecao-ddos",
+          "titulo": "WAF e proteção DDoS"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-developers-cloudflare-com-changelog-post-80836d07",
+      "o_que_muda": "O Cloudflare permite acrescentar cabeçalhos HTTP às respostas de bloqueio de regras WAF e de limite de taxa, e às respostas de regras de erro personalizado. Cada cabeçalho tem um valor literal ou uma expressão, até 30 por regra, pela ordem indicada. Disponível em qualquer plano que tenha respostas de bloqueio ou erro personalizado.",
+      "porque_importa": "Interessa a quem usa o WAF e o rate limit: permite dizer a clientes de API o motivo do bloqueio, como o texto indica, sem mudar a lógica das regras.",
+      "entradas": [
+        {
+          "id": "publicacao/waf-e-protecao-ddos",
+          "titulo": "WAF e proteção DDoS"
+        },
+        {
+          "id": "seguranca/rate-limit-e-waf",
+          "titulo": "Rate limit e WAF"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-github-com-langfuse-langfuse-releases-ta-d3f924db",
+      "o_que_muda": "A Langfuse lançou a versão 4.103.0, com exportação dos registos de auditoria da organização para armazenamento de blobs, com interface e API pública. Os avaliadores de código ganham início de sessão, contrato e completions, e o URL do servidor MCP de documentação passa a ser configurável no agente in-app.",
+      "porque_importa": "A base não tem entrada sobre a Langfuse nem sobre exportação de auditoria. Não há ligação clara com as entradas candidatas.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-github-com-langfuse-langfuse-releases-ta-6d1cbff4",
+      "o_que_muda": "Sai a Langfuse v4.102.0, com muitas alterações: erros de expiração de chaves de API mostrados na interface, sessões MCP 2025-11-25 e 2026-07-28 no AI Gateway, estatísticas de execução MCP no painel e gestão de facetas de tópicos por API e MCP.",
+      "porque_importa": "Não há ligação clara com as entradas candidatas: a base não trata da Langfuse nem da versão 2026-07-28 do MCP.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-developers-cloudflare-com-changelog-post-a1a7217d",
+      "o_que_muda": "A Cloudflare Rules passa a expor o campo cf.tls_origin_key_exchange_group, que indica o grupo de troca de chaves TLS negociado com o servidor de origem. X25519MLKEM768 é híbrido pós-quântico; X25519 e P-256 são clássicos; vazio quando a resposta vem da cache. Não exige entitlement adicional.",
+      "porque_importa": "A base trata de HTTPS e certificados TLS, mas não da troca de chaves com a origem. A ligação é indireta: serve para verificar se a ligação à origem usa pós-quântico, não para configurar certificados.",
+      "entradas": [
+        {
+          "id": "publicacao/certificados-tls",
+          "titulo": "Certificados TLS e HTTPS"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-keycloak-org-2026-12-keycloak-as-authori-8b1fa11d",
+      "o_que_muda": "O Keycloak publica quais as funcionalidades de delegação entre agentes de IA que estão suportadas e quais são ainda preview ou experimentais na 26.8.",
+      "porque_importa": "Quem põe agentes ou servidores MCP atrás do Keycloak sabe o que pode usar em produção (PKCE, token exchange) e o que deve ligar explicitamente.",
+      "entradas": [
+        {
+          "id": "plataformas/autenticacao-e-sso",
+          "titulo": "Autenticação e SSO (Keycloak, OpenID Connect)"
+        }
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-github-com-n8n-io-n8n-releases-tag-n8n-4-90646d67",
+      "o_que_muda": "Sai a versão 2.50.18 do n8n (22 dez) com uma correção: o nó de leitura do Azure Blob passa a ler os buffers com um único pedido. O texto não traz mais detalhes.",
+      "porque_importa": "Interessa a quem usa o nó Azure Blob num workflow e a quem acompanha as versões do n8n. Não há alteração de configuração descrita.",
+      "entradas": [
+        {
+          "id": "nuvem/microsoft-azure-e-entra-id",
+          "titulo": "Microsoft Azure e Entra ID"
+        },
+        {
+          "id": "n8n/licenca-e-versoes",
+          "titulo": "Licença, versões e canais do n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-github-com-n8n-io-n8n-releases-tag-n8n-4-e6bf05a2",
+      "o_que_muda": "Sai a pré-versão n8n@3.8.0 (22 dez), marcada como pre-release, com muitas correções: o nó AI Agent (timeouts do modelo fora do Sentry, ferramentas em várias partes), o Assistant de workflows, a API que transmite execuções, e credenciais, variáveis e limites de execução.",
+      "porque_importa": "Interessa a quem usa o AI Agent, o MCP ou a API do n8n, e a quem decide se instala uma pré-versão em vez da estável, já que o aviso é de pre-release.",
+      "entradas": [
+        {
+          "id": "n8n/ia-agentes-e-mcp",
+          "titulo": "IA, agentes e MCP no n8n"
+        },
+        {
+          "id": "n8n/api-webhooks-e-workflows",
+          "titulo": "API, webhooks e workflows no n8n"
+        },
+        {
+          "id": "n8n/licenca-e-versoes",
+          "titulo": "Licença, versões e canais do n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-github-com-anthropics-claude-code-releas-a27b7b0c",
+      "o_que_muda": "Sai o Claude Code v2.1.355 (22 dez), descrito apenas como correções de erros e melhorias de fiabilidade. As notas não detalham alterações concretas.",
+      "porque_importa": "Liga-se ao Claude Code e ao Agent SDK da base. Como as notas são genéricas, não se sabe se algum comportamento descrito na base mudou.",
+      "entradas": [
+        {
+          "id": "ia/claude-code-e-claude-agent-sdk",
+          "titulo": "Claude Code e Claude Agent SDK"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-vercel-com-changelog-vercel-schedules-no-8c026d89",
+      "o_que_muda": "O Vercel Schedules passa a executar comandos diretamente num contentor (Container Runtime), sem servidor HTTP. No vercel.json indica-se o Dockerfile, o comando e uma expressão cron; o exemplo corre às 03:00 UTC, e a hora agendada mantém-se mesmo com atraso de arranque. Está em public beta em todos os planos.",
+      "porque_importa": "Liga-se ao Docker da base, porque o agendamento usa um Dockerfile e uma imagem. A base não trata de cron nem de jobs agendados em plataformas, por isso a ligação é só ao contentor.",
+      "entradas": [
+        {
+          "id": "docker/imagens-e-dockerfile",
+          "titulo": "Imagens e Dockerfile"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-openai-com-business-customer-stories-heb-c44313f6",
+      "o_que_muda": "Caso de cliente da OpenAI: a Hebbia, que cria agentes para fusões e aquisições, diz que com o GPT-6.3 Astra chegou à resposta certa em cerca de cinco passos, contra nove nos modelos anteriores, nos seus testes. O modelo cruza definições entre documentos, como cláusulas de empréstimos com dados financeiros.",
+      "porque_importa": "Não há ligação clara a nenhuma entrada da base: é um testemunho de cliente sobre um modelo específico, sem detalhes de implementação que a base cubra.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-vercel-com-changelog-gpt-live-1-2-now-av-29609ec8",
+      "o_que_muda": "O GPT-Live 1.2 da OpenAI fica disponível no AI Gateway da Vercel. É um modelo de voz full-duplex que escuta enquanto fala. Por WebSocket suporta só áudio (sem vídeo por WebRTC), usa o mesmo endpoint e preço por segundo do GPT-Live 1.1, e aceita a opção speech eagerness.",
+      "porque_importa": "A base tem entradas sobre streaming e frameworks de agentes, mas nada sobre voz em tempo real nem sobre o AI Gateway. A ligação é fraca: o streaming de respostas é o único ponto comum.",
+      "entradas": [
+        {
+          "id": "ia/api-claude/streaming",
+          "titulo": "Streaming"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-aws-amazon-com-about-aws-whats-new-2026-1f50cc66",
+      "o_que_muda": "O Daybreak Red: GPT-6.2 Cyber, da OpenAI para defesa cibernética, fica disponível no Amazon Bedrock para clientes elegíveis, após inscrição no acesso Daybreak da OpenAI. Inclui Private Safety Processing (em preview), que mantém as entradas e saídas retidas num bucket S3 próprio, cifrado com chave KMS do cliente.",
+      "porque_importa": "Liga-se à entrada da AWS: o modelo corre no Bedrock, com acesso sujeito a aprovação e pedido através da conta AWS. O texto não traz preços.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-aws-amazon-com-about-aws-whats-new-2026-46d8eedf",
+      "o_que_muda": "O AWS Deadline Cloud passa a contar os custos dos workers fora das sessões de trabalho (arranque, paragem e tempo ocioso entre sessões). O explorador de utilização mostra-os separados dos custos em sessão, e o gestor de orçamentos conta-os para os limites e alertas. Disponível em todas as regiões onde o serviço existe.",
+      "porque_importa": "Liga-se à AWS da base, em custos e orçamentos na nuvem. Para quem controla despesas de render farms, deixa de haver custos ociosos fora dos orçamentos.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-aws-amazon-com-about-aws-whats-new-2026-03418add",
+      "o_que_muda": "A Amazon VPC permite definir o número máximo de regras de entrada e de saída em cada security group, em vez de um limite único por conta. Assim cada grupo tem o tamanho que precisa, e podem associar-se até 16 security groups a cada interface de rede. O limite define-se ao criar ou depois, por CLI ou SDK, sem custo adicional.",
+      "porque_importa": "Liga-se à AWS da base. A ligação ao acesso sem portas abertas é só de contexto: a notícia trata de regras de firewall em security groups, não desse tipo de acesso.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        },
+        {
+          "id": "acesso-remoto/acesso-por-identidade-sem-portas-abertas",
+          "titulo": "Acesso por identidade, sem portas abertas"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-vercel-com-changelog-chat-sdk-openteleme-51561291",
+      "o_que_muda": "O Chat SDK passa a suportar telemetria OpenTelemetry opcional, com traces e métricas. Os spans cobrem webhooks, eventos, handlers, locks, deduplicação e envio de mensagens; as métricas cobrem contagens, tempos e erros, contenção de locks e profundidade da fila. Ativa-se com chat@4.49.0 ou superior e @opentelemetry/api.",
+      "porque_importa": "Não há entradas candidatas sobre OpenTelemetry nem sobre o Chat SDK. Há só uma ligação fraca aos webhooks do n8n, porque o Chat SDK também trata webhooks recebidos.",
+      "entradas": [
+        {
+          "id": "n8n/api-webhooks-e-workflows",
+          "titulo": "API, webhooks e workflows no n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-vercel-com-changelog-vercel-ci-now-suppo-b5b77f8a",
+      "o_que_muda": "O Vercel CI passa a funcionar com repositórios ligados ao Grok Origin (antes Cursor Origin). As tarefas configuradas correm em cada push, e o resultado aparece como check nos commits e pull requests, que se pode exigir nas regras do Origin antes do merge. O Vercel CI está em beta.",
+      "porque_importa": "Liga-se só de forma indireta à entrada sobre um espaço por pessoa e um projeto por repositório git. O texto não trata de identidade nem de configuração detalhada do Origin.",
+      "entradas": [
+        {
+          "id": "portais-de-agentes/espaco-por-pessoa-e-projeto-por-repositorio",
+          "titulo": "Um espaço por pessoa, um projeto por repositório"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-aws-amazon-com-about-aws-whats-new-2026-8e4f1edf",
+      "o_que_muda": "O Amazon Connect Customer Profiles passa a suportar resiliência global: configura-se uma vez na região de origem, e a configuração, os atributos calculados e os layouts são copiados para a região replica. Os dados de perfil replicam nos dois sentidos. Disponível entre US East (N. Virginia) e US West (Oregon), mediante contacto com a equipa AWS.",
+      "porque_importa": "Liga-se à entrada da AWS: é um serviço da AWS com replicação de dados entre regiões. O texto não dá mais detalhes sobre custos nem outras regiões.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-vercel-com-changelog-vercel-ci-now-suppo-a8cec0bb",
+      "o_que_muda": "Anúncio com o título «Vercel CI now supports Cursor Origin repositories», mas o texto fala de Grok Origin (antes Cursor Origin): o Vercel CI passa a correr as tarefas configuradas em cada push e mostra o resultado como check nos commits e pull requests. O Vercel CI está em beta.",
+      "porque_importa": "É o mesmo anúncio da notícia do Grok Origin, com outro título. A ligação à base é indireta, como na outra notícia: o projeto identifica-se pelo repositório git.",
+      "entradas": [
+        {
+          "id": "portais-de-agentes/espaco-por-pessoa-e-projeto-por-repositorio",
+          "titulo": "Um espaço por pessoa, um projeto por repositório"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-blog-github-com-changelog-2026-12-21-cla-db8d3c5c",
+      "o_que_muda": "O Claude Opus 5.6 deixa de seguir a retenção zero normal: a Anthropic guarda prompts e respostas para classificadores de segurança, salvo ZDR aprovada.",
+      "porque_importa": "Quem exige retenção zero deve confirmar a elegibilidade antes de usar o Opus 5.6.",
+      "entradas": [
+        {
+          "id": "ia/api-claude/retencao-de-dados-e-zdr",
+          "titulo": "Retenção de dados e retenção zero (ZDR)"
+        }
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-blog-github-com-changelog-2026-12-21-ema-f7c957b2",
+      "o_que_muda": "A GitHub corrige problemas nas notificações por email do github.com: volta a incluir o endereço do destinatário nos cabeçalhos, passa a respeitar a definição «Pull Request pushes», codifica etiquetas, marcos e tipos com acentos ou emoji, e reduz emails ao subscrever uma issue.",
+      "porque_importa": "Não há ligação clara a nenhuma entrada da base, que não trata de notificações de email nem de cabeçalhos de correio.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-aws-amazon-com-about-aws-whats-new-2026-c9c99e18",
+      "o_que_muda": "O Amazon Connect Customer passa a suportar quatro novas locales para voz agêntica: catalão (ca-ES), basco (eu-ES), galego (gl-ES) e cantonense (zh-HK), com 18 novas vozes naturais.",
+      "porque_importa": "Liga-se à AWS da base e ao tema das vozes. A ligação às vozes pt-PT é fraca, porque a notícia não menciona português.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        },
+        {
+          "id": "ia/multimodal/vozes-pagas-pt-pt",
+          "titulo": "Vozes pagas em português de Portugal"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-aws-amazon-com-about-aws-whats-new-2026-4834bebd",
+      "o_que_muda": "O Amazon Connect Customer acrescenta 50 novas vozes para autosserviço agêntico em 36 locales já existentes, chegando a mais de 200 opções. Entre as línguas está o português (Brasil e Portugal), além de muitas outras.",
+      "porque_importa": "Liga-se às vozes pagas em português de Portugal da base, porque a notícia inclui pt-PT, mas não diz preços nem fornecedores de comparação. Liga-se também à AWS da base.",
+      "entradas": [
+        {
+          "id": "ia/multimodal/vozes-pagas-pt-pt",
+          "titulo": "Vozes pagas em português de Portugal"
+        },
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-render-com-changelog-render-workflows-no-9ba571df",
+      "o_que_muda": "O Render Workflows fica disponível em geral, com execução durável de fluxos em TypeScript e Python. Cada passo guarda o resultado, e um fluxo interrompido por erro de infraestrutura reexecuta com os resultados já guardados. Pode suspender-se até 30 dias (ctx.sleep), esperar um sinal externo (ctx.waitForSignal) e lançar tarefas em instâncias próprias (ctx.invoke).",
+      "porque_importa": "Liga-se fracamente à base sobre código assíncrono, porque os passos e esperas de um fluxo são trabalho assíncrono de longa duração. A base não trata de workflows duráveis nem da plataforma Render.",
+      "entradas": [
+        {
+          "id": "javascript/programacao-assincrona",
+          "titulo": "Programação assíncrona"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-vercel-com-changelog-subq-savant-1-5-now-852a6740",
+      "o_que_muda": "O modelo SubQ Savant 1.5, da Subquadratic, passa a estar disponível no AI Gateway da Vercel, com janela de contexto de 4M tokens. Mantém a janela e o preço de catálogo do Savant 1.4, mas escreve melhor código, responde sobre bases de código inteiras e chama ferramentas de forma mais fiável, com menor latência.",
+      "porque_importa": "A base trata sobretudo da Claude API. Este modelo não é da Anthropic e a notícia não fala da API Claude. A ligação é indireta: chamadas de ferramentas e agentes de código, como o Claude Code, que o texto diz poderem usar este modelo.",
+      "entradas": [
+        {
+          "id": "ia/tool-use",
+          "titulo": "Tool use (ferramentas e function calling)"
+        },
+        {
+          "id": "ia/claude-code-e-claude-agent-sdk",
+          "titulo": "Claude Code e Claude Agent SDK"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-aws-amazon-com-about-aws-whats-new-2026-05ba6a8c",
+      "o_que_muda": "O Amazon SQS passa a aceitar até 100 atributos de mensagem por mensagem, em vez de 10, nas filas standard e FIFO. As subscrições do SNS que entregam em filas SQS com entrega raw também passam a suportar 100. Disponível em todas as regiões comerciais e nas GovCloud (US).",
+      "porque_importa": "A base tem uma entrada geral sobre a AWS, com roles IAM e regiões europeias. A notícia é uma mudança de limite numa fila de mensagens. Entre as candidatas não há entrada sobre filas ou SQS, por isso a ligação é só pelo fornecedor.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-aws-amazon-com-about-aws-whats-new-2026-cad9a396",
+      "o_que_muda": "O S3 File Gateway passa a usar LDAPS com o Active Directory para partilhas SMB, cifrando o tráfego com os controladores de domínio. Só confia em controladores com certificados assinados pela CA indicada, pode impor LDAPS nas novas adesões ao domínio e avisa 30 dias antes de expirar um certificado de CA. Exige gateway 2.1.16 ou posterior.",
+      "porque_importa": "A ligação é só pelo fornecedor AWS. A entrada de certificados TLS trata de HTTPS e de Let's Encrypt, não de LDAPS nem de Active Directory, por isso não a associo. Não há entrada sobre Active Directory entre as candidatas.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-aws-amazon-com-about-aws-whats-new-2026-0c782ba7",
+      "o_que_muda": "O Claude Sonnet 5.6 (disponibilidade geral) e o Claude Opus 5.6 (para clientes elegíveis) passam a estar no Amazon Bedrock nas regiões AWS GovCloud (US-West e US-East). Os dados ficam na infraestrutura GovCloud (US). O Opus 5.6 é descrito como o Opus mais capaz para código complexo e trabalho profissional.",
+      "porque_importa": "A base tem a entrada geral da AWS, mas as candidatas não trazem a lista atual de modelos Claude. A notícia fala de disponibilidade numa região governamental, não da API direta da Anthropic. Liga-se à entrada de agentes pela passagem de tarefas rotineiras do Sonnet para o Opus.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        },
+        {
+          "id": "ia/agentes-as-quatro-formas-de-construir",
+          "titulo": "Agentes: as quatro formas de construir"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-blog-google-innovation-and-ai-technology-b567a6f0",
+      "o_que_muda": "Artigo de fim de ano da Google com 70 dicas e prompts para o Gemini, a Pesquisa com IA, o Ask Maps e o Gemini no Chrome. Inclui como redigir um currículo, traduzir em tempo real nas chamadas do Google Meet em 63 idiomas e preencher até 3000 células no Google Sheets.",
+      "porque_importa": "Não há ligação clara com as entradas candidatas: são dicas de produtos Google para utilizadores finais. A entrada da Gemini API trata da API para programadores, e não destas funcionalidades. Por isso não associo nenhuma entrada.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-openai-com-index-introducing-gpt-6-2-cyb-40c0280d",
+      "o_que_muda": "A OpenAI apresenta o GPT-6.2 Cyber, para investigação de vulnerabilidades e engenharia reversa de binários, com acesso antecipado para clientes selecionados via Daybreak Red, incluindo através do Amazon Bedrock. Os clientes Daybreak Red passam a ter o GPT-6.3 Astra com menos recusas. Os clientes Daybreak Blue são convidados a testar outros modelos.",
+      "porque_importa": "Não há ligação clara com as entradas candidatas, nenhuma das quais trata de cibersegurança ou de vulnerabilidades. A notícia descreve acesso restrito a clientes selecionados, e não um modelo disponível ao público.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-17-devblogs-microsoft-com-typescript-announ-230c5727",
+      "o_que_muda": "Nova versão do compilador TypeScript com suporte a import attributes (with { type: \"css\" }) em módulos ambient e a es2026 como alvo estável.",
+      "porque_importa": "Quem fixa a versão do TypeScript no projeto pode avaliar a subida para 7.1 e o alvo es2026.",
+      "entradas": [
+        {
+          "id": "javascript/typescript-e-tipagem",
+          "titulo": "TypeScript e tipagem"
+        },
+        {
+          "id": "javascript/modulos-es",
+          "titulo": "Módulos ES"
+        }
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-17-devblogs-microsoft-com-dotnet-whats-new-80d46bbb",
+      "o_que_muda": "A Microsoft apresenta as novidades do MEAI e das bibliotecas irmãs no .NET 11: modelos, decisões, documentos, dados vetoriais, voz, ferramentas e MCP. Algumas APIs são estáveis, como IChatClient e a telemetria. Outras, como IDecisionClient e o extrator de documentos, são experimentais.",
+      "porque_importa": "Liga-se à entrada de MCP, porque a notícia coloca o MCP entre as peças de ferramentas da stack. A notícia é sobre bibliotecas C#, não sobre o protocolo em si, por isso a ligação é só nesse ponto.",
+      "entradas": [
+        {
+          "id": "ia/mcp-model-context-protocol",
+          "titulo": "MCP (Model Context Protocol)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-devblogs-microsoft-com-dotnet-whats-new-02c2361f",
+      "o_que_muda": "O CameraView do .NET MAUI Community Toolkit chega à versão 9.0.0, com pontos para o código da app: cenário de análise de frames, cenário nativo de plataforma, efeito de foto depois da captura e efeito de pré-visualização. Exige Microsoft.Maui.Controls 11.0.10 ou posterior; com 11.0.0 a restauração falha com NU1605.",
+      "porque_importa": "Liga-se à entrada de estrutura e build, pela gestão central de versões de pacotes NuGet, já que a versão do Controls tem de ser atualizada antes de restaurar. A entrada não cobre a API da câmara, por isso a ligação é só ao nível das dependências.",
+      "entradas": [
+        {
+          "id": "csharp/estrutura-namespaces-e-build",
+          "titulo": "Estrutura, namespaces e build"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-vercel-com-changelog-deepgram-now-availa-7bc46216",
+      "o_que_muda": "A Deepgram chega ao AI Gateway da Vercel com seis modelos de áudio: transcrição gravada (nova-3 e nova-3-medical), transcrição em tempo real com deteção de turnos (flux-general-en e flux-general-multi), síntese em lote (aura-2) e voz em streaming (flux-tts). Usa a mesma chave e faturação, sem margem.",
+      "porque_importa": "Liga-se à entrada de voz (TTS e STT), à de gateway LiteLLM, pela ideia de um só ponto e uma só chave, e à de streaming, porque o texto diz que a resposta do LLM pode ir para a síntese à medida que é gerada.",
+      "entradas": [
+        {
+          "id": "ia/multimodal/voz-tts-e-stt",
+          "titulo": "Voz: síntese (TTS) e reconhecimento (STT)"
+        },
+        {
+          "id": "ia/operacao/gateway-de-llm-litellm",
+          "titulo": "Gateway de LLM (LiteLLM)"
+        },
+        {
+          "id": "ia/api-claude/streaming",
+          "titulo": "Streaming"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-martinfowler-com-fragments-2026-12-21-ht-a7f32b1b",
+      "o_que_muda": "Notas de Martin Fowler sobre o encontro Thoughtworks de Rishikesh. Comparam os limites da IA com os travões de um carro e a segurança na Fórmula 1 dos anos 60 e 70. Falam também da entrada de novos programadores, das formas de pirâmide, coluna, diamante ou ampulheta, e de que os agentes amplificam a diferença de capacidade.",
+      "porque_importa": "É uma opinião sobre a profissão, sem ligação clara às entradas candidatas. As candidatas sobre agentes tratam de construção técnica e de frameworks, não de carreiras. Não associo nenhuma entrada.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-docker-com-blog-docker-sandboxes-local-v-d80246ad",
+      "o_que_muda": "O Docker Sandboxes corre a mesma microVM no portátil e na nuvem. Segundo o artigo, o trabalho interativo com o agente deve ficar local, e o trabalho delegado, de execução longa, na nuvem, que pode chegar às 24 horas. O comando sbx move copia uma sandbox entre os dois sítios, com a mesma CLI.",
+      "porque_importa": "Liga-se à entrada de Claude Code e Agent SDK, pelo uso de agentes de código. A ligação à entrada de CI vs CD é indireta: o artigo define o ciclo externo como CI, revisão de código e merge.",
+      "entradas": [
+        {
+          "id": "ia/claude-code-e-claude-agent-sdk",
+          "titulo": "Claude Code e Claude Agent SDK"
+        },
+        {
+          "id": "cicd/ci-vs-cd",
+          "titulo": "CI vs CD"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-docker-com-blog-how-to-sandbox-claude-co-c559507c",
+      "o_que_muda": "O artigo explica como correr o Claude Code sem pedidos de permissão, com --dangerously-skip-permissions, dentro de uma sandbox Docker numa microVM com kernel próprio. A sandbox tem de cobrir comandos de shell, escritas de ficheiros, servidores MCP e hooks. A configuração leva quatro comandos, e a versão local é grátis.",
+      "porque_importa": "Liga-se à entrada de Claude Code e Agent SDK e à de quatro formas de construir agentes, pela questão de onde corre o ciclo do agente. Sem pedidos de permissão, é a sandbox que protege a máquina.",
+      "entradas": [
+        {
+          "id": "ia/claude-code-e-claude-agent-sdk",
+          "titulo": "Claude Code e Claude Agent SDK"
+        },
+        {
+          "id": "ia/agentes-as-quatro-formas-de-construir",
+          "titulo": "Agentes: as quatro formas de construir"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-aws-amazon-com-about-aws-whats-new-2026-e323f2c8",
+      "o_que_muda": "O Amazon WorkSpaces Applications passa a suportar AWS PrivateLink para cargas de sistemas Windows Desktop, como o Windows 11, com licença própria (BYOL). O tráfego de streaming fica na rede AWS, por endpoints VPC de interface, sem internet gateway, NAT nem IP público. Disponível em todas as regiões do serviço.",
+      "porque_importa": "Liga-se à entrada da AWS e à de RDP protegido, pelo objetivo de acesso a Windows sem exposição à internet. A notícia trata de streaming de aplicações, não de RDP, por isso a ligação ao RDP é só nesse objetivo.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        },
+        {
+          "id": "acesso-remoto/rdp-protegido",
+          "titulo": "RDP protegido"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-aws-amazon-com-about-aws-whats-new-2026-45a0ffa1",
+      "o_que_muda": "A AWS passa a oferecer Claude Sonnet 5.6 e Claude Opus 5.6 de duas formas: no Amazon Bedrock, com os dados na infraestrutura AWS, e no Claude Platform on AWS, com a experiência nativa da Anthropic na consola AWS, com as mesmas APIs e faturação e autenticação AWS.",
+      "porque_importa": "Liga-se à entrada da AWS e à de agentes, pela passagem de tarefas rotineiras do Sonnet nos fluxos de agentes. As candidatas não trazem a lista atual de modelos Claude.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        },
+        {
+          "id": "ia/agentes-as-quatro-formas-de-construir",
+          "titulo": "Agentes: as quatro formas de construir"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-render-com-changelog-updated-default-ver-853da13e",
+      "o_que_muda": "Os novos serviços criados no Render passam a usar Node.js 26.15.1 e Bun 1.5.0 por omissão, e pode-se indicar outra versão. Os serviços já existentes mantêm as versões originais, para evitar quebras.",
+      "porque_importa": "Liga-se à entrada de alojamento dinâmico e de teste gratuito, que cita o Render. A alteração só afeta serviços novos, segundo o texto.",
+      "entradas": [
+        {
+          "id": "publicacao/alojamento-dinamico-e-de-teste-gratuito",
+          "titulo": "Alojamento dinâmico e de teste gratuito"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-vercel-com-changelog-claude-opus-5-6-and-4141f5d2",
+      "o_que_muda": "O Claude Opus 5.6 e o Claude Sonnet 5.6 chegam ao AI Gateway ao mesmo preço por token dos 5.5, com suporte a batch (-batch). O Sonnet 5.6 custa metade do Opus 5.6 por token. O Opus exige retenção de dados e não tem ZDR; o Sonnet tem. Uma resposta com saída estruturada pode não cumprir o esquema, e convém verificar o finish reason.",
+      "porque_importa": "Liga-se à entrada de retenção de dados e ZDR, pela diferença entre os dois modelos, à de Message Batches, pelo suporte a batch, à de computer use, que o texto cita para o Opus 5.6, e à do Claude Code, porque um agente de código ligado ao gateway pode escolher estes modelos.",
+      "entradas": [
+        {
+          "id": "ia/api-claude/retencao-de-dados-e-zdr",
+          "titulo": "Retenção de dados e retenção zero (ZDR)"
+        },
+        {
+          "id": "ia/api-claude/message-batches",
+          "titulo": "Message Batches API"
+        },
+        {
+          "id": "ia/api-claude/computer-use",
+          "titulo": "Computer use"
+        },
+        {
+          "id": "ia/claude-code-e-claude-agent-sdk",
+          "titulo": "Claude Code e Claude Agent SDK"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-vercel-com-changelog-debug-request-laten-b2ab75c6",
+      "o_que_muda": "Com o Vercel CLI 69.5.0 ou posterior, o comando vercel httpstat / mede a resposta da página inicial do deployment a partir de um projeto ligado. Mostra o código HTTP e os tempos de DNS, ligação, TLS, primeiro byte e conclusão. Se o httpstat não estiver instalado, usa o curl.",
+      "porque_importa": "Liga-se às entradas de domínios e DNS e de certificados TLS, porque o comando mede as fases de DNS e de TLS que essas entradas descrevem. É uma ferramenta de diagnóstico e não altera nada nessas entradas.",
+      "entradas": [
+        {
+          "id": "publicacao/dominios-e-dns",
+          "titulo": "Domínios e DNS"
+        },
+        {
+          "id": "publicacao/certificados-tls",
+          "titulo": "Certificados TLS e HTTPS"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-developers-cloudflare-com-changelog-post-9fde7837",
+      "o_que_muda": "Nova versão beta do Cloudflare One Client para Windows (2026.10.2792.1). Passa a usar a troca de chaves pós-quântica X25519MLKEM768 nas ligações MASQUE e P-384 nas ligações à API e ao DNS-over-HTTPS. Suporta regionalização da conta Zero Trust e divide o Diagnostics em dois separadores.",
+      "porque_importa": "Liga-se à entrada de certificados TLS e HTTPS, pela verificação de certificados e pela criptografia. A base não tem entrada sobre o cliente WARP nem sobre dispositivos Zero Trust, por isso a ligação fica por aí.",
+      "entradas": [
+        {
+          "id": "publicacao/certificados-tls",
+          "titulo": "Certificados TLS e HTTPS"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-developers-cloudflare-com-changelog-post-c8f32a5f",
+      "o_que_muda": "Nova versão beta do Cloudflare One Client para macOS (2026.10.2792.1), com as mesmas melhorias pós-quânticas e de regionalização do Windows. Acrescenta o modo No Auth No Internet via MDM, chaves de segurança USB (WebAuthn) na janela de início de sessão e a verificação de antivírus como postura do dispositivo.",
+      "porque_importa": "Não há ligação clara com as entradas candidatas: nenhuma descreve o cliente WARP nem a postura de dispositivos no macOS. As candidatas sobre exposição de serviços, alojamento e RDP tratam de outros temas. Não associo nenhuma entrada.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-github-com-anthropics-claude-code-releas-a37b7c9f",
+      "o_que_muda": "O Claude Code passa a usar por omissão o Opus 5.6 e o Sonnet 5.6. O esforço recomeça em medium, o Opus por omissão exige retenção de dados e em Bedrock, Vertex e Foundry os modelos por omissão mudam conforme a região.",
+      "porque_importa": "Muda o modelo, o preço e as condições de dados de quem usa o Claude Code sem fixar o modelo. Quem precisa do 5.5 ou de zero retenção tem de o fixar nas variáveis ANTHROPIC_DEFAULT_*.",
+      "entradas": [
+        {
+          "id": "ia/claude-code-e-claude-agent-sdk",
+          "titulo": "Claude Code e Claude Agent SDK"
+        }
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-vercel-com-changelog-vercel-schedules-sd-3386cb7a",
+      "o_que_muda": "O SDK de agendamentos da Vercel chega ao Python em beta público. Os agendamentos estáticos são definidos com o decorador @schedule e correm funções Python sem endpoint HTTP; os dinâmicos são criados em tempo de execução e apontam sempre para um tópico do Vercel Queues.",
+      "porque_importa": "Não há ligação clara com nenhuma das entradas candidatas. A base não tem uma entrada sobre agendamento de tarefas nem sobre a Vercel.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-developers-cloudflare-com-changelog-post-c9057587",
+      "o_que_muda": "Os limites por omissão de cada instância de Containers foram duplicados para todas as contas: de 4 para 8 vCPU, de 12 GiB para 24 GiB de memória e de 20 GB para 40 GB de disco. Também se podem configurar tipos personalizados até esses valores sem pedir aumento de limite.",
+      "porque_importa": "Liga-se apenas de forma indireta: a entrada de alojamento gratuito fala de Cloudflare Workers, não de Containers. Os limites de Containers não estão descritos na base, por isso a notícia não altera nenhuma entrada.",
+      "entradas": [
+        {
+          "id": "publicacao/alojamento-dinamico-e-de-teste-gratuito",
+          "titulo": "Alojamento dinâmico e de teste gratuito"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-kubernetes-io-blog-2026-12-21-kubernetes-41d89786",
+      "o_que_muda": "As preferências de utilizador do kubectl (kuberc) passam a estáveis na versão 1.38. Permitem criar atalhos de comandos, definir valores por defeito para flags e controlar que plugins de credenciais o kubectl pode executar. Por defeito, o ficheiro ~/.kube/kuberc aplica --server-side no apply e --interactive no delete.",
+      "porque_importa": "A entrada de Kubernetes trata de escalonamento e atualizações, não de configuração do kubectl. A ligação é só o tema geral, e o texto não se refere a essa entrada.",
+      "entradas": [
+        {
+          "id": "docker/kubernetes-escalonamento-e-atualizacoes",
+          "titulo": "Kubernetes: escalonamento e atualizações"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-azure-microsoft-com-updates-id-583702-45410ebb",
+      "o_que_muda": "O driver tedious para Node.js passa a suportar o tipo de dados vector do SQL Server em disponibilidade geral. As aplicações enviam parâmetros vector e leem colunas vector de forma nativa, base para pesquisa vetorial no Azure SQL Database.",
+      "porque_importa": "Não há entrada candidata sobre o driver tedious, o Node.js com SQL Server nem o Azure SQL Database. As entradas de Azure e TypeScript são gerais e não tratam deste tema.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-azure-microsoft-com-updates-id-583697-dbbf8fee",
+      "o_que_muda": "O mssql-python 1.20.0 traz suporte nativo ao tipo vector do SQL Server, com vetores float32 e float16, cópia em massa e Arrow. As aplicações Python leem e escrevem embeddings diretamente, sem os converter em strings JSON.",
+      "porque_importa": "Não há entrada candidata sobre o driver mssql-python nem sobre SQL Server com vetores. As entradas de tipagem Python e Azure tocam só de forma geral no tema.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-aws-amazon-com-about-aws-whats-new-2026-5dd80d9a",
+      "o_que_muda": "A Amazon Connect Customer simplifica mais de 20 APIs de Cases: campos, modelos, layouts e regras passam a ser referidos pelo nome, e os casos pela referência, sem procurar IDs gerados pelo sistema. A GetCase devolve por defeito todos os campos com nomes e valores. As integrações existentes continuam a funcionar.",
+      "porque_importa": "A entrada da AWS é a ligação direta: o texto trata de uma API de serviço AWS. A notícia não altera nenhuma outra entrada candidata.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-huggingface-co-blog-liquidai-lfm3-dflash-f37abf5a",
+      "o_que_muda": "A Liquid AI publicou os drafters LFM3-1.7B-DFlash2 e LFM3-VL-2B-DFlash2 para decodificação especulativa, afinados para as versões de 4 bits. No M5 Max o LFM3-1.7B gera 1.353 tokens por segundo (3,4 vezes mais) e no Galaxy S26 Ultra gera 178 (4,5 vezes mais), com a mesma saída do modelo alvo.",
+      "porque_importa": "Não há entrada candidata sobre inferência local, decodificação especulativa ou modelos pequenos em portáteis e telemóveis. A notícia não se liga a nenhuma entrada listada.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-rfc-editor-org-info-rfc10095-3b3c62b5",
+      "o_que_muda": "A RFC 10095 (BCP 249) analisa os riscos de redirecionar pedidos HTTP para HTTPS quando a API autenticada envia credenciais, porque a credencial já sai na rede antes do redirecionamento. Propõe recomendações de implementação para APIs autenticadas, sem especificar um protocolo.",
+      "porque_importa": "A entrada de certificados TLS e HTTPS trata do tema do HTTPS, mas não do risco de credenciais em redirecionamentos de API. A ligação é parcial e o texto recomenda práticas que a base não descreve.",
+      "entradas": [
+        {
+          "id": "publicacao/certificados-tls",
+          "titulo": "Certificados TLS e HTTPS"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-github-com-corazawaf-coraza-releases-tag-87d2899d",
+      "o_que_muda": "O Coraza v3.9.0 é uma versão de segurança que corrige 18 avisos (1 de gravidade alta e 17 médios) em processadores de corpo, operadores, transformações, variáveis e log de auditoria. Algumas correções mudam o que as regras veem, e o texto recomenda que todos atualizem.",
+      "porque_importa": "Nenhuma entrada candidata trata de WAF, Coraza ou ModSecurity. Como algumas alterações mudam o que as regras afinadas detetam, quem tem regras ajustadas deve ler as mudanças de comportamento antes de atualizar.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-vercel-com-changelog-vercel-ci-tasks-can-3f643199",
+      "o_que_muda": "As tarefas de CI da Vercel podem aceder à AWS, Google Cloud e Azure com tokens OIDC de curta duração, válidos por uma hora. Basta marcar a tarefa com ci:oidc:aws, ci:oidc:gcp ou ci:oidc:azure, e não é preciso guardar chaves de acesso à nuvem como segredos de CI.",
+      "porque_importa": "A entrada da AWS e a da Azure cobrem as nuvens citadas. A de service tokens do Cloudflare Access trata também de programas sem pessoa que entram em serviços, tema semelhante ao das credenciais de CI.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        },
+        {
+          "id": "nuvem/microsoft-azure-e-entra-id",
+          "titulo": "Microsoft Azure e Entra ID"
+        },
+        {
+          "id": "publicacao/service-tokens-do-cloudflare-access",
+          "titulo": "Service tokens do Cloudflare Access (um programa a entrar numa aplicação protegida)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-blog-github-com-changelog-2026-12-21-iss-18bbd9bb",
+      "o_que_muda": "A pré-visualização da linha temporal de issues fica ativa por defeito no github.com em todos os planos, com mais comentários e eventos carregados logo; o botão Load more aparece 45% menos. O histórico completo fica no painel Activity. Também chegam o estado Draft para issues e o campo Merge status nos quadros.",
+      "porque_importa": "Nenhuma entrada candidata trata do GitHub Issues, dos quadros de projeto ou da linha temporal. A notícia não se liga a nenhuma entrada listada.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-18-aws-amazon-com-about-aws-whats-new-2026-869d9df6",
+      "o_que_muda": "O AWS Payment Cryptography fica disponível na região Ásia-Pacífico (Nova Zelândia), com suporte AS2805 para ligações entre nós. O serviço é gerido, escala com a carga e está avaliado para os requisitos PCI PIN e PCI P2PE, sem HSM de pagamento próprio.",
+      "porque_importa": "A entrada da AWS é a ligação direta, pela nova região. As entradas de pagamentos tratam de Stripe e faturação, não de criptografia de pagamentos, por isso não se ligam ao tema.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-aws-amazon-com-about-aws-whats-new-2026-e03e4060",
+      "o_que_muda": "O programa Voyager da OpenAI fica disponível a clientes da AWS em pré-visualização limitada. O GPT-Ada é o primeiro modelo do programa no Amazon Bedrock. O acesso é gerido pela OpenAI, limitado a aplicações específicas e a participação está restrita aos já notificados.",
+      "porque_importa": "A entrada da AWS é a ligação direta, por causa do Amazon Bedrock. O acesso é limitado e não está aberto a quem usa a base, por isso não muda nenhuma prática recomendada.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-blog-github-com-open-source-git-highligh-ad204bf0",
+      "o_que_muda": "O Git 2.98 acelera os pushes para repositórios grandes e melhora o desempenho de repositórios que partilham objetos por alternates. O projeto prepara o Git 3.0, com mudanças que podem afetar ferramentas: SHA-256 por defeito, reftable por defeito e Rust necessário para compilar o Git.",
+      "porque_importa": "A entrada de Rust trata do toolchain, e a exigência de Rust para compilar o Git toca nele de forma indireta. Nenhuma entrada descreve o Git ou os pushes, por isso a ligação é fraca.",
+      "entradas": [
+        {
+          "id": "rust/toolchain-edicoes-e-dependencias",
+          "titulo": "Toolchain, edições e dependências"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-cloud-google-com-blog-products-identity-a095d78e",
+      "o_que_muda": "A newsletter Cloud CISO Perspectives da Google Cloud resume lições de segurança de 2026. Segundo a Mandiant, o comprometimento de identidades esteve por trás de 83% das intrusões em cloud e SaaS. O texto defende que os fundamentos de segurança continuam a ser decisivos.",
+      "porque_importa": "A entrada de Azure PIM trata de acesso privilegiado temporário, que responde ao foco em identidade do texto. A newsletter não fala do PIM nem do Azure, por isso a ligação é indireta.",
+      "entradas": [
+        {
+          "id": "nuvem/azure-pim",
+          "titulo": "Azure PIM (Privileged Identity Management)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-huggingface-co-blog-nvidia-from-prompt-t-f4a1f276",
+      "o_que_muda": "O NVIDIA Isaac Sim passa a suportar as APIs nativas do robô Microduck, para desenvolver e testar aplicações em simulação com a mesma interface do robô físico. Um agente Hermes, com modelos NVIDIA, interpreta pedidos de texto e imagens da câmara no Jetson Orin Nano.",
+      "porque_importa": "A entrada sobre agentes mostra as formas de construir um agente, e a de tool use explica como o modelo chama ferramentas, que é o papel das competências do robô. A ligação é direta com o tema de agentes, não com robótica.",
+      "entradas": [
+        {
+          "id": "ia/agentes-as-quatro-formas-de-construir",
+          "titulo": "Agentes: as quatro formas de construir"
+        },
+        {
+          "id": "ia/tool-use",
+          "titulo": "Tool use (ferramentas e function calling)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-openid-net-call-for-participants-next-mc-f3748836",
+      "o_que_muda": "A OpenID Foundation abre inscrições, gratuitas e até 11 de janeiro de 2027, para um segundo evento de interoperabilidade MCP com a Gartner. Os testes decorrem de início de janeiro a 1 de março de 2027, e os resultados serão apresentados na Gartner IAM Summit de Londres, a 8 de março de 2027. Estreia o SPIFFE para os agentes provarem identidade.",
+      "porque_importa": "A entrada de MCP é a ligação direta, porque o evento testa a autorização do MCP. A entrada de login com Entra ID por OpenID Connect também se liga, pelos padrões OAuth e OIDC usados.",
+      "entradas": [
+        {
+          "id": "ia/mcp-model-context-protocol",
+          "titulo": "MCP (Model Context Protocol)"
+        },
+        {
+          "id": "nuvem/login-com-entra-id-oidc",
+          "titulo": "Login com Microsoft Entra ID (OpenID Connect)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-developers-cloudflare-com-changelog-post-7f3351f7",
+      "o_que_muda": "A Cloudflare criou três papéis de conta para dados de observabilidade e dashboards: Observability Read, Observability Write e Dashboards. Permitem dar a membros e tokens de API acesso a analítica, logs e dashboards sem atribuir papéis mais amplos como Administrator.",
+      "porque_importa": "Nenhuma entrada candidata trata de papéis ou permissões de tokens na Cloudflare. A entrada de acesso à área de administração fala de controlo de acesso em geral, sem estes papéis.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-blog-github-com-ai-and-ml-github-copilot-4e4c9b63",
+      "o_que_muda": "A GitHub mostra como cinco colaboradores usam competências do Copilot no dia a dia. Uma competência é uma pasta com um ficheiro SKILL.md que diz ao Copilot quando e como fazer uma tarefa. O texto inclui um exemplo passo a passo para criar a competência sort-docs.",
+      "porque_importa": "A entrada de agent skills descreve exatamente este formato de pasta com SKILL.md e o seu papel em tarefas reutilizáveis. O artigo mostra um exemplo prático do mesmo conceito.",
+      "entradas": [
+        {
+          "id": "ia/agent-skills",
+          "titulo": "Agent skills"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-netlify-com-blog-how-i-tested-an-ai-assi-a3bd7cb3",
+      "o_que_muda": "João descreve como testou um assistente de IA antes de o publicar: uma loja fictícia (Papelaria Ipê), respostas predefinidas (fixtures) para testar sem modelo e, no fim, um pedido real ao modelo. Usou Netlify Functions e AI Gateway, com as credenciais só no servidor.",
+      "porque_importa": "Mostra um método para validar respostas de assistentes com IA, como uma condição que falta (ex.: frete grátis só em São Paulo), sem copiar conversas reais nem dar credenciais aos revisores. Liga-se à base pelo alojamento Netlify e pelo uso de um agente de código (Codex).",
+      "entradas": [
+        {
+          "id": "publicacao/alojamento-estatico-gratuito",
+          "titulo": "Alojamento estático gratuito"
+        },
+        {
+          "id": "ia/agentes/agentes-de-codigo-sem-interface",
+          "titulo": "Agentes de código sem interface (Claude Code, Codex, Mistral Vibe, Gemini CLI, Antigravity)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-developers-cloudflare-com-changelog-post-9ba0a28e",
+      "o_que_muda": "O CLI da Cloudflare passa a usar endpoints SQL com conta explícita para cf sql query e cf sql datasets. A flag --account-tag de cf sql datasets foi removida, e --scope-account ficou obsoleta. Para outra conta, define-se CLOUDFLARE_ACCOUNT_ID. Os endpoints antigos continuam a funcionar, mas estão obsoletos.",
+      "porque_importa": "A base não tem entrada sobre o CLI nem sobre a SQL API da Cloudflare. A única entrada de Cloudflare candidata (Service tokens do Cloudflare Access) trata de outro produto, por isso não há ligação clara.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-mongodb-com-company-blog-innovation-agen-2f1e199d",
+      "o_que_muda": "Explica o encaminhamento inteligente de pagamentos com cartão e como o MongoDB pode suportar regras e failover em cascata. Agentes de IA analisam telemetria de autorização e propõem regras que um humano aprova; a execução é determinística, e a IA não fica no caminho da autorização.",
+      "porque_importa": "A ligação é só temática: o artigo usa MongoDB, mas não detalha modelação, índices, réplicas nem segurança. Não há nada específico sobre pagamentos na base.",
+      "entradas": [
+        {
+          "id": "base-de-dados/mongodb-modelo-indices-e-agregacao",
+          "titulo": "MongoDB: modelo de documentos, índices e agregação"
+        },
+        {
+          "id": "base-de-dados/mongodb-consistencia-escala-seguranca-e-atlas",
+          "titulo": "MongoDB: consistência, réplicas, sharding, segurança e Atlas"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-blog-github-com-changelog-2026-12-21-gpt-a52c8ae6",
+      "o_que_muda": "O GPT-Ada, da OpenAI, entra em pré-visualização privada no GitHub Copilot para um grupo limitado de clientes, e fica disponível no seletor de modelos de vários ambientes (VS Code, Copilot CLI, cloud agent, entre outros). Empresas Business e Enterprise pedem acesso ao gestor de conta; os administradores gerem o acesso pela política de modelos.",
+      "porque_importa": "Interessa a quem usa agentes de código como o Copilot CLI ou o cloud agent. O acesso é restrito e o texto não diz quando o modelo fica geral.",
+      "entradas": [
+        {
+          "id": "ia/agentes/agentes-de-codigo-sem-interface",
+          "titulo": "Agentes de código sem interface (Claude Code, Codex, Mistral Vibe, Gemini CLI, Antigravity)"
+        },
+        {
+          "id": "ia/claude-code-e-claude-agent-sdk",
+          "titulo": "Claude Code e Claude Agent SDK"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-openai-com-index-next-generation-game-de-9e874286",
+      "o_que_muda": "A OpenAI usou o GPT-Ada para criar dois jogos em duas semanas: CRITTERZ, adaptação do filme de animação com os seus criadores, e Bite Size Town, feito do zero em Unreal Engine. CRITTERZ é uma pré-visualização de investigação.",
+      "porque_importa": "Não há ligação clara com as entradas candidatas. Tratam de AI Act, MCP, frameworks de agentes e animação por scroll, sem relação com desenvolvimento de jogos.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-openai-com-index-gpt-ada-physics-ded9b707",
+      "o_que_muda": "Dois preprints de físicos descrevem como o GPT-Ada os ajudou: um modelo mais simples de universo em aceleração em M-teoria e uma forma de simular partículas fundamentais ao longo do tempo, aproximando-se de simular o Modelo Padrão em tempo real.",
+      "porque_importa": "Não há ligação clara com as entradas candidatas. O texto trata de investigação em física, sem ferramentas, custos ou arquitetura de software que a base cubra.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-openai-com-index-voyager-dd115a3a",
+      "o_que_muda": "A OpenAI apresenta o Voyager, programa que dá a empresas e instituições de investigação acesso antecipado a novas capacidades de IA. O primeiro modelo é o GPT-Ada. Os parceiros trabalham com a OpenAI em capacidades novas, que depois podem chegar a todos os utilizadores.",
+      "porque_importa": "Não há ligação clara com as entradas candidatas, que tratam de custos, protocolos e frameworks, e não deste programa de acesso antecipado.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-blog-cloudflare-com-global-rate-limiting-ca85d0a4",
+      "o_que_muda": "A Cloudflare lança em early access o rate limiting global, parte do Advanced Rate Limiting. Os limites passam a aplicar-se ao tráfego total de mais de 340 data centers, com contadores combinados, em vez de por data center. As regras por IP não usam contadores globais; o acesso pede-se ao gestor de conta.",
+      "porque_importa": "Para quem protege origens com limites em API keys ou sessões, este é o novo caminho para limites globais. A entrada do WAF lista os planos, mas o texto não diz se o early access está incluído em algum deles.",
+      "entradas": [
+        {
+          "id": "publicacao/waf-e-protecao-ddos",
+          "titulo": "WAF e proteção DDoS"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-vercel-com-changelog-botid-checks-now-in-6dde34d4",
+      "o_que_muda": "O Vercel BotID passa a devolver categorias de motivo (ex.: ChallengeFailed, AutomationDetected, VerifiedBot) para investigar tráfego de bots e bloqueios inesperados. Disponível em projetos Priority, lê-se em classificationCategory com botid@1.5.17 ou superior, e aparece nos logs e no painel de firewall.",
+      "porque_importa": "Não há ligação clara com as entradas candidatas; a base não cobre o Vercel BotID nem a deteção de bots. A sugestão de usar isBot para bloquear e a categoria para registo está só no texto da notícia.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-inside-java-2026-12-21-beyond-java-vecto-c8ae0b5a",
+      "o_que_muda": "Uma palestra do JavaOne 2026 traça a evolução da Vector API do Java, onde funcionou e onde ficou aquém. Explora a combinação com a FFM API e o jextract, e o trabalho em curso nos projetos Panama e Babylon, incluindo vetorização automática e intrínsecos na JVM.",
+      "porque_importa": "Não há ligação clara com as entradas candidatas. As entradas de Java tratam de SOLID e de segurança, sem relação com a Vector API ou a FFM API.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-bunny-net-blog-how-fast-are-online-shops-570f9662",
+      "o_que_muda": "A bunny.net mediu 43.452 lojas online em 44 países com dados reais do Chrome e testes de laboratório. Em telemóveis, 59,2% passam em Core Web Vitals (65,3% em desktop). A INP é o principal problema no telemóvel (24,5% falham) e o CLS no desktop (27,5%).",
+      "porque_importa": "Liga-se diretamente à entrada de desempenho web (LCP, INP, CLS). Os dados mostram onde mais lojas falham: interatividade no telemóvel e estabilidade do layout no desktop.",
+      "entradas": [
+        {
+          "id": "design/desempenho-web-core-web-vitals",
+          "titulo": "Desempenho web (Core Web Vitals)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-17-developer-chrome-com-blog-view-transitio-b008bd61",
+      "o_que_muda": "Apresenta o view-transitions-mock, uma biblioteca npm que polifila a API de View Transitions (de documento e de elemento). Permite chamar startViewTransition sem verificações de suporte por browser. Não replica a parte visual: sem suporte nativo, a atualização do DOM continua a correr.",
+      "porque_importa": "Não há entradas candidatas sobre View Transitions nem sobre polyfills. As entradas de design e JavaScript tratam de outros temas, sem ligação clara a esta notícia.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-keycloak-org-2026-12-keycloak-2684-relea-d043d558",
+      "o_que_muda": "A versão 26.8.4 do Keycloak, servidor de identidade open source, reúne correções de segurança (redirect URI, PKCE, UMA, consentimento) e de estabilidade.",
+      "porque_importa": "Quem corre o Keycloak 26.8.x deve planear a atualização para 26.8.4 e ler antes o guia de migração.",
+      "entradas": [
+        {
+          "id": "infraestrutura/identidade-keycloak",
+          "titulo": "Identidade (Keycloak)"
+        },
+        {
+          "id": "seguranca/oidc-codigo-com-pkce-state-e-nonce",
+          "titulo": "Login por OIDC: código com PKCE, state, nonce e validação do id_token"
+        }
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-blog-github-com-changelog-2026-12-21-new-facf881c",
+      "o_que_muda": "O webhook code_scanning_analysis passa a enviar um evento completed quando o GitHub code scanning termina de processar um upload SARIF, com sucesso ou falha, sem necessidade de polling. Em sucesso traz um URL das análises; em falha, erros saneados. Está em pré-visualização pública no GitHub.com.",
+      "porque_importa": "A ligação é genérica: a notícia trata de um webhook do GitHub, não do n8n. O padrão de esperar pelo evento de conclusão, em vez de reagir a alertas individuais, é o mesmo que as entradas de webhooks descrevem.",
+      "entradas": [
+        {
+          "id": "n8n/api-webhooks-e-workflows",
+          "titulo": "API, webhooks e workflows no n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-keycloak-org-7067a7e1",
+      "o_que_muda": "Saiu o Keycloak 26.8.4, versão de manutenção do servidor de identidade de código aberto, anunciada na página oficial do projeto.",
+      "porque_importa": "Quem corre o Keycloak segundo a entrada deve planear a atualização para a versão mais recente da linha 26.8 (interpretação: a página não detalha o conteúdo da versão).",
+      "entradas": [
+        {
+          "id": "infraestrutura/identidade-keycloak",
+          "titulo": "Identidade (Keycloak)"
+        }
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-platform-claude-com-docs-en-release-note-0f15de10",
+      "o_que_muda": "Os relatórios de custo e uso do Claude Enterprise podem trazer null em model, product e context_window, e mostram alguns custos ainda durante o mês.",
+      "porque_importa": "Integrações que leem estes relatórios têm de aceitar null, e os totais de novembro e dezembro guardados antes podem estar desatualizados.",
+      "entradas": [
+        {
+          "id": "ia/operacao/uso-e-custo-da-claude-api",
+          "titulo": "Uso e custo da Claude API"
+        }
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-platform-claude-com-docs-en-release-note-0f15de10",
+      "o_que_muda": "Há um novo stop reason, schema_enforcement_failed, para respostas estruturadas ou com strict tool use que não cumpriram o esquema, nos modelos posteriores ao Claude 5.5.",
+      "porque_importa": "Quem usa saída estruturada deve tratar este caso antes de migrar para os modelos novos, senão fica com respostas inválidas sem tratamento.",
+      "entradas": [
+        {
+          "id": "ia/api-claude/saida-estruturada",
+          "titulo": "Saída estruturada (JSON e strict tool use)"
+        }
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-22-docs-n8n-io-deploy-host-n8n-configure-n8-0d897915",
+      "o_que_muda": "A partir do n8n 3.8.0 o nó Git é desativado por omissão, por um mecanismo diferente da lista NODES_EXCLUDE, e reativa-se com N8N_OVERRIDE_SOFT_EXCLUDE.",
+      "porque_importa": "Quem atualiza uma instância que usa o nó Git deixa de poder editá-lo sem esta variável, e quem endurece a instância deve saber que há dois mecanismos de bloqueio.",
+      "entradas": [
+        {
+          "id": "n8n/seguranca",
+          "titulo": "Segurança de uma instância n8n"
+        },
+        {
+          "id": "n8n/alojar-e-atualizar",
+          "titulo": "Alojar, escalar e atualizar o n8n"
+        }
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-docs-n8n-io-connect-connect-to-n8n-mcp-s-2fcb15bd",
+      "o_que_muda": "A página de ligação ao servidor MCP do n8n explica como resolver o caso em que o ChatGPT continua a chamar ferramentas que já foram desativadas no n8n: atualizar as ferramentas na app ligada, ou pedir a um administrador que o faça.",
+      "porque_importa": "Quem expõe a instância n8n como servidor MCP a clientes ChatGPT sabe o que fazer quando uma ferramenta desativada continua a falhar e que recarregar a página não resolve.",
+      "entradas": [
+        {
+          "id": "n8n/ia-agentes-e-mcp",
+          "titulo": "IA, agentes e MCP no n8n"
+        }
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    },
+    {
+      "id": "2026-12-21-docs-n8n-io-integrations-builtin-core-no-96a8b46d",
+      "o_que_muda": "A página do nó Webhook descreve a autenticação n8n User Auth (OAuth2): registo do cliente num endpoint próprio, segredo com validade de 30 dias e resposta 428 quando falta ligar a credencial do utilizador.",
+      "porque_importa": "Quem protege webhooks com esta autenticação tem de renovar o registo do cliente de 30 em 30 dias e tratar o 428 nos clientes que chamam o webhook.",
+      "entradas": [
+        {
+          "id": "n8n/api-webhooks-e-workflows",
+          "titulo": "API, webhooks e workflows no n8n"
+        }
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "gerado_em": "2026-12-24T09:04:48.596Z"
+    }
+  ]
+}
