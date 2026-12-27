@@ -1,0 +1,305 @@
+{
+  "gerado_em": "2026-12-27T09:02:06.108Z",
+  "itens": [
+    {
+      "id": "2026-12-27-github-com-langfuse-langfuse-releases-ta-a20c8760",
+      "o_que_muda": "O Langfuse 4.106.0 traz sobretudo correções, testes e refatorações. Destaques: a atividade das sessões passa a ser registada no worker com regras de correspondência; há um endpoint de administração para aplicar atualizações às facetas incorporadas de Topics e um botão de um clique para o fazer; e o pricing ganha uma entrada para gpt-6.2-cyber.",
+      "porque_importa": "Interessa a quem usa observabilidade de LLM sobretudo pelas sessões e pelas facetas de Topics. A notícia não descreve mudanças nos conceitos de traces ou avaliação, só detalhes de implementação. A ligação ao MCP é fraca: são apenas testes de acesso a tarefas.",
+      "entradas": [
+        {
+          "id": "ia/operacao/observabilidade-de-llm",
+          "titulo": "Observabilidade de aplicações com LLM"
+        },
+        {
+          "id": "ia/mcp-model-context-protocol",
+          "titulo": "MCP (Model Context Protocol)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-27T09:02:06.108Z"
+    },
+    {
+      "id": "2026-12-26-vercel-com-changelog-auto-routing-now-av-e8d63227",
+      "o_que_muda": "O Auto Routing do AI Gateway da Vercel está em beta pública. Escolhe um modelo entre uma lista avaliada por benchmarks, classificando cada pedido em quatro níveis de dificuldade. Mantém as caches de prompt quentes, deixa as ferramentas no mesmo modelo durante os ciclos e regista cada decisão de encaminhamento.",
+      "porque_importa": "Liga-se ao gateway de LLM, por ser um encaminhamento entre modelos com controlo de custo, e à cache de prompts, que o texto diz preservar para evitar custos de cache miss. A ligação ao tool use é indireta: durante chamadas de ferramentas o resultado fica no mesmo modelo.",
+      "entradas": [
+        {
+          "id": "ia/operacao/gateway-de-llm-litellm",
+          "titulo": "Gateway de LLM (LiteLLM)"
+        },
+        {
+          "id": "ia/api-claude/prompt-caching",
+          "titulo": "Prompt caching"
+        },
+        {
+          "id": "ia/tool-use",
+          "titulo": "Tool use (ferramentas e function calling)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-27T09:02:06.108Z"
+    },
+    {
+      "id": "2026-12-26-blog-github-com-changelog-2026-12-26-sec-631f53bc",
+      "o_que_muda": "O GitHub passa a detetar segredos de Anthropic (tokens OAuth e client secrets), Baseten, LogicMonitor SCIM e Stone Pagamentos. A proteção de push bloqueia por omissão os tokens OAuth da Anthropic. Os alertas de parceiros avisam o emissor em repositórios públicos; os de utilizador avisam o dono do repositório.",
+      "porque_importa": "Não há ligação clara com nenhuma entrada da base. A única proximidade seria com service tokens, que são segredos, mas a notícia não fala de Cloudflare Access nem de autenticação de programas.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-27T09:02:06.108Z"
+    },
+    {
+      "id": "2026-12-26-inside-java-2026-12-26-project-amber-wha-768e8620",
+      "o_que_muda": "Gavin Bierman, no Devoxx Belgium 2026, apresenta cinco funcionalidades experimentais do Project Amber: deconstrução definida pelo utilizador para classes e interfaces, padrões constantes aninhados, uma instrução de pattern matching exaustiva, conversões mais seguras entre tipos primitivos e reconstrução de records.",
+      "porque_importa": "Liga-se ao pattern matching e aos records da base, sobretudo pela reconstrução de records. São propostas experimentais, sem data de entrega no texto. A entrada de pattern matching está na pasta de C#, não de Java; a ligação é ao conceito, não à linguagem.",
+      "entradas": [
+        {
+          "id": "java/imutabilidade-e-records",
+          "titulo": "Imutabilidade e records"
+        },
+        {
+          "id": "csharp/pattern-matching-e-features-modernas",
+          "titulo": "Pattern matching e features modernas"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-27T09:02:06.108Z"
+    },
+    {
+      "id": "2026-12-25-vercel-com-changelog-kimi-k3-2-flash-now-483e4028",
+      "o_que_muda": "O Kimi K3.2 Flash, da Moonshot AI, está disponível no AI Gateway da Vercel como moonshotai/kimi-k3.2-flash. É o primeiro modelo Flash da família, mais pequeno e focado em velocidade e custo, com janela de 1M tokens. Segundo a Vercel, custa mais de 85% menos por token do que o K3.1 Pro.",
+      "porque_importa": "Interessa ao gateway de LLM, que liga modelos de vários fornecedores, e ao Claude Code, porque o texto indica que o modelo pode ser selecionado nesse agente através do setup do Vercel CLI. A notícia não fala de modelos Claude.",
+      "entradas": [
+        {
+          "id": "ia/operacao/gateway-de-llm-litellm",
+          "titulo": "Gateway de LLM (LiteLLM)"
+        },
+        {
+          "id": "ia/claude-code-e-claude-agent-sdk",
+          "titulo": "Claude Code e Claude Agent SDK"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-27T09:02:06.108Z"
+    },
+    {
+      "id": "2026-12-25-nngroup-com-articles-top-videos-2026-1f32a44c",
+      "o_que_muda": "A Nielsen Norman Group publicou os dez vídeos de 2026 mais vistos no lançamento, com vídeos de 3 a 7 minutos sobre temas como design orientado a resultados na era da IA, hierarquia visual, copy longo e neurodivergência. Inclui também um bónus com vídeos de 2025 muito vistos em 2026.",
+      "porque_importa": "Liga-se sobretudo à entrada de hierarquia visual, pelos vídeos sobre princípios visuais e o site Ritual.com. Os restantes temas (IA no design, formulários, neurodivergência, colaboração) não têm entrada clara na base.",
+      "entradas": [
+        {
+          "id": "design/hierarquia-visual-e-tipografia",
+          "titulo": "Hierarquia visual e tipografia"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-27T09:02:06.108Z"
+    },
+    {
+      "id": "2026-12-25-github-com-apache-kafka-releases-tag-3-9-02fb76ad",
+      "o_que_muda": "A página de versões do Apache Kafka regista a etiqueta 3.9.3-rc3, criada a 25 de dezembro. O texto não traz notas de lançamento nem lista de alterações; trata-se de uma candidata a lançamento.",
+      "porque_importa": "Só se liga à base porque a entrada de big data e lakehouse menciona o Kafka. A notícia não traz alterações que mudem o que essa entrada diz, por isso não justifica uma atualização.",
+      "entradas": [
+        {
+          "id": "base-de-dados/big-data-e-lakehouse",
+          "titulo": "Big data e lakehouse (Parquet, Delta, Iceberg, Spark, Kafka)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-27T09:02:06.108Z"
+    },
+    {
+      "id": "2026-12-24-aws-amazon-com-about-aws-whats-new-2026-3dc68fb1",
+      "o_que_muda": "A Amazon RDS passa a suportar as Cumulative Updates e as GDR mais recentes do Microsoft SQL Server: 2017 CU31+GDR, 2019 CU32+GDR, 2022 CU28 e 2025 CU11. A AWS recomenda aplicar as atualizações pela consola, pelo SDK ou pela CLI.",
+      "porque_importa": "A ligação à base é fraca: existe a entrada geral da AWS, mas não há entrada sobre RDS nem sobre SQL Server. Serve para saber que estas atualizações existem e que a AWS recomenda aplicá-las.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-27T09:02:06.108Z"
+    },
+    {
+      "id": "2026-12-24-github-com-vllm-project-vllm-releases-ta-aabe6d1a",
+      "o_que_muda": "O vLLM 0.36.0 traz suporte a novos modelos (Qwen4 MoE, Molmo3, Cohere Transcribe 2.0, entre outros), melhorias de desempenho em NVIDIA e AMD, e endpoints /v1/messages compatíveis com a API da Anthropic, além de wheels para pip e uv. O texto fala de 1.055 commits de 427 contribuidores.",
+      "porque_importa": "Liga-se à entrada de servir modelos próprios, que cita o vLLM com API compatível com a da OpenAI e a da Anthropic. Para quem serve modelos, interessam o endpoint /v1/messages e a lista de modelos suportados. A notícia não diz quais os ganhos de desempenho para cada caso concreto.",
+      "entradas": [
+        {
+          "id": "ia/modelos-proprios/servir-um-modelo-proprio",
+          "titulo": "Servir um modelo próprio"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-27T09:02:06.108Z"
+    },
+    {
+      "id": "2026-12-24-github-com-ollama-ollama-releases-tag-v0-6afbaa17",
+      "o_que_muda": "O Ollama 0.40.26 melhora a chamada de ferramentas com os modelos Muse Glimmer 1.0 e 1.5, mantém a cache de prompt no runner MLX quando o cliente edita uma resposta antes de a reenviar (mais rápido no Claude Code), acelera o streaming pela API Responses e corrige a instalação no macOS.",
+      "porque_importa": "Liga-se à entrada de servir modelos próprios e às de prompt caching, streaming e tool use. Atenção: a referência ao Claude Code diz respeito ao runner MLX do Ollama, não à API da Anthropic.",
+      "entradas": [
+        {
+          "id": "ia/modelos-proprios/servir-um-modelo-proprio",
+          "titulo": "Servir um modelo próprio"
+        },
+        {
+          "id": "ia/api-claude/prompt-caching",
+          "titulo": "Prompt caching"
+        },
+        {
+          "id": "ia/api-claude/streaming",
+          "titulo": "Streaming"
+        },
+        {
+          "id": "ia/tool-use",
+          "titulo": "Tool use (ferramentas e function calling)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-27T09:02:06.108Z"
+    },
+    {
+      "id": "2026-12-24-blog-github-com-changelog-2026-12-24-aut-13ce67a5",
+      "o_que_muda": "O Copilot para JetBrains (lançamento de 24 de dezembro) permite continuar um chat inline no Copilot Chat, agendar automações com cron trigger (em pré-visualização), iniciar sessões em ambientes remotos e responder a pedidos de input de servidores MCP durante uma chamada de ferramenta, por formulário ou no browser.",
+      "porque_importa": "Para quem usa MCP, a novidade é que um servidor pode pedir dados durante uma chamada de ferramenta, e o utilizador pode responder, recusar ou cancelar. Liga-se também ao tool use, porque o utilizador pode recusar um pedido de ferramenta com comentário. O resto da notícia não tem ligação à base.",
+      "entradas": [
+        {
+          "id": "ia/mcp-model-context-protocol",
+          "titulo": "MCP (Model Context Protocol)"
+        },
+        {
+          "id": "ia/tool-use",
+          "titulo": "Tool use (ferramentas e function calling)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-27T09:02:06.108Z"
+    },
+    {
+      "id": "2026-12-24-vercel-com-changelog-glm-5-4-from-z-ai-i-b62c9674",
+      "o_que_muda": "O GLM 5.4 da Z.ai chega ao Vercel Token Pass como zai/glm-5.4: aceita texto e imagem, devolve texto, tem janela de 1M tokens e até 128K de saída na API da Z.ai. Os planos Token Pass ($5) e Token Pass Plus ($20) por equipa e mês incluem tokens de $75 e $150, respetivamente, se usados neste modelo.",
+      "porque_importa": "Liga-se ao gateway de LLM, porque o modelo se seleciona em apps ligadas ao AI Gateway da Vercel, e ao tool use, porque o texto diz que o modelo suporta chamadas de ferramentas. A notícia não traz comparações de preço por token.",
+      "entradas": [
+        {
+          "id": "ia/operacao/gateway-de-llm-litellm",
+          "titulo": "Gateway de LLM (LiteLLM)"
+        },
+        {
+          "id": "ia/tool-use",
+          "titulo": "Tool use (ferramentas e function calling)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-27T09:02:06.108Z"
+    },
+    {
+      "id": "2026-12-24-aws-amazon-com-about-aws-whats-new-2026-07d49af4",
+      "o_que_muda": "As instâncias EC2 M8a, de uso geral, passam a estar disponíveis na região AWS Europa (Londres). Usam processadores AMD EPYC de 5.ª geração, com frequência máxima de 4,5 GHz, até 30% mais desempenho e até 19% melhor preço-desempenho do que as M7a. Compram-se por Savings Plans, On-Demand ou Spot.",
+      "porque_importa": "Para quem usa AWS na Europa, a região de Londres passa a ter estas instâncias. Liga-se à entrada de AWS e à de capacidade barata (spot e reservas) pelas opções de compra. A notícia não fala de reservas específicas nem de preços em euros.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        },
+        {
+          "id": "custo/capacidade-barata-spot-e-reservas",
+          "titulo": "Capacidade barata (spot e reservas)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-27T09:02:06.108Z"
+    },
+    {
+      "id": "2026-12-24-vercel-com-blog-building-vgpu-a-webgpu-l-91d20727",
+      "o_que_muda": "A Vercel publicou o vgpu, uma biblioteca TypeScript de código aberto para WebGPU, com a mesma API no browser e no Node.js. Permite que agentes renderizem shaders por script, inspecionem as imagens e testem valores de pixels, também sem GPU, com renderizador CPU em Linux. É mantida como projeto da Vercel Labs.",
+      "porque_importa": "A base não tem nenhuma entrada sobre WebGPU, shaders ou renderização. A única proximidade é a ideia de agentes que verificam o próprio resultado, mas nenhuma entrada a cobre diretamente, por isso não se liga.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-27T09:02:06.108Z"
+    },
+    {
+      "id": "2026-12-24-vercel-com-blog-nitro-v3-on-vercel-bf8e288a",
+      "o_que_muda": "O Nitro v3 ficou estável. É um framework de servidor de código aberto para APIs, apps web e agentes, reescrito sobre as Web APIs padrão, com núcleo mais pequeno e builds mais rápidos do que a v2. A Vercel diz correr nele o Workflow Server, com cerca de 500 milhões de pedidos por dia.",
+      "porque_importa": "A base não tem entrada sobre frameworks de servidor nem sobre o Nitro. A ligação mais próxima seria a publicação e o alojamento, mas o texto só fala de deploy na Vercel e não traz nada sobre alojamento gratuito ou de teste.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-27T09:02:06.108Z"
+    },
+    {
+      "id": "2026-12-24-blog-rust-lang-org-2026-12-24-rust-1-101-16141be7",
+      "o_que_muda": "A versão estável do Rust passa a 1.101.0. O Cargo ganha perfis por omissão configuráveis, trim-paths estável (retira caminhos absolutos dos binários) e obtenção de dependências git pelo CLI git.",
+      "porque_importa": "A entrada indica a 1.100.0 como última estável. Quem fixa o toolchain ou declara o rust-version pode atualizar, e usar trim-paths nos builds de release para builds reprodutíveis.",
+      "entradas": [
+        {
+          "id": "rust/toolchain-edicoes-e-dependencias",
+          "titulo": "Toolchain, edições e dependências"
+        }
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "gerado_em": "2026-12-27T09:02:06.108Z"
+    },
+    {
+      "id": "2026-12-24-github-com-apache-spark-releases-tag-v4-e6180a1c",
+      "o_que_muda": "Foi criada a etiqueta v4.0.6-rc2 do Apache Spark, a 24 de dezembro, com a mensagem «Preparing Spark release v4.0.6-rc2». A página não traz notas de lançamento; trata-se de uma candidata a lançamento.",
+      "porque_importa": "Liga-se à entrada de big data e lakehouse, que menciona o Spark. A notícia só confirma a preparação de uma candidata e não traz alterações que mudem o que a entrada diz.",
+      "entradas": [
+        {
+          "id": "base-de-dados/big-data-e-lakehouse",
+          "titulo": "Big data e lakehouse (Parquet, Delta, Iceberg, Spark, Kafka)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-27T09:02:06.108Z"
+    },
+    {
+      "id": "2026-12-24-vercel-com-changelog-monitor-delivery-he-1b5440b0",
+      "o_que_muda": "Os Drains da Vercel passam a mostrar um estado (saudável, degradado ou em falha) com base nas entregas das últimas 24 horas. Cada drain tem página própria, com configuração, alterações recentes e gráficos de volume, falhas e duração até 7 dias. Também se consulta pela CLI, com vercel drains list e vercel metrics.",
+      "porque_importa": "A base não tem entrada sobre drains nem sobre monitorização de entregas de dados. A ligação mais próxima seria a observabilidade, mas a notícia não fala de LLM, por isso não se liga a nenhuma entrada.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-27T09:02:06.108Z"
+    },
+    {
+      "id": "2026-12-24-github-com-langfuse-langfuse-releases-ta-5339429d",
+      "o_que_muda": "O Langfuse 4.105.0 traz sobretudo melhorias de interface (filtros de ambiente no URL, gráficos, uma vista Sankey de Topics) e funções de observabilidade: agrupa pedidos do Claude Code e do Codex por turno no AI gateway, conta pedidos MCP separadamente das chamadas de modelo e serve avaliações em lote como tarefas MCP.",
+      "porque_importa": "Para quem usa observabilidade de LLM, interessa a agregação por turno do Claude Code e do Codex e a contagem separada dos pedidos MCP e de modelo. A notícia não fala de versões de prompts. A ligação ao gateway e ao MCP é aqui pelo conceito, não pelo mesmo produto.",
+      "entradas": [
+        {
+          "id": "ia/operacao/observabilidade-de-llm",
+          "titulo": "Observabilidade de aplicações com LLM"
+        },
+        {
+          "id": "ia/operacao/gateway-de-llm-litellm",
+          "titulo": "Gateway de LLM (LiteLLM)"
+        },
+        {
+          "id": "ia/mcp-model-context-protocol",
+          "titulo": "MCP (Model Context Protocol)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-27T09:02:06.108Z"
+    },
+    {
+      "id": "2026-12-24-github-com-vllm-project-vllm-releases-ta-0c10d089",
+      "o_que_muda": "Sai a candidata a lançamento vLLM v0.36.0rc2, com uma correção para o MiniMax-M3 («Chunk eager vision tower forward to bound peak a…»). O título vem truncado no texto, por isso não se sabe o alcance completo da correção.",
+      "porque_importa": "Liga-se à entrada de servir modelos próprios com vLLM. Por ser uma candidata (rc), a versão estável deve ser a referência para produção; o texto não traz notas detalhadas.",
+      "entradas": [
+        {
+          "id": "ia/modelos-proprios/servir-um-modelo-proprio",
+          "titulo": "Servir um modelo próprio"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-27T09:02:06.108Z"
+    },
+    {
+      "id": "2026-12-24-github-com-apache-kafka-releases-tag-3-9-01fb751a",
+      "o_que_muda": "A página de versões do Apache Kafka mostra a etiqueta (tag) 3.9.3-rc2, com o commit 70c3945, marcada por FrankYang0529 a 24 de dezembro. «rc» indica uma versão candidata a lançamento, para teste antes da versão final. O texto não descreve alterações nem novas funcionalidades.",
+      "porque_importa": "Não encontro ligação clara a nenhuma das entradas candidatas. Estas tratam de assets locais, alojamento estático, otimização de imagens, erros em Rust e erros em JavaScript, e a notícia é apenas o anúncio de uma etiqueta de versão do Kafka, sem conteúdo técnico.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-27T09:02:06.108Z"
+    }
+  ]
+}
