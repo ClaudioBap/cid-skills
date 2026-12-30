@@ -1,0 +1,609 @@
+{
+  "gerado_em": "2026-12-30T09:02:33.864Z",
+  "itens": [
+    {
+      "id": "2026-12-30-github-com-n8n-io-n8n-releases-tag-n8n-4-185cf4ba",
+      "o_que_muda": "Nova versão de correções do n8n, a 2.50.22 (30 dez): acelera as listas de workflows filtradas por tipo de nó de gatilho, mantém as expressões ao escrever com IME e atualiza o tedious para 20.6.0 no nó Microsoft SQL.",
+      "porque_importa": "Para quem corre o n8n na linha 2.x, são correções pontuais. A base indica que o n8n se atualiza pelo menos uma vez por mês, e a entrada de licença e versões explica os canais.",
+      "entradas": [
+        {
+          "id": "n8n/licenca-e-versoes",
+          "titulo": "Licença, versões e canais do n8n"
+        },
+        {
+          "id": "n8n/alojar-e-atualizar",
+          "titulo": "Alojar, escalar e atualizar o n8n"
+        },
+        {
+          "id": "n8n/api-webhooks-e-workflows",
+          "titulo": "API, webhooks e workflows no n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-30-github-com-n8n-io-n8n-releases-tag-n8n-4-6c49c68e",
+      "o_que_muda": "n8n 3.7.7 (30 dez), marcada como Latest na página. Traz só uma correção: manter as expressões ao escrever com IME, no editor.",
+      "porque_importa": "Interessa a quem segue a linha 3.x. A entrada de licença e versões explica os canais, e a de alojamento e atualizações trata de atualizar em produção.",
+      "entradas": [
+        {
+          "id": "n8n/licenca-e-versoes",
+          "titulo": "Licença, versões e canais do n8n"
+        },
+        {
+          "id": "n8n/alojar-e-atualizar",
+          "titulo": "Alojar, escalar e atualizar o n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-30-github-com-n8n-io-n8n-releases-tag-n8n-4-e5bf040f",
+      "o_que_muda": "n8n 3.8.3, um pré-lançamento (30 dez). Corrige o Assistant (ai-builder), cujas aprovações no navegador só apareciam após recarregar a página, e mantém as expressões ao escrever com IME.",
+      "porque_importa": "Interessa a quem testa pré-lançamentos do n8n. O texto não diz que o Assistant seja o nó AI Agent descrito na base; a ligação às entradas é só de contexto de versões.",
+      "entradas": [
+        {
+          "id": "n8n/licenca-e-versoes",
+          "titulo": "Licença, versões e canais do n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-30-github-com-ollama-ollama-releases-tag-v0-967ab279",
+      "o_que_muda": "Ollama v0.41.0-rc1 (30 dez), uma candidata a lançamento. A única alteração descrita é a documentação sobre o desenvolvimento da aplicação desktop e as instruções de ligação da app.",
+      "porque_importa": "Nenhuma entrada da base trata do Ollama nem da aplicação desktop. Não há ligação clara, por isso não se associam entradas.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-29-kubernetes-io-blog-2026-12-29-kubernetes-22e2b950",
+      "o_que_muda": "Kubernetes v1.38: os contribuidores reduziram 30% dos bytes alocados por pedido, 40% nas atualizações e patches e 73% nos watches. O teto de escrita de Pods subiu de 1.800 para 4.800 QPS (2,7×), e a CPU do kube-apiserver a 1.000 QPS desceu 54%.",
+      "porque_importa": "Explica por que os clusters grandes abrandam no API server e não só no etcd. A entrada de conceitos do Kubernetes descreve Pod e Deployment; a notícia é de contexto de desempenho e não altera esses conceitos.",
+      "entradas": [
+        {
+          "id": "docker/kubernetes-conceitos",
+          "titulo": "Kubernetes: conceitos"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-29-github-com-ollama-ollama-releases-tag-v0-957ab0e6",
+      "o_que_muda": "Ollama v0.41.0-rc0 (29 dez), candidata a lançamento. A linha de título diz que o executável macOS duplicado foi substituído por um pequeno lançador Squirrel; o resumo está truncado e a página não dá mais detalhes.",
+      "porque_importa": "Nenhuma entrada da base trata do Ollama nem da aplicação macOS. Não há ligação clara a entradas.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-29-openssf-org-newsletter-2026-12-29-openss-0e61449c",
+      "o_que_muda": "Newsletter da OpenSSF de dezembro: o SLSA vai descontinuar o slsa-github-generator e o slsa-verifier, com guia de migração. O K-OSSC foi lançado com um guia em coreano sobre o Cyber Resilience Act. As candidaturas ao mentoring de 2027 fecharam.",
+      "porque_importa": "Interessa à base sobretudo pelo Cyber Resilience Act. A newsletter liga a CRA ao reporte e à contribuição upstream, e a entrada da CRA trata das obrigações de quem coloca software no mercado da UE.",
+      "entradas": [
+        {
+          "id": "seguranca/cyber-resilience-act",
+          "titulo": "Cyber Resilience Act, obrigações de quem coloca software ou equipamentos no mercado da UE"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-29-aws-amazon-com-about-aws-whats-new-2026-104bdc0e",
+      "o_que_muda": "A Amazon EC2 permite gravar o caminho da organização nas AMIs e usar esse caminho em Allowed AMIs, para autorizar AMIs de uma organização ou de unidades organizacionais (OUs). Está disponível em todas as regiões da AWS, sem custo adicional.",
+      "porque_importa": "Para quem gere AMIs na AWS, simplifica a governação, com uma só configuração em vez de listas de contas. A ligação à base é genérica, pela entrada de visão geral da AWS.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-29-aws-amazon-com-about-aws-whats-new-2026-929abab1",
+      "o_que_muda": "O Blue/Green Deployments do Amazon RDS passa a permitir cifrar o ambiente verde com outra chave KMS. Assim, dá para cifrar uma base sem cifra ou trocar de chave com pouco tempo parado, em vez de snapshot e restauro. Disponível em todas as regiões, para Aurora, RDS MySQL, PostgreSQL e MariaDB.",
+      "porque_importa": "Liga-se à entrada de estratégias de deploy, porque o blue-green é aqui aplicado a uma base de dados. A entrada da AWS dá o contexto do serviço.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        },
+        {
+          "id": "cicd/estrategias-de-deploy",
+          "titulo": "Estratégias de deploy"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-29-aws-amazon-com-about-aws-whats-new-2026-f902072a",
+      "o_que_muda": "O Amazon Connect permite desligar o After Contact Work (ACW) por agente, para passar logo ao contacto seguinte, ou deixar o agente pedir ACW com tempo limite. As definições são por canal e disponíveis nas regiões comerciais da AWS e no GovCloud (US-West).",
+      "porque_importa": "Só interessa à base de forma genérica, pela entrada da AWS. Não há entrada sobre contact centers ou sobre o Amazon Connect.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-29-cisa-gov-news-events-alerts-2026-12-29-c-19dfd103",
+      "o_que_muda": "A CISA acrescentou quatro vulnerabilidades ao catálogo KEV, por haver prova de exploração ativa: CVE-2020-15175 (GLPI), CVE-2026-52728 (pluginsGLPI), CVE-2026-149358 (CAREL boss) e CVE-2026-161211 (Nu.Validator). A BOD 26-04 obriga só as agências federais civis dos EUA.",
+      "porque_importa": "Não há entrada sobre o catálogo KEV nem sobre a priorização de correções. A entrada da CRA trata de obrigações de fabricantes, sem ligação direta a estas vulnerabilidades, por isso não se associam entradas.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-29-blog-google-innovation-and-ai-technology-c9a09260",
+      "o_que_muda": "Resumo da Google de dezembro de 2026: o Gemini Helium chega à API Gemini, ao AI Studio e ao Gemini app, com mais de 40% menos tokens de saída do que o Gemini Hydrogen. O Gemini Titanium, de cibersegurança, vai para parceiros aprovados.",
+      "porque_importa": "Interessa a quem usa a API Gemini: a entrada da API Gemini cobre modelos, batch, cache e dados, e o Helium chega a esse serviço. Os outros anúncios não têm entrada direta na base.",
+      "entradas": [
+        {
+          "id": "ia/fornecedores/gemini-api",
+          "titulo": "Gemini API: modelos, batch, cache, grounding e dados"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-29-blog-google-innovation-and-ai-technology-d0990421",
+      "o_que_muda": "Resumo mensal da Google dos anúncios de 2026, com 60 novidades. Entre elas, o Gemini no Gmail e no Chrome (janeiro), o Gemini 3.1 Pro e o Nano Banana 2 (fevereiro), e os modelos Titanium e Helium no fim do ano.",
+      "porque_importa": "É um índice de contexto. Só a API Gemini tem ligação direta, pelos modelos novos; os restantes anúncios não têm entrada na base.",
+      "entradas": [
+        {
+          "id": "ia/fornecedores/gemini-api",
+          "titulo": "Gemini API: modelos, batch, cache, grounding e dados"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-29-postgresql-org-about-news-pgbadger-v140-4ba7115a",
+      "o_que_muda": "pgBadger 14.0: suporte a pgAudit, histórico de queries nos relatórios incrementais, navegação entre relatórios e modo incremental até 2 a 8 vezes mais rápido. Ao atualizar no modo incremental, os relatórios semanais mudam e convém usar --rebuild.",
+      "porque_importa": "Liga-se a desempenho de queries: o pgBadger, a partir dos logs do PostgreSQL, ajuda a identificar as queries a otimizar, tema da entrada que trata de analisar queries lentas pelo plano.",
+      "entradas": [
+        {
+          "id": "base-de-dados/desempenho-de-queries",
+          "titulo": "Desempenho de queries"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-29-postgresql-org-about-news-pgcluu-v51-has-aa1d98ca",
+      "o_que_muda": "pgCluu 5.1: nova página Actions com comandos de ajuste do kernel e do PostgreSQL, painel de replication slots, tamanho dos índices não usados no relatório e estatísticas de decoding lógico (PostgreSQL 14+). A opção --disable-actions desliga a página.",
+      "porque_importa": "Liga-se a desempenho de bases de dados, pela entrada que trata de analisar queries pelo plano. O pgCluu audita o desempenho do cluster inteiro, um nível diferente de cada query.",
+      "entradas": [
+        {
+          "id": "base-de-dados/desempenho-de-queries",
+          "titulo": "Desempenho de queries"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-29-inside-java-podcast-79-d22d4a81",
+      "o_que_muda": "Episódio 79 do Inside Java sobre string templates. A funcionalidade esteve em preview no Java 21 e 22 e saiu no 23; o OpenJDK quer resolver as limitações encontradas com uma proposta futura.",
+      "porque_importa": "Não há ligação clara às entradas de Java: a base fala de exceções, gestão de recursos, null safety e estrutura de packages, sem tratar de string templates.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-29-postgresql-org-about-news-libredb-studio-384481de",
+      "o_que_muda": "LibreDB Studio 2.5.0, um IDE SQL com licença MIT que corre no navegador (Docker, Helm ou npm). Para PostgreSQL, traz vistas, funções e triggers na árvore de objetos e um servidor MCP opcional e só de leitura. Testado com PostgreSQL 11 a 19.",
+      "porque_importa": "Para quem liga um cliente de IA a bases PostgreSQL, o servidor MCP opcional e só de leitura liga-se ao MCP. A entrada de MCP descreve o protocolo, não este produto.",
+      "entradas": [
+        {
+          "id": "ia/mcp-model-context-protocol",
+          "titulo": "MCP (Model Context Protocol)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-29-postgresql-org-about-news-pg-dbms-job-v2-0e90a87a",
+      "o_que_muda": "pg_dbms_job v2.2 é uma versão de segurança: quem usa a 2.x deve atualizar e reiniciar o PostgreSQL. Os jobs passam a correr com a identidade do dono, e SET ROLE, RESET ROLE e SET SESSION AUTHORIZATION deixam de ser permitidos nos jobs.",
+      "porque_importa": "Interessa a quem usa PostgreSQL com agendamento de jobs. Nenhuma entrada da base trata de jobs ou de agendamento em bases de dados, por isso não há entradas associadas.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-29-blog-github-com-security-niels-provos-on-c5507759",
+      "o_que_muda": "Entrevista do GitHub Blog com Niels Provos, cocriador do bcrypt. Fala de uma falha de 1998 no OpenBSD encontrada pelo modelo Mythos da Anthropic, do Google Safe Browsing e da segurança de agentes de IA, sem detalhe técnico novo.",
+      "porque_importa": "Não há ligação clara às entradas da base: a segurança de agentes aparece só como tema. Por isso não se associam entradas.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-29-github-com-langfuse-langfuse-releases-ta-a89a3647",
+      "o_que_muda": "Langfuse v4.107.0 (29 dez): a gestão de chaves de API passa por um só serviço (criar, renomear, listar e apagar), é possível copiar um trace em JSON, os filtros dos dashboards partilham-se por URL e as variáveis de avaliação mapeiam-se a sessões.",
+      "porque_importa": "Não há entrada na base sobre o Langfuse, e as entradas de fornecedores de IA não tratam de observabilidade. Não há ligação clara, por isso não se associam entradas.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-29-github-com-locustio-locust-releases-tag-fa5891c8",
+      "o_que_muda": "Locust 2.49.0: muitas correções, em áreas como o fasthttp, a interface web, os runners distribuídos e o MarkovTaskSet, e uma otimização do StatsEntry.log. Os mantenedores passam a recusar PRs escritos por IA de novos contribuidores.",
+      "porque_importa": "Não há entrada da base sobre Locust nem sobre testes de carga. A entrada Testes fala de testes unitários com node:test, Vitest ou Jest, por isso não se liga diretamente.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-29-github-com-n8n-io-n8n-releases-tag-n8n-4-0a0c7153",
+      "o_que_muda": "n8n 1.123.113 (29 dez): correção de dependências da linha 1.x, com atualização de axios, undici, vue-i18n, vite e outras. O texto não lista outras alterações.",
+      "porque_importa": "Quem corre a linha 1.x do n8n recebe estas atualizações de dependências. A entrada de licença e versões explica os canais, e a de alojamento indica atualizar pelo menos uma vez por mês.",
+      "entradas": [
+        {
+          "id": "n8n/licenca-e-versoes",
+          "titulo": "Licença, versões e canais do n8n"
+        },
+        {
+          "id": "n8n/alojar-e-atualizar",
+          "titulo": "Alojar, escalar e atualizar o n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-29-developers-google-com-search-blog-2026-1-df2a4ed6",
+      "o_que_muda": "Balanço de 2026 da Google Search Central: entre as novidades estão relatórios de desempenho de funcionalidades de IA, relatórios multimodais, propriedades de plataforma, perfis de Search e atualizações da API do Search Console. Na documentação há páginas novas sobre rastreio e o limite de 2 MB do Googlebot.",
+      "porque_importa": "A entrada de SEO técnico trata de títulos, canonical, sitemap e velocidade, temas próximos da documentação de rastreio citada. O texto é um resumo do ano e não define regras novas em detalhe.",
+      "entradas": [
+        {
+          "id": "seo/seo-tecnico",
+          "titulo": "SEO técnico"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-29-github-com-n8n-io-n8n-releases-tag-n8n-4-175cf327",
+      "o_que_muda": "n8n 2.50.21 (29 dez): a limpeza automática de versões de workflows passa a poder remover também as versões guardadas por MCP. É a única funcionalidade indicada nesta versão.",
+      "porque_importa": "Liga-se à entrada sobre MCP no n8n e à de workflows, já que o texto fala de versões de workflows guardadas por MCP.",
+      "entradas": [
+        {
+          "id": "n8n/ia-agentes-e-mcp",
+          "titulo": "IA, agentes e MCP no n8n"
+        },
+        {
+          "id": "n8n/api-webhooks-e-workflows",
+          "titulo": "API, webhooks e workflows no n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-29-github-com-huggingface-trl-releases-tag-d997aec9",
+      "o_que_muda": "Hugging Face TRL, etiqueta untagged-278541583e81390961b5: o texto indica apenas «Bump dev version (#9283)», ou seja, uma atualização da versão de desenvolvimento, sem outros detalhes.",
+      "porque_importa": "Não há ligação clara a nenhuma entrada da base. O texto não descreve alterações que afetem o uso prático.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-29-github-com-huggingface-trl-releases-tag-34aebbe3",
+      "o_que_muda": "TRL 1.21.0: atenção em árvore com cerca de metade do tempo e da memória em rollouts de agentes; pesos enviados ao vLLM com os nomes do checkpoint; teachers com FSDP na destilação; e, com --enable-lora, sincroniza-se só o adaptador LoRA.",
+      "porque_importa": "A entrada sobre LoRA e QLoRA explica o treino de matrizes pequenas por cima de um modelo congelado. Esta versão mexe na sincronização desse adaptador com o vLLM e na memória do treino.",
+      "entradas": [
+        {
+          "id": "ia/modelos-proprios/adaptar-um-modelo-lora-e-qlora",
+          "titulo": "Adaptar um modelo (LoRA e QLoRA)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-28-github-com-openssh-openssh-portable-rele-3fec2872",
+      "o_que_muda": "OpenSSH portable, etiqueta openssh-10.7p2 (28 dez). O texto é só a etiqueta, sem notas de alteração, por isso não se sabe o que mudou.",
+      "porque_importa": "A entrada de SSH endurecido trata da configuração do OpenSSH. A notícia não dá detalhes de segurança que permitam tirar conclusões sobre esta versão.",
+      "entradas": [
+        {
+          "id": "acesso-remoto/ssh-endurecido",
+          "titulo": "SSH endurecido"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-28-cisa-gov-news-events-alerts-2026-12-28-c-9cb70b46",
+      "o_que_muda": "A CISA acrescentou três vulnerabilidades ao catálogo KEV, por haver sinais de exploração ativa: CVE-2026-139968 (Six Apart Movable Type), CVE-2026-152654 (SonicWall SMA1000) e CVE-2026-155261 (Rocket Terminal Emulator). A BOD 26-04 manda as agências civis federais dos EUA priorizar estas correções.",
+      "porque_importa": "Não há entrada da base sobre gestão de vulnerabilidades nem sobre estes produtos. As entradas de testes de segurança tratam de testes próprios, não de acompanhar o catálogo KEV.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-28-aws-amazon-com-about-aws-whats-new-2026-07a9dd71",
+      "o_que_muda": "O AWS IoT Core aceita agora certificados de servidor ECDSA P-384 em domínios personalizados, com 192 bits de força de segurança, contra 128 bits do P-256. Está disponível em todas as regiões do IoT Core, sem custo extra. Antes de trocar, confirmar que as bibliotecas TLS dos dispositivos suportam P-384.",
+      "porque_importa": "A entrada da AWS é uma visão geral do fornecedor. Esta novidade mexe no TLS dos dispositivos, e o texto pede validar as bibliotecas antes da troca.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-10-05-azure-microsoft-com-updates-id-573861-598c2e90",
+      "o_que_muda": "O WAF do Azure Application Gateway passa a inspecionar e aplicar políticas ao tráfego IPv6 em implementações dual-stack do Application Gateway v2. A funcionalidade está agora em disponibilidade geral.",
+      "porque_importa": "A entrada Microsoft Azure e Entra ID é uma visão geral. Esta novidade é específica do WAF e não se liga diretamente ao conteúdo dela.",
+      "entradas": [
+        {
+          "id": "nuvem/microsoft-azure-e-entra-id",
+          "titulo": "Microsoft Azure e Entra ID"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-28-azure-microsoft-com-updates-id-583246-7dfee62c",
+      "o_que_muda": "Em pré-visualização pública, um upgrade com um clique, a partir do SSMS, para o Azure SQL Database Hyperscale: avalia-se a prontidão das bases de dados e migra-se para o Azure. Por estar em preview, destina-se a uso não produtivo e a testes.",
+      "porque_importa": "Ligação fraca: a entrada do Azure é uma visão geral e não trata de bases de dados nem de Hyperscale.",
+      "entradas": [
+        {
+          "id": "nuvem/microsoft-azure-e-entra-id",
+          "titulo": "Microsoft Azure e Entra ID"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-28-aws-amazon-com-about-aws-whats-new-2026-0ef97215",
+      "o_que_muda": "AWS Quick: Flows, research e agentes de chat atualizados chegam à região AWS GovCloud (US-West). Com Flows, descreve-se um processo no chat e o Quick cria uma automação para correr sob demanda ou agendada. Os dados e a inferência ficam dentro da região.",
+      "porque_importa": "Ligação fraca: a entrada da AWS é geral, e esta novidade é um produto e uma região específicos.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-28-grafana-com-blog-grafana-labs-top-10-mom-b05d5df0",
+      "o_que_muda": "A Grafana Labs resume 2026 em dez momentos: Investigations para diagnosticar problemas entre serviços, Watchers com verificações agendadas, Agent Observability para observar agentes e Grafana Pages, que gera visualizações interativas a partir de uma descrição.",
+      "porque_importa": "A entrada de observabilidade cobre Grafana, Prometheus, Loki e Tempo. O texto é um balanço do ano, mas menciona funcionalidades do Grafana Cloud que se ligam diretamente a ela.",
+      "entradas": [
+        {
+          "id": "infraestrutura/observabilidade-grafana-prometheus-loki-tempo",
+          "titulo": "Observabilidade (Grafana, Prometheus, Loki, Tempo)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-28-cloud-google-com-blog-products-chrome-en-711270c9",
+      "o_que_muda": "A Google celebra clientes e parceiros do Google Intelligent Endpoints, como Decathlon, FBI, Meta e Walmart, com temas de Chrome Enterprise, ChromeOS e Android Enterprise. É um texto de reconhecimento, sem novas funcionalidades.",
+      "porque_importa": "Não há ligação clara a nenhuma entrada da base. Trata de dispositivos e navegadores empresariais, e as entradas candidatas são de nuvem, n8n e Claude API.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-28-blog-n8n-io-muse-alternatives-c0763f11",
+      "o_que_muda": "Artigo do blog da n8n que compara 11 alternativas ao Meta Muse, por hospedagem, custódia de dados, modelos e preço. Agrupa serviços cloud, agentes open source self-hosted e agentes de investigação, e inclui o Nod, da n8n.",
+      "porque_importa": "Liga-se pouco: fala de agentes pessoais, não de workflows n8n. A ponte é a questão do alojamento próprio, que a entrada sobre alojar e atualizar o n8n também trata.",
+      "entradas": [
+        {
+          "id": "n8n/alojar-e-atualizar",
+          "titulo": "Alojar, escalar e atualizar o n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-28-blog-google-products-and-platforms-produ-6c699127",
+      "o_que_muda": "A Google mostra seis formas de usar o Search e o AI Mode para metas de 2027: ligar o Google Wallet para controlar gastos, criar rotinas de treino no Canvas, planear refeições com listas de compras, marcar aulas no Calendar e praticar línguas no Translate.",
+      "porque_importa": "Não há ligação clara a nenhuma entrada da base. É conteúdo de utilização do Google Search, sem relação com as entradas sobre Claude, n8n ou infraestrutura.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-28-blog-github-com-engineering-architecture-7ea3dec5",
+      "o_que_muda": "O GitHub reconstruiu o DNS interno com PowerDNS, numa arquitetura chamada Excelsior que substitui o Unbound e o NSD. Cada host responde a partir de registos locais, e o novo sistema foi validado com consultas reais antes de receber tráfego de produção.",
+      "porque_importa": "Não há entrada da base sobre DNS. A entrada de alojamento estático e a de assets não tratam de resolução de nomes, por isso a ligação é fraca.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-28-github-com-openssh-openssh-portable-rele-3eec26df",
+      "o_que_muda": "OpenSSH portable, etiqueta openssh-10.7p1 (28 dez). Tal como a 10.7p2, o texto é só a etiqueta, sem notas de alteração.",
+      "porque_importa": "Liga-se à entrada de SSH endurecido, que trata do OpenSSH. A notícia não diz o que mudou, por isso não se tira conclusão sobre a configuração.",
+      "entradas": [
+        {
+          "id": "acesso-remoto/ssh-endurecido",
+          "titulo": "SSH endurecido"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-28-github-com-novuhq-novu-releases-tag-40no-2d1603b0",
+      "o_que_muda": "Novu @novu/js v3.23.0: a pré-visualização de configuração passa a mostrar a Inbox real com o tema da aplicação. Em js e react, os props hash ficam depreciados em favor de tokens de subscritor. Corrige ligações Slack ao reconectar, a app home e a desligação.",
+      "porque_importa": "A entrada de feature flags e notificações inclui o Novu. Quem usa os props hash deve rever o código, porque ficam depreciados.",
+      "entradas": [
+        {
+          "id": "plataformas/feature-flags-e-notificacoes",
+          "titulo": "Feature flags e notificações (Unleash, Flagsmith, Novu)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-28-github-com-novuhq-novu-releases-tag-40no-2a7bafa1",
+      "o_que_muda": "@novu/nextjs v3.23.0 é apenas um aumento de versão, para alinhar com os outros projetos do Novu. Segundo a nota de lançamento, não há alterações de código.",
+      "porque_importa": "Liga-se à entrada de feature flags e notificações, que inclui o Novu. Não há nada a rever no código, segundo a própria nota.",
+      "entradas": [
+        {
+          "id": "plataformas/feature-flags-e-notificacoes",
+          "titulo": "Feature flags e notificações (Unleash, Flagsmith, Novu)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-28-github-com-novuhq-novu-releases-tag-40no-1e78c068",
+      "o_que_muda": "Sai a versão 3.23.0 do pacote @novu/react. Acrescenta palavras-chave npm e uma descrição para o Novu Notify; marca como obsoletas as props de hash, em favor de tokens de subscritor; e corrige a reconexão das ligações ao Slack, a mensagem de boas-vindas da app home e a desconexão.",
+      "porque_importa": "Interessa a quem usa notificações por vários canais com o Novu, porque a entrada sobre feature flags e notificações cita o Novu. Quem usa as props de hash no React fica a saber que estão descontinuadas em favor dos tokens de subscritor. As outras entradas não tratam deste pacote.",
+      "entradas": [
+        {
+          "id": "plataformas/feature-flags-e-notificacoes",
+          "titulo": "Feature flags e notificações (Unleash, Flagsmith, Novu)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-28-github-com-novuhq-novu-releases-tag-40no-feae956a",
+      "o_que_muda": "Sai a versão 3.23.0 do @novu/react-native, apenas para alinhar a numeração com os outros projetos. Não há alterações de código.",
+      "porque_importa": "Sem efeito prático para quem usa a base de conhecimento, porque é só uma subida de versão. Liga-se apenas à entrada sobre feature flags e notificações, que cita o Novu.",
+      "entradas": [
+        {
+          "id": "plataformas/feature-flags-e-notificacoes",
+          "titulo": "Feature flags e notificações (Unleash, Flagsmith, Novu)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-28-github-com-novuhq-novu-releases-tag-novu-2c2c5ac7",
+      "o_que_muda": "Sai a novu@v2.22.0, a CLI do Novu. O novu init passa a ter o modo de onboarding por omissão (com --framework para o modelo da app). Surgem o novu copilot, para criar ou alterar um workflow a partir de uma descrição, e os comandos novu setup status, workflow e test para um agente de código já autenticado. Corrige também vulnerabilidades em zod, cross-spawn e node-tar.",
+      "porque_importa": "Só a entrada sobre feature flags e notificações cita o Novu. As entradas sobre agentes de código, streaming e Claude Code não descrevem esta CLI, por isso não as liguei.",
+      "entradas": [
+        {
+          "id": "plataformas/feature-flags-e-notificacoes",
+          "titulo": "Feature flags e notificações (Unleash, Flagsmith, Novu)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-27-github-com-getzep-graphiti-releases-tag-cc28adb7",
+      "o_que_muda": "O servidor MCP do Graphiti (memória em grafo temporal para agentes) chega à versão 2.0.0, com alterações incompatíveis: grupo obrigatório em cada chamada, fim do transporte sse e construção de comunidades em separado.",
+      "porque_importa": "Quem usa o Graphiti como memória de agentes tem de ajustar chamadas e configuração antes de atualizar de 1.x, e rever a migração dos grupos se tiver um grafo FalkorDB personalizado.",
+      "entradas": [
+        {
+          "id": "ia/rag/memoria-de-agentes",
+          "titulo": "Memória de agentes (Mem0, Graphiti, A-MEM, Letta, memory tool)"
+        }
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-27-openid-net-both-parts-of-fapi-1-0-publis-4072b0c8",
+      "o_que_muda": "A OpenID Foundation anuncia que as partes 1 e 2 do perfil de segurança FAPI 1.0 foram publicadas como normas internacionais ISO/IEC: 25791-1:2026 (Baseline, setembro de 2026) e 25791-2:2026 (Advanced, novembro de 2026). Governos e reguladores podem citá-las em políticas e concursos. A ISO cobra pelo acesso, mas as especificações continuam gratuitas no site da fundação.",
+      "porque_importa": "Para novas implementações, o grupo recomenda o FAPI 2.0, ainda em processo de publicação. As entradas de autenticação e de login OIDC não falam de FAPI; ligam-se apenas porque o FAPI assenta no OpenID Connect.",
+      "entradas": [
+        {
+          "id": "plataformas/autenticacao-e-sso",
+          "titulo": "Autenticação e SSO (Keycloak, OpenID Connect)"
+        },
+        {
+          "id": "nuvem/login-com-entra-id-oidc",
+          "titulo": "Login com Microsoft Entra ID (OpenID Connect)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-27-blog-python-org-2026-12-spe-refresh-0491202b",
+      "o_que_muda": "O speed.python.org voltou a mostrar resultados de benchmarks na página inicial. As tabelas tinham desaparecido em 2024 por causa de um bloco de template Django renomeado; a correção foi uma linha. Foi acrescentado um gráfico dos últimos 30 dias, com a média geométrica dos tempos por máquina, relativa à primeira execução. Desde dezembro, o envio de resultados exige autenticação.",
+      "porque_importa": "A entrada sobre desempenho defende medir antes de otimizar; este site publica todas as noites os benchmarks do CPython. O autor pretende ainda melhorar a versão móvel e trazer resultados do memory.python.org.",
+      "entradas": [
+        {
+          "id": "python/desempenho-e-codigo-idiomatico",
+          "titulo": "Desempenho e código idiomático"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-27-github-com-langfuse-langfuse-releases-ta-49d59450",
+      "o_que_muda": "Sai a Langfuse v3.227.3, uma versão de correção. Corrige a libertação de ligações S3 inativas no armazenamento da v3, atualiza o mapeamento de campos e passa a fazer os lançamentos da v3 através de uma GitHub App.",
+      "porque_importa": "Liga-se ao armazenamento de objetos, porque a correção toca nas ligações S3. O texto não diz qual é o efeito nem se afeta MinIO. A entrada de versionamento interessa porque esta release é uma correção pontual (de 3.227.1 para 3.227.3).",
+      "entradas": [
+        {
+          "id": "infraestrutura/armazenamento-de-objetos-minio-s3",
+          "titulo": "Armazenamento de objetos (MinIO, S3)"
+        },
+        {
+          "id": "produto/versionamento-e-registo-de-alteracoes",
+          "titulo": "Versionamento e registo de alterações (SemVer, Conventional Commits, Keep a Changelog)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-28-openssh-org-releasenotes-html-13a955cb",
+      "o_que_muda": "O OpenSSH 10.7 (2026-12-28) substitui o 10.6p2 como versão mais recente, com muitas correções de segurança e novos valores por omissão: compressão a caminho de ser desligada e algoritmos clássicos de troca de chaves a serem retirados.",
+      "porque_importa": "A entrada de SSH endurecido pede o OpenSSH atualizado. Convém passar para a 10.7 e rever configurações que dependam de compressão, de ControlPath ou de agentes reencaminhados com chaves FIDO.",
+      "entradas": [
+        {
+          "id": "acesso-remoto/ssh-endurecido",
+          "titulo": "SSH endurecido"
+        }
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    },
+    {
+      "id": "2026-12-15-openssf-org-newsletter-2026-12-29-openss-0e61449c",
+      "o_que_muda": "A Comissão Europeia publicou FAQs sobre a avaliação da conformidade no Cyber Resilience Act, e a ENISA atualizou para a versão 1.6 a plataforma única onde os fabricantes fazem as notificações do CRA.",
+      "porque_importa": "Quem coloca produtos com elementos digitais no mercado da UE tem aqui uma referência oficial sobre conformidade e uma plataforma de notificação atualizada. A fonte é uma newsletter, por isso é indireta.",
+      "entradas": [
+        {
+          "id": "seguranca/cyber-resilience-act",
+          "titulo": "Cyber Resilience Act, obrigações de quem coloca software ou equipamentos no mercado da UE"
+        }
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "gerado_em": "2026-12-30T09:02:33.864Z"
+    }
+  ]
+}
