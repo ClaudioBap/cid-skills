@@ -4,6 +4,7 @@ Novidades com confiança alta ou média (as de média levam «Confiança: media�
 
 ## Regulação
 
+- **2026-12-15** em [Cyber Resilience Act, obrigações de quem coloca software ou equipamentos no mercado da UE](cyber-resilience-act.md): A newsletter da OpenSSF indica que a Comissão Europeia publicou perguntas frequentes sobre a aplicação do regime de avaliação da conformidade do Cyber Resilience Act. Indica também que, a 15 de dezembro de 2026, a ENISA passou a Plataforma Única de Notificação (SRP) do CRA para a versão 1.6. Fonte: [OpenSSF Blog](https://openssf.org/newsletter/2026/12/29/openssf-newsletter-december-2026/). Confiança: media. Adicionado a 2026-12-30.
 - **2026-11-18** em [Cyber Resilience Act, obrigações de quem coloca software ou equipamentos no mercado da UE](cyber-resilience-act.md): Foi publicada a primeira norma europeia de apoio ao CRA, com princípios genéricos de cibersegurança para uma vasta gama de produtos com elementos digitais, como quadro comum da conceção e do desenvolvimento à produção, manutenção, fim de suporte e desativação. Há mais de 30 normas em desenvolvimento, pedidas pela Comissão ao CEN, ao CENELEC e ao ETSI em fevereiro de 2025; as normas por categoria de produto vêm depois. A página não diz se a norma é harmonizada nem se dá presunção de conformidade. Fonte: [Comissão Europeia: First European standard published to support the Cyber Resilience Act](https://digital-strategy.ec.europa.eu/en/news/first-european-standard-published-support-cyber-resilience-act). Confiança: alta. Adicionado a 2026-11-26.
 
 ## OWASP
