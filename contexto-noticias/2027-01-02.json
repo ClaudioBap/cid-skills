@@ -1,0 +1,601 @@
+{
+  "gerado_em": "2027-01-02T09:02:41.089Z",
+  "itens": [
+    {
+      "id": "2027-01-01-postgresql-org-about-news-branchkit-open-4b054b81",
+      "o_que_muda": "O Branchkit é uma ferramenta de linha de comandos, gratuita e open source (Apache 2.0), que clona a base de dados de desenvolvimento local do PostgreSQL por branch do git ou worktree, com os dados. Permite comparar (diff), fundir (merge) e guardar checkpoints, sem conta.",
+      "porque_importa": "Liga-se sobretudo à estratégia de branches, porque cada branch passa a ter a sua própria base de dados. Também se liga a agentes de IA: a ferramenta traz uma skill que os ensina a usar a base e a pedir confirmação antes de tocar na base partilhada.",
+      "entradas": [
+        {
+          "id": "cicd/estrategia-de-branches-e-ci",
+          "titulo": "Estratégia de branches e CI"
+        },
+        {
+          "id": "ia/agent-skills",
+          "titulo": "Agent skills"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2027-01-01-vercel-com-changelog-river-1-base-now-av-469a6b39",
+      "o_que_muda": "O River-1-Base está no AI Gateway com 50% de desconto até 8 de janeiro de 2027. É um modelo base de pesos abertos, com 2,66T de parâmetros no total (52,8B ativos por token) e contexto nativo de 1M de tokens. Não tem instruction tuning: continua o texto em vez de seguir instruções, nem tem tool calling nem saída estruturada.",
+      "porque_importa": "Liga-se às entradas de tool use e de saída estruturada: este modelo não suporta nenhuma das duas, por isso não serve para esses padrões. Não há outra ligação clara na base.",
+      "entradas": [
+        {
+          "id": "ia/tool-use",
+          "titulo": "Tool use (ferramentas e function calling)"
+        },
+        {
+          "id": "ia/api-claude/saida-estruturada",
+          "titulo": "Saída estruturada (JSON e strict tool use)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2027-01-01-nngroup-com-articles-ux-quiz-698a3bce",
+      "o_que_muda": "O Nielsen Norman Group publicou um quiz de usabilidade com perguntas baseadas nos artigos do ano anterior (o título diz 2026, mas a página fala de 2025). Cobre menus contextuais, digital twins e utilizadores sintéticos, estudos de diário, métodos mistos e confiança em assistentes de IA.",
+      "porque_importa": "Sem ligação clara a nenhuma entrada. A entrada sobre atalhos e power users é a mais próxima, mas o texto do quiz só faz perguntas e não trata esse tema em detalhe.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2027-01-01-postgresql-org-about-news-dbblue-phase-1-4a919486",
+      "o_que_muda": "A Cybrosys Technologies lançou o DBblue, servidor de base de dados baseado no PostgreSQL 19 para aplicações como o Odoo. A fase 1 traz 20 funcionalidades que automatizam tarefas de administração, como afinação de configuração, cópias de segurança e réplica de leitura. É proprietário; as funções que mudam o comportamento vêm desligadas por omissão.",
+      "porque_importa": "Liga-se à entrada do PostgreSQL (backups, réplicas e PITR) e à de ERP e CRM, pelo Odoo. Ao contrário do PostgreSQL da entrada, o DBblue é proprietário.",
+      "entradas": [
+        {
+          "id": "infraestrutura/base-de-dados-relacional-postgresql",
+          "titulo": "Base de dados relacional (PostgreSQL)"
+        },
+        {
+          "id": "plataformas/erp-e-crm",
+          "titulo": "ERP e CRM (Odoo, Dolibarr)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2027-01-01-postgresql-org-about-news-pg-ebr-v10-has-deab5938",
+      "o_que_muda": "O pg_ebr 1.0 é uma extensão para PostgreSQL que traz a Edition-Based Redefinition do Oracle: várias versões de vistas, funções, procedimentos, tipos e triggers convivem na mesma base, e cada sessão escolhe a sua edição. Funciona com PostgreSQL 18 e 19, sem alterar o código do PostgreSQL.",
+      "porque_importa": "Sem ligação clara a nenhuma entrada da base. Nenhuma entrada trata de atualizar código de aplicações com várias versões em paralelo.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2027-01-01-postgresql-org-about-news-credcheck-v61-5bafe240",
+      "o_que_muda": "A credcheck 6.1 é sobretudo uma versão de segurança, e recomenda-se atualizar, sobretudo quem usa a política de reutilização de passwords ou o trigger de login opcional. Corrige a revelação de passwords, um bypass da troca obrigatória no primeiro login e uma função sem search_path. Acrescenta restrições de dias e horas de login.",
+      "porque_importa": "Sem ligação clara a nenhuma entrada: a base não tem nada sobre políticas de passwords ou autenticação no PostgreSQL, e a entrada de constraints trata de regras de dados.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2027-01-01-postgresql-org-about-news-pg-statement-r-f12aea6a",
+      "o_que_muda": "A pg_statement_rollback 1.7 corrige falhas que podem reiniciar o servidor PostgreSQL, e que qualquer utilizador pode provocar, e casos em que alterações de instruções bem-sucedidas se perdiam em silêncio. Todos os utilizadores devem atualizar. A extensão dá rollback ao nível da instrução, como no Oracle e no DB2.",
+      "porque_importa": "Sem ligação clara a nenhuma entrada da base, que não trata de extensões de PostgreSQL nem de rollback ao nível da instrução.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-31-peps-python-org-pep-0854-5c959901",
+      "o_que_muda": "O PEP 854, ainda em rascunho (Draft), define como construir wheels com variantes em Python. Propõe guardar a configuração das variantes no pyproject.toml, escolher a variante pelo seu rótulo na build e estender a plugin API para validar propriedades. Estende os PEP 825 e 850.",
+      "porque_importa": "Sem ligação clara a nenhuma entrada: as entradas de Python tratam de estilo, tipagem e desempenho, não de empacotamento nem de wheels.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2027-01-01-github-com-n8n-io-n8n-releases-tag-n8n-4-e0befc30",
+      "o_que_muda": "O n8n 3.8.6 é uma pré-lançamento (pre-release) com uma única correção: o relatório das tarefas de browser do Assistente do ai-builder fica completo quando é um pouco longo. A página não traz mais detalhes.",
+      "porque_importa": "Liga-se à entrada de alojar, escalar e atualizar o n8n, que recomenda atualizar pelo menos uma vez por mês. É uma versão de pré-lançamento, e a correção é sobre uma funcionalidade de IA.",
+      "entradas": [
+        {
+          "id": "n8n/alojar-e-atualizar",
+          "titulo": "Alojar, escalar e atualizar o n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2027-01-01-github-com-ollama-ollama-releases-tag-v0-947aaf53",
+      "o_que_muda": "A versão candidata v0.41.0-rc3 do Ollama corrige atualizações no macOS: as apps descarregadas do navegador mantinham a marca de quarentena e corriam a partir de uma montagem temporária. A correção limpa essa marca antes de instalar, como fazia a app Electron antiga.",
+      "porque_importa": "Sem ligação clara a nenhuma entrada: a base não tem nada sobre Ollama nem sobre instalação de apps no macOS.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2027-01-01-github-com-n8n-io-n8n-releases-tag-n8n-4-125ceb48",
+      "o_que_muda": "O n8n 2.50.24 foi publicado a 1 de janeiro de 2027. A página só traz o número da versão e a data, sem lista de alterações.",
+      "porque_importa": "Liga-se à entrada de alojar, escalar e atualizar o n8n e à de licença, versões e canais, que descreve a gestão de versões do n8n. Sem detalhes das alterações, a ligação é só a isso.",
+      "entradas": [
+        {
+          "id": "n8n/alojar-e-atualizar",
+          "titulo": "Alojar, escalar e atualizar o n8n"
+        },
+        {
+          "id": "n8n/licenca-e-versoes",
+          "titulo": "Licença, versões e canais do n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-31-kubernetes-io-blog-2026-12-31-kubernetes-55b538eb",
+      "o_que_muda": "No Kubernetes v1.38, em alfa, o kubectl drain pode publicar duas condições no Node, DrainInProgress e Drained, para outros componentes saberem se o Node está a ser esvaziado e se os critérios foram cumpridos. Fica desligado por omissão e liga-se com KUBECTL_DRAIN_NODE_CONDITIONS=true.",
+      "porque_importa": "Liga-se às entradas de conceitos e de escalonamento e atualizações, porque o drain retira Pods de um Node em manutenção. O texto diz que Drained não quer dizer que o Node esteja pronto para ser desligado.",
+      "entradas": [
+        {
+          "id": "docker/kubernetes-conceitos",
+          "titulo": "Kubernetes: conceitos"
+        },
+        {
+          "id": "docker/kubernetes-escalonamento-e-atualizacoes",
+          "titulo": "Kubernetes: escalonamento e atualizações"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-30-aws-amazon-com-about-aws-whats-new-2026-99f7da19",
+      "o_que_muda": "O Kimi K3.2 Flash, da Moonshot AI, está disponível no Amazon Bedrock. É um modelo de pesos abertos, multimodal nativo, com contexto de 1 milhão de tokens e entradas de imagem e vídeo. Suporta prompt caching explícito e está disponível nas regiões comerciais da AWS onde o Bedrock existe, com inferência entre regiões.",
+      "porque_importa": "Liga-se à entrada da AWS, onde o Bedrock está, e à de prompt caching, já que o texto menciona caching explícito. O texto diz que o K3.1 Pro continua a ser a escolha para planeamento e revisão de código complexos.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        },
+        {
+          "id": "ia/api-claude/prompt-caching",
+          "titulo": "Prompt caching"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-31-github-com-ollama-ollama-releases-tag-v0-937aadc0",
+      "o_que_muda": "Na versão candidata v0.41.0-rc2 do Ollama, a tecla Backspace no filtro do seletor apaga o símbolo inteiro e não o último byte, evitando UTF-8 inválido em caracteres com vários bytes.",
+      "porque_importa": "Sem ligação clara a nenhuma entrada da base.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-31-rfc-editor-org-info-rfc10025-8da6e6fc",
+      "o_que_muda": "A RFC 10025, em Proposed Standard de dezembro de 2026, define os cabeçalhos HTTP Cookie e Set-Cookie e substitui a RFC 6265. Permite a servidores guardar estado (cookies) nos clientes HTTP, para manter sessões sobre um protocolo quase sem estado.",
+      "porque_importa": "Sem ligação clara a nenhuma entrada: a base não tem nada sobre cookies ou gestão de sessões HTTP.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-31-netlify-com-blog-31-netlify-features-to-fd56a185",
+      "o_que_muda": "O Netlify publicou 31 funcionalidades para experimentar em janeiro de 2027, uma por dia, lançadas ou atualizadas na segunda metade de 2026. Incluem Agent Runners para construir e alterar apps por descrição, edição visual de previews, um modo Ask que não altera ficheiros e o site em produção só muda ao publicar.",
+      "porque_importa": "Liga-se à entrada de alojamento estático gratuito, porque o Netlify aparece nela, e à de estratégias de deploy, pelos previews e pela publicação separada. O texto não fala de preços nem de limites.",
+      "entradas": [
+        {
+          "id": "publicacao/alojamento-estatico-gratuito",
+          "titulo": "Alojamento estático gratuito"
+        },
+        {
+          "id": "cicd/estrategias-de-deploy",
+          "titulo": "Estratégias de deploy"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-31-aws-amazon-com-about-aws-whats-new-2026-150f3f3a",
+      "o_que_muda": "O Amazon Connect Customer passou a suportar níveis de proficiência de 0 a 10 para agentes, em vez de 1 a 5. Com o encaminhamento por proficiência, cada contacto vai para um agente com o nível certo numa competência. Os níveis e as regras existentes continuam a funcionar sem alterações.",
+      "porque_importa": "Liga-se à entrada da AWS, porque o Amazon Connect é um serviço da AWS. Não há outra ligação clara na base.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-31-cisa-gov-news-events-alerts-2026-12-31-c-eefc3fb8",
+      "o_que_muda": "A CISA acrescentou ao catálogo KEV a CVE-2026-160777, um bypass de autenticação no HaloPSA (Halo Service Solutions), com exploração ativa comprovada. A BOD 26-04 obriga as agências federais dos EUA a priorizar estas correções; a CISA encoraja todas as organizações a fazer o mesmo.",
+      "porque_importa": "Liga-se de forma indireta à entrada de testes de segurança ativos, porque trata de vulnerabilidades, mas o texto fala de priorização de correções por risco e não de testes. Não há entrada sobre catálogos de vulnerabilidades.",
+      "entradas": [
+        {
+          "id": "seguranca/testes-de-seguranca-ativos",
+          "titulo": "Testes de segurança ativos"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-30-huggingface-co-blog-agentic-resource-dis-a8e7bd15",
+      "o_que_muda": "O Agentic Resource Discovery (ARD) 1.0 dá aos agentes uma forma padrão de encontrar ferramentas, skills, servidores MCP e dados. O Banyan, construído sobre ARD e OKF, cobre mais de 125.000 variáveis públicas sem copiar as tabelas, e liga-se por MCP sem chave de API.",
+      "porque_importa": "Liga-se às entradas de MCP, skills de agentes e tool use: o ARD troca configurações fixas de ferramentas por pesquisa em tempo de execução. Não há ligação direta a dados abertos, tema que a base não trata.",
+      "entradas": [
+        {
+          "id": "ia/mcp-model-context-protocol",
+          "titulo": "MCP (Model Context Protocol)"
+        },
+        {
+          "id": "ia/agent-skills",
+          "titulo": "Agent skills"
+        },
+        {
+          "id": "ia/tool-use",
+          "titulo": "Tool use (ferramentas e function calling)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-31-github-com-langfuse-langfuse-releases-ta-200f70a2",
+      "o_que_muda": "O Langfuse v4.108.0 mostra tokens e custos por turno nas sessões, permite pesquisar chaves de API e deixa os membros criar as suas próprias chaves de utilizador. Passa a rejeitar respostas em segundo plano em chaves com orçamento no AI Gateway e atualiza o ws contra quatro vulnerabilidades de negação de serviço.",
+      "porque_importa": "Liga-se à entrada de observabilidade de aplicações com LLM, porque o Langfuse regista tokens e custos, e à de uso e custo da Claude API, pelos custos por turno.",
+      "entradas": [
+        {
+          "id": "ia/operacao/observabilidade-de-llm",
+          "titulo": "Observabilidade de aplicações com LLM"
+        },
+        {
+          "id": "ia/operacao/uso-e-custo-da-claude-api",
+          "titulo": "Uso e custo da Claude API"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-31-developers-cloudflare-com-changelog-post-43f7e8e4",
+      "o_que_muda": "O Basin SQL passa a ter funções para endereços IP (ip_in_cidr, ip_is_private, ip_normalize, ip_version, is_ipv4, is_ipv6) e um hash não criptográfico XXH3 (xxh3). Permitem filtrar e agrupar dados de rede, como registos de pedidos, sem lógica de parsing frágil.",
+      "porque_importa": "Nenhuma entrada da base trata do Basin SQL nem da análise de registos de rede, por isso não encontro ligação clara.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-31-github-com-n8n-io-n8n-releases-tag-n8n-4-195cf64d",
+      "o_que_muda": "Sai a versão 2.50.23 do n8n (31 dez 2026), só com correções: tratar execuções cujos dados guardados estão em falta (#49030) e limitar o tamanho do erro na mensagem de trabalho terminado em modo queue (#49004).",
+      "porque_importa": "Interessa a quem corre o n8n em queue mode e a quem usa a API pública, porque as correções tocam execuções e mensagens de erro nesse modo. A entrada de alojamento e atualização é a mais ligada.",
+      "entradas": [
+        {
+          "id": "n8n/alojar-e-atualizar",
+          "titulo": "Alojar, escalar e atualizar o n8n"
+        },
+        {
+          "id": "n8n/api-webhooks-e-workflows",
+          "titulo": "API, webhooks e workflows no n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-31-github-com-n8n-io-n8n-releases-tag-n8n-4-6649bd1c",
+      "o_que_muda": "Sai a versão 3.7.9 do n8n (31 dez 2026), que a página marca como «Latest». A única correção listada é tratar execuções cujos dados guardados estão em falta (#49027).",
+      "porque_importa": "Para quem segue a linha 3.x, é a versão que a página marca como mais recente. A correção toca na API e no núcleo, ligados às entradas de API, de atualização e de canais de versões.",
+      "entradas": [
+        {
+          "id": "n8n/licenca-e-versoes",
+          "titulo": "Licença, versões e canais do n8n"
+        },
+        {
+          "id": "n8n/alojar-e-atualizar",
+          "titulo": "Alojar, escalar e atualizar o n8n"
+        },
+        {
+          "id": "n8n/api-webhooks-e-workflows",
+          "titulo": "API, webhooks e workflows no n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-31-github-com-n8n-io-n8n-releases-tag-n8n-4-e3bf00e9",
+      "o_que_muda": "Sai a pré-versão 3.8.5 do n8n (31 dez 2026), marcada como pre-release, com duas correções: aceitar um resultado parcial nos relatórios de tarefas de navegador do Assistant (#49013) e tratar execuções com dados em falta (#49026).",
+      "porque_importa": "Por ser pre-release, não é para produção sem cuidado. A entrada de licença e canais explica as versões, e a correção das execuções em falta liga-se à API e à atualização.",
+      "entradas": [
+        {
+          "id": "n8n/licenca-e-versoes",
+          "titulo": "Licença, versões e canais do n8n"
+        },
+        {
+          "id": "n8n/alojar-e-atualizar",
+          "titulo": "Alojar, escalar e atualizar o n8n"
+        },
+        {
+          "id": "n8n/api-webhooks-e-workflows",
+          "titulo": "API, webhooks e workflows no n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-30-nodejs-org-en-blog-release-v27-0-0-alpha-a59ea567",
+      "o_que_muda": "Sai a pré-versão alpha Node.js 27.0.0-alpha.0.6.0. Destaques: buffer ganha variantes rapidHash e sipHash; URLPattern e o navigator global passam a estáveis; lib ganha suporte à File API; sqlite ganha SQLITE_LIMIT_CTES. Há correções em assert, http2 e outras áreas.",
+      "porque_importa": "Para quem usa a base, as correções em assert e util tocam em testes, e a entrada de testes com node:test fica ligada. Por ser alpha, não é para produção. A File API aqui é do Node.js, não a Files API da Anthropic.",
+      "entradas": [
+        {
+          "id": "node/testes",
+          "titulo": "Testes"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-31-github-com-apache-superset-releases-tag-4f92811c",
+      "o_que_muda": "Sai o chart Helm do Apache Superset 0.24.0 (31 dez 2026). A página só anuncia a publicação e não descreve alterações nem traz notas de versão.",
+      "porque_importa": "Liga-se à entrada de BI e dashboards, onde o Superset é referido. Como o texto não diz o que mudou, não há informação para decidir uma atualização.",
+      "entradas": [
+        {
+          "id": "plataformas/bi-e-dashboards",
+          "titulo": "BI e dashboards (Metabase, Superset)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-30-vercel-com-changelog-kimi-k3-2-flash-now-a13415ae",
+      "o_que_muda": "O modelo Kimi K3.2 Flash (Moonshot AI) fica disponível no nível Audited ZDR do AI Gateway, nos modos Standard e Strict. Os pedidos só passam por fornecedores auditados, sem recurso a endpoints fora de ZDR. Preço: 0,30 USD por milhão de tokens de entrada e 1,20 USD de saída.",
+      "porque_importa": "Quem precisa de retenção zero pode usar este modelo através do gateway. Liga-se à entrada de retenção zero (ZDR) e à de gateway de LLM. Ativa-se em Policies, nas definições do AI Gateway.",
+      "entradas": [
+        {
+          "id": "ia/api-claude/retencao-de-dados-e-zdr",
+          "titulo": "Retenção de dados e retenção zero (ZDR)"
+        },
+        {
+          "id": "ia/operacao/gateway-de-llm-litellm",
+          "titulo": "Gateway de LLM (LiteLLM)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-30-cisa-gov-news-events-news-usg-follow-joi-c05a9e96",
+      "o_que_muda": "Os governos dos EUA (ODNI, ONCD, NSA, CISA e NIST) pedem migração acelerada para criptografia pós-quântica, na sequência da declaração de 2 de dez. de 2026. Os mais vulneráveis (DSA, grupos Diffie-Hellman obsoletos e criptografia de emparelhamento) devem ser mitigados já.",
+      "porque_importa": "A base não tem entradas sobre algoritmos criptográficos nem sobre migração pós-quântica, e as de segurança tratam de outros temas. Não há ligação clara, por isso não associo entradas.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-30-nist-gov-news-events-news-2026-12-usg-fo-2f194829",
+      "o_que_muda": "O NIST publica, a 30 de dez. de 2026, a mesma declaração de seguimento do governo dos EUA: prioridade de migração pós-quântica para DSA, grupos Diffie-Hellman obsoletos, emparelhamento em curvas elípticas e curvas de corpo primo exceto P-384 e P-521.",
+      "porque_importa": "O texto não menciona OIDC nem tokens. Há apenas uma ligação indireta com entradas de login e de validação de assinaturas, por isso não as associo.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-30-github-com-novuhq-novu-releases-tag-v3-2-7990b49a",
+      "o_que_muda": "O Novu 3.23.0 remove os endpoints de atividade workflow-runs, exige migrações ClickHouse novas e passa as imagens para Node.js 24. Introduz também tokens de subscritor assinados (desligados por omissão em self-hosted).",
+      "porque_importa": "Quem aloja o Novu tem de migrar as chamadas à API e correr as migrações ClickHouse antes de atualizar, senão a atualização falha ou as chamadas deixam de funcionar.",
+      "entradas": [
+        {
+          "id": "plataformas/feature-flags-e-notificacoes",
+          "titulo": "Feature flags e notificações (Unleash, Flagsmith, Novu)"
+        }
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-30-developers-cloudflare-com-changelog-post-7c26561b",
+      "o_que_muda": "O Cloudflare Access ganha assinatura de JWT pós-quântica em beta. Por aplicação, pode-se ativar ML-DSA-44 para os tokens que o Access envia à origem. A configuração está na documentação Post-quantum JWT signing.",
+      "porque_importa": "Liga-se à entrada de acesso restrito à área de administração, que usa o Cloudflare Access. Os service tokens são outra forma de entrar numa aplicação, e o texto não diz se são afetados.",
+      "entradas": [
+        {
+          "id": "publicacao/acesso-restrito-a-area-de-administracao",
+          "titulo": "Acesso restrito à área de administração"
+        },
+        {
+          "id": "publicacao/service-tokens-do-cloudflare-access",
+          "titulo": "Service tokens do Cloudflare Access (um programa a entrar numa aplicação protegida)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-30-cisa-gov-news-events-alerts-2026-12-30-c-6f8a5ef0",
+      "o_que_muda": "A CISA acrescenta oito vulnerabilidades ao catálogo KEV, por haver exploração ativa: três no Trellix HX Console (CVE-2026-13403, CVE-2026-107101, CVE-2026-107105), quatro no PaperCut NG/MF (CVE-2026-94182, CVE-2026-160616, CVE-2026-160618, CVE-2026-160619) e uma no VMware vCenter (CVE-2026-149566).",
+      "porque_importa": "Nenhuma entrada da base trata de gestão de vulnerabilidades nem destes produtos. A BOD 26-04 obriga as agências federais dos EUA, e a CISA só encoraja as restantes organizações. Não há ligação clara.",
+      "entradas": [],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-30-aws-amazon-com-blogs-architecture-best-p-a3c1d05f",
+      "o_que_muda": "O Well-Architected optimization, serviço da AWS Support integrado no AWS Ops Agent, analisa contas e dá recomendações priorizadas em custo, segurança, resiliência e desempenho, ao nível de recurso, aplicação (beta) e arquitetura. Está incluído no AWS Business Support+ e superiores.",
+      "porque_importa": "Liga-se à entrada da AWS. Esta parte 1 da série explica como criar e configurar perfis de otimização, com contas, regiões, funções de leitura e pilares. O serviço só lê, sem alterar recursos.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-30-aws-amazon-com-blogs-architecture-best-p-c3bfc428",
+      "o_que_muda": "Parte 2 da série sobre o Well-Architected optimization no AWS Ops Agent: contexto de aplicação (obrigatório, com até 24 horas para entrar em vigor), objetivos para ordenar as recomendações e fontes de dados como Compute Optimizer, Security Hub CSPM e Resilience Hub.",
+      "porque_importa": "Liga-se à entrada da AWS. Segundo o texto, sem contexto de aplicação o perfil fica inválido e a geração agendada não corre.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-30-aws-amazon-com-blogs-architecture-best-p-a3bd5331",
+      "o_que_muda": "Parte 3 da série sobre como usar as recomendações: perguntar ao AWS Ops Agent no chat (só leitura), aplicar correções pelo processo de alterações, partilhar resultados com as equipas e rever modelos de IaC (CloudFormation, Terraform, CDK) antes de os publicar.",
+      "porque_importa": "Liga-se à entrada da AWS. A referência a tickets de alteração, como Jira, é só de passagem, e a base não tem entrada sobre isso.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-30-rfc-editor-org-info-rfc10100-773dd4da",
+      "o_que_muda": "A RFC 10100 (Proposed Standard, dez. de 2026) define a Token Status List (TSL), um mecanismo para representar o estado de tokens protegidos por JOSE ou COSE, como JWT, SD-JWT, CWT ou ISO mdoc. O estado fica num array de bits e o documento prevê extensões.",
+      "porque_importa": "Liga-se à entrada de login por OIDC, que valida id_token JWT. A norma diz como saber se um token foi invalidado ou suspenso pelo emissor; o texto não fala de OIDC, por isso a ligação é indireta.",
+      "entradas": [
+        {
+          "id": "seguranca/oidc-codigo-com-pkce-state-e-nonce",
+          "titulo": "Login por OIDC: código com PKCE, state, nonce e validação do id_token"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-29-aws-amazon-com-about-aws-whats-new-2026-3adaa4cd",
+      "o_que_muda": "O Amazon WorkSpaces Personal passa a aceitar funções IAM, definidas para o diretório inteiro ou para um WorkSpace, que sobrepõe a do diretório. Os programas usam credenciais temporárias, válidas até uma hora e renovadas sozinhas, sem chaves guardadas no ambiente de trabalho. Sem custo extra.",
+      "porque_importa": "Liga-se à entrada da AWS: dá acesso a serviços como S3 ou CloudWatch sem criar utilizadores IAM e distribuir chaves por cada computador. Disponível nas regiões comerciais onde o WorkSpaces existe.",
+      "entradas": [
+        {
+          "id": "nuvem/aws",
+          "titulo": "AWS (Amazon Web Services)"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-30-letsencrypt-org-2026-12-30-community-gra-c2df789b",
+      "o_que_muda": "O Let's Encrypt chega a 780 milhões de sites protegidos e anuncia que, em 2027, vai lançar certificados pós-quânticos, enquanto a transição para certificados de vida mais curta avança. Foi publicado o relatório anual de 2026.",
+      "porque_importa": "Liga-se à entrada de certificados TLS, que trata da renovação automática. O texto confirma que a vida dos certificados está a encurtar, o que torna a renovação automática ainda mais importante.",
+      "entradas": [
+        {
+          "id": "publicacao/certificados-tls",
+          "titulo": "Certificados TLS e HTTPS"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-30-github-com-n8n-io-n8n-releases-tag-n8n-4-e2beff56",
+      "o_que_muda": "Sai a pré-versão n8n@3.8.4 (30 dez 2026). Correção: o Assistant corre os testes de agentes quando o teste seguro está desligado (#49014). Novidade: o Assistant pode cancelar as suas tarefas em segundo plano (#49012).",
+      "porque_importa": "Liga-se às entradas de licença, versões e canais, e de atualização. Sendo pre-release, não é a versão estável, e o texto não diz nada sobre produção.",
+      "entradas": [
+        {
+          "id": "n8n/licenca-e-versoes",
+          "titulo": "Licença, versões e canais do n8n"
+        },
+        {
+          "id": "n8n/alojar-e-atualizar",
+          "titulo": "Alojar, escalar e atualizar o n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-30-blog-github-com-ai-and-ml-generative-ai-27f9a173",
+      "o_que_muda": "Não é um anúncio de produto: é a lista dos artigos mais lidos do GitHub Blog em 2026, sobre agentes de código (Copilot SDK, Agentic Workflows, memória de agentes, Copilot Fusion), Git e worktrees. Os excertos são curtos e sem dados técnicos.",
+      "porque_importa": "Liga-se de forma indireta aos temas de memória de agentes e de construção de agentes. Os artigos são sobre o GitHub Copilot, não sobre os produtos descritos na base, por isso não vou além disso.",
+      "entradas": [
+        {
+          "id": "ia/rag/memoria-de-agentes",
+          "titulo": "Memória de agentes (Mem0, Graphiti, A-MEM, Letta, memory tool)"
+        },
+        {
+          "id": "ia/agentes-as-quatro-formas-de-construir",
+          "titulo": "Agentes: as quatro formas de construir"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-30-docker-com-blog-best-tools-claude-code-95e5c6f6",
+      "o_que_muda": "O Docker Blog publica seis ferramentas para usar com o Claude Code, com comandos de instalação: Docker Sandboxes (microVM que isola o agente, permitindo desligar os pedidos de aprovação), Context7 (documentação atual), plugins de servidores de linguagem (erros de tipo após cada edição), Playwright MCP (browser), GitHub CLI (pull requests) e ccusage (custos). O texto recebido está cortado.",
+      "porque_importa": "A entrada sobre Claude Code e Agent SDK fica ligada ao tema. O artigo indica que o Sandboxes não lê ~/.claude, por isso a configuração deve ficar no projeto, e que os servidores MCP se registam no host com sbx mcp add. As restantes entradas não têm ligação clara com o texto.",
+      "entradas": [
+        {
+          "id": "ia/claude-code-e-claude-agent-sdk",
+          "titulo": "Claude Code e Claude Agent SDK"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-30-github-com-n8n-io-n8n-releases-tag-n8n-4-6749beaf",
+      "o_que_muda": "Sai a versão 3.7.8 do n8n, publicada a 30 de dezembro. Inclui uma única correção: o agente Assistant passa a correr os testes quando o teste seguro (safe testing) está desligado (#49015). Não há outras alterações no texto.",
+      "porque_importa": "Liga-se de forma indireta às entradas sobre versões e atualizações, que ajudam a situar uma versão de correção. A notícia não diz nada sobre produção nem sobre o nó AI Agent, por isso não acrescenta conteúdo às entradas de integração com IA.",
+      "entradas": [
+        {
+          "id": "n8n/licenca-e-versoes",
+          "titulo": "Licença, versões e canais do n8n"
+        },
+        {
+          "id": "n8n/alojar-e-atualizar",
+          "titulo": "Alojar, escalar e atualizar o n8n"
+        }
+      ],
+      "modelo": "claude-haiku-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-09-10-enisa-europa-eu-topics-product-security-3e696bc0",
+      "o_que_muda": "A ENISA publicou na página da plataforma única de notificação do CRA o guia de registo dos representantes designados, um manual, FAQ e termos de utilização.",
+      "porque_importa": "Quem tem de notificar vulnerabilidades ou incidentes ao abrigo do CRA passa a ter na fonte oficial o passo a passo do registo e do uso da plataforma.",
+      "entradas": [
+        {
+          "id": "seguranca/cyber-resilience-act",
+          "titulo": "Cyber Resilience Act, obrigações de quem coloca software ou equipamentos no mercado da UE"
+        }
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    },
+    {
+      "id": "2026-12-30-developers-cloudflare-com-cloudflare-one-48f2d6d1",
+      "o_que_muda": "O Cloudflare Access passou a permitir, em beta, assinar o JWT que envia à origem com ML-DSA-44 (pós-quântico) em vez do RS256 por omissão. A opção é por aplicação e usa um endereço de chaves diferente.",
+      "porque_importa": "Quem valida o JWT do Access na origem tem de confirmar que a biblioteca aceita ML-DSA-44 antes de ativar a opção. Com o Protect with Access do Tunnel deve manter RS256.",
+      "entradas": [
+        {
+          "id": "publicacao/acesso-restrito-a-area-de-administracao",
+          "titulo": "Acesso restrito à área de administração"
+        },
+        {
+          "id": "publicacao/service-tokens-do-cloudflare-access",
+          "titulo": "Service tokens do Cloudflare Access (um programa a entrar numa aplicação protegida)"
+        }
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "gerado_em": "2027-01-02T09:02:41.089Z"
+    }
+  ]
+}
