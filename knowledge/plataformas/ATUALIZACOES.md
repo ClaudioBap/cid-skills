@@ -23,6 +23,7 @@ Novidades com confiança alta ou média (as de média levam «Confiança: media�
 
 ## Novu
 
+- **2026-12-30** em [Feature flags e notificações (Unleash, Flagsmith, Novu)](feature-flags-e-notificacoes.md): A versão 3.23.0 do Novu, a última de 2026, junta as alterações das versões 3.22 e 3.23 para instalações self-hosted. Remove os endpoints GET /v1/activity/workflow-runs e GET /v1/activity/workflow-runs/:workflowRunId, a substituir por GET /v1/notifications e GET /v1/notifications/:notificationId. Quem usa ClickHouse tem de correr as migrações de esquema 7_create_step_runs_v2 e 8_create_requests_v2 antes de pôr as novas imagens, que passam a correr em Node.js 24. Fonte: [Novu: versões](https://github.com/novuhq/novu/releases/tag/v3.23.0). Confiança: alta. Adicionado a 2027-01-02.
 - **2026-12-15** em [Feature flags e notificações (Unleash, Flagsmith, Novu)](feature-flags-e-notificacoes.md): A versão 3.22.0 do @novu/js passa a exigir tokens de subscritor assinados nos ambientes de Produção novos, e recusa sessões de browser sem token enquanto isso for exigido. O Inbox ganha signIn(), signOut() e changeContext() para sessões com token. Fonte: [Novu: versões](https://github.com/novuhq/novu/releases/tag/%40novu%2Fjs%40v3.22.0). Confiança: alta. Adicionado a 2026-12-15.
 
 ## Strapi
